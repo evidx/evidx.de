@@ -1,0 +1,40 @@
+<script lang="ts">
+	import mizLogo from '$lib/assets/miz-logo_v0_schrift_unten_GRAU-ROT.png';
+	import prototypeFundLogo from '$lib/assets/Prototype_Fund_Logo_2025.svg';
+
+	const partners = [
+		{
+			name: 'MIZ Babelsberg',
+			url: 'https://www.miz-babelsberg.de',
+			logo: mizLogo,
+		},
+		{
+			name: 'Prototype Fund',
+			url: 'https://prototypefund.de',
+			logo: prototypeFundLogo,
+		},
+	];
+</script>
+
+<section id="partners" class="border-t border-sand-200 bg-sand-100 py-16">
+	<div class="mx-auto max-w-6xl px-6">
+		<p
+			class="mb-8 text-center text-xs font-medium tracking-widest text-stone-400 uppercase">
+			Supported by
+		</p>
+		<div class="flex flex-wrap items-center justify-center gap-x-16 gap-y-8">
+			{#each partners as partner}
+				<a
+					href={partner.url}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="opacity-50 grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0">
+					<img
+						src={partner.logo}
+						alt={partner.name}
+						class="h-12 w-auto object-contain" />
+				</a>
+			{/each}
+		</div>
+	</div>
+</section>

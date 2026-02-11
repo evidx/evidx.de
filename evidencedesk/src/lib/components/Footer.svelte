@@ -1,0 +1,52 @@
+<footer class="border-t border-sand-200 bg-sand-100">
+	<div class="mx-auto max-w-6xl px-6 py-12">
+		<div
+			class="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+			<div>
+				<a href="/" class="flex items-center gap-2">
+					<div
+						class="flex h-7 w-7 items-center justify-center rounded-md bg-stone-900">
+						<svg
+							width="14"
+							height="14"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="white"
+							stroke-width="2.5"
+							stroke-linecap="round"
+							stroke-linejoin="round">
+							<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+							<path d="m9 12 2 2 4-4" />
+						</svg>
+					</div>
+					<span class="text-sm font-bold tracking-tight text-stone-900"
+						>evidencedesk</span>
+				</a>
+				<p class="mt-2 text-sm text-stone-500">
+					Preserve web evidence, cryptographically signed.
+				</p>
+			</div>
+
+			<nav class="flex flex-wrap gap-6 text-sm">
+				<a
+					href="/imprint"
+					class="text-stone-500 transition-colors hover:text-stone-900"
+					>Imprint</a>
+				<a
+					href="/privacy"
+					class="text-stone-500 transition-colors hover:text-stone-900"
+					>Privacy</a>
+				<a
+					href="mailto:hello@evidencedesk.app"
+					class="text-stone-500 transition-colors hover:text-stone-900"
+					>Contact</a>
+			</nav>
+		</div>
+
+		<div class="mt-8 border-t border-stone-100 pt-6">
+			<p class="text-xs text-stone-400">
+				&copy; {new Date().getFullYear()} evidencedesk. All rights reserved.
+			</p>
+		</div>
+	</div>
+</footer>
