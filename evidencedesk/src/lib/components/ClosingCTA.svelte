@@ -1,6 +1,7 @@
 <section id="contact" class="bg-stone-800 py-20 md:py-28">
 	<div class="mx-auto max-w-6xl px-6 text-center">
-		<h2 class="text-3xl font-extrabold tracking-tight text-white md:text-4xl">
+		<h2
+			class="font-display text-3xl font-extrabold tracking-tight text-white md:text-4xl">
 			Let's talk about your newsroom.
 		</h2>
 		<p class="mt-4 text-lg text-stone-400">

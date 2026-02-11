@@ -4,7 +4,8 @@
 
 <div class="pt-32 pb-20">
 	<div class="mx-auto max-w-2xl px-6">
-		<h1 class="text-3xl font-extrabold tracking-tight text-stone-900">
+		<h1
+			class="font-display text-3xl font-extrabold tracking-tight text-stone-900">
 			Imprint
 		</h1>
 		<p class="mt-2 text-sm text-stone-400">Angaben gemäß § 5 TMG</p>

@@ -31,7 +31,7 @@
 				Case studies
 			</p>
 			<h2
-				class="text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
+				class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
 				How newsrooms use evidencedesk
 			</h2>
 		</div>

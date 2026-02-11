@@ -7,7 +7,7 @@
 					Trust & Compliance
 				</p>
 				<h2
-					class="text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
+					class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
 					Your data never touches our servers
 				</h2>
 				<p class="mt-4 text-lg text-stone-500">
@@ -17,7 +17,8 @@
 			</div>
 
 			<div class="grid gap-6 sm:grid-cols-2">
-				<div class="rounded-2xl border border-stone-100 p-6">
+				<div
+					class="rounded-2xl border border-stone-100 p-6 transition-all duration-200 hover:border-sage-200 hover:shadow-md hover:shadow-sage-100/50">
 					<div
 						class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-sage-50">
 						<svg
@@ -25,7 +26,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#3a5b3a"
+							stroke="#454e38"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">
@@ -39,7 +40,8 @@
 					</p>
 				</div>
 
-				<div class="rounded-2xl border border-stone-100 p-6">
+				<div
+					class="rounded-2xl border border-stone-100 p-6 transition-all duration-200 hover:border-sage-200 hover:shadow-md hover:shadow-sage-100/50">
 					<div
 						class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-sage-50">
 						<svg
@@ -47,7 +49,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#3a5b3a"
+							stroke="#454e38"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">
@@ -62,7 +64,8 @@
 					</p>
 				</div>
 
-				<div class="rounded-2xl border border-stone-100 p-6">
+				<div
+					class="rounded-2xl border border-stone-100 p-6 transition-all duration-200 hover:border-sage-200 hover:shadow-md hover:shadow-sage-100/50">
 					<div
 						class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-sage-50">
 						<svg
@@ -70,7 +73,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#3a5b3a"
+							stroke="#454e38"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">
@@ -94,7 +97,8 @@
 					</p>
 				</div>
 
-				<div class="rounded-2xl border border-stone-100 p-6">
+				<div
+					class="rounded-2xl border border-stone-100 p-6 transition-all duration-200 hover:border-sage-200 hover:shadow-md hover:shadow-sage-100/50">
 					<div
 						class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-sage-50">
 						<svg
@@ -102,7 +106,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#3a5b3a"
+							stroke="#454e38"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">

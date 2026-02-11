@@ -6,7 +6,7 @@
 				How we work
 			</p>
 			<h2
-				class="text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
+				class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
 				From scoping to production
 			</h2>
 			<p class="mt-4 text-lg text-stone-500">

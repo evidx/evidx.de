@@ -34,7 +34,7 @@
 		</div>
 
 		<h1
-			class="text-3xl font-extrabold tracking-tight text-stone-900 md:text-5xl">
+			class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-5xl">
 			National investigative newsroom
 		</h1>
 		<p class="mt-4 text-lg text-stone-500">

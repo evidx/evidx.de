@@ -95,7 +95,7 @@
 				Features
 			</p>
 			<h2
-				class="text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
+				class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
 				Everything you need to preserve evidence
 			</h2>
 		</div>

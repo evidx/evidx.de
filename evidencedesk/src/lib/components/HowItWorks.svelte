@@ -8,7 +8,7 @@
 				How it works
 			</p>
 			<h2
-				class="text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
+				class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
 				Capture. Verify. Share.
 			</h2>
 		</div>
@@ -46,7 +46,7 @@
 								height="24"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#3a5b3a"
+								stroke="#454e38"
 								stroke-width="2"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -86,7 +86,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#3a5b3a"
+								stroke="#454e38"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -101,7 +101,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#3a5b3a"
+								stroke="#454e38"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -116,7 +116,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#3a5b3a"
+								stroke="#454e38"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -132,7 +132,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#3a5b3a"
+								stroke="#454e38"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -164,7 +164,7 @@
 					<div class="flex items-center justify-center py-4">
 						<div class="flex -space-x-2">
 							<div
-								class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-stone-100 text-xs font-semibold text-stone-500">
+								class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-blush-100 text-xs font-semibold text-blush-400">
 								J
 							</div>
 							<div
@@ -172,7 +172,7 @@
 								E
 							</div>
 							<div
-								class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-stone-100 text-xs font-semibold text-stone-500">
+								class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-secondary-100 text-xs font-semibold text-secondary-500">
 								L
 							</div>
 						</div>
@@ -183,7 +183,7 @@
 							height="14"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#3a5b3a"
+							stroke="#454e38"
 							stroke-width="2.5"
 							stroke-linecap="round"
 							stroke-linejoin="round">

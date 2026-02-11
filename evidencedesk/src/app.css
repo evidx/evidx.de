@@ -1,53 +1,82 @@
 @import 'tailwindcss';
 
+@font-face {
+	font-family: 'Playfair Display';
+	src: url('./lib/assets/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf')
+		format('truetype');
+	font-weight: 400 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Playfair Display';
+	src: url('./lib/assets/Playfair_Display/PlayfairDisplay-Italic-VariableFont_wght.ttf')
+		format('truetype');
+	font-weight: 400 900;
+	font-style: italic;
+	font-display: swap;
+}
+
 @theme {
 	--font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Playfair Display', ui-serif, Georgia, serif;
 	--font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-	/* Warm stone palette */
-	--color-stone-50: #faf8f5;
-	--color-stone-100: #f5f0ea;
-	--color-stone-200: #e8e1d9;
-	--color-stone-300: #d6cdc2;
-	--color-stone-400: #a8a29e;
-	--color-stone-500: #78716c;
-	--color-stone-600: #57534e;
-	--color-stone-700: #44403c;
-	--color-stone-800: #292524;
-	--color-stone-900: #1c1917;
-	--color-stone-950: #0c0a09;
+	/* Text / dark scale – derived from --text: #0b0d09 */
+	--color-stone-50: #f5f6f4;
+	--color-stone-100: #e8eae5;
+	--color-stone-200: #d1d4cc;
+	--color-stone-300: #b0b5a9;
+	--color-stone-400: #8a9080;
+	--color-stone-500: #6a7162;
+	--color-stone-600: #535a4c;
+	--color-stone-700: #41473a;
+	--color-stone-800: #2a2e25;
+	--color-stone-900: #1a1d17;
+	--color-stone-950: #0b0d09;
 
-	/* Sage green accent */
-	--color-sage-50: #f2f5f0;
-	--color-sage-100: #e4eadf;
-	--color-sage-200: #cdd9c5;
-	--color-sage-300: #a8c4a8;
-	--color-sage-400: #7da87d;
-	--color-sage-500: #5a8a5a;
-	--color-sage-600: #477047;
-	--color-sage-700: #3a5b3a;
-	--color-sage-800: #314b31;
-	--color-sage-900: #293e29;
+	/* Primary green – derived from --primary: #889571 */
+	--color-sage-50: #f3f5f0;
+	--color-sage-100: #e4e9dc;
+	--color-sage-200: #cbd4be;
+	--color-sage-300: #adb99a;
+	--color-sage-400: #889571;
+	--color-sage-500: #6e7a5a;
+	--color-sage-600: #576147;
+	--color-sage-700: #454e38;
+	--color-sage-800: #363d2c;
+	--color-sage-900: #293021;
 
-	/* Warm beige */
-	--color-sand-50: #fdfbf7;
-	--color-sand-100: #f9f5ed;
-	--color-sand-200: #f0e9db;
-	--color-sand-300: #e4d9c5;
-	--color-sand-400: #cfc0a8;
+	/* Surface / background – derived from --background: #f8f9f7 */
+	--color-sand-50: #f8f9f7;
+	--color-sand-100: #f0f2ed;
+	--color-sand-200: #e4e7df;
+	--color-sand-300: #d4d8cd;
+	--color-sand-400: #c0c5b7;
 
-	/* Warm blush */
-	--color-blush-50: #fdf7f5;
-	--color-blush-100: #f9ede8;
-	--color-blush-200: #f0dbd3;
+	/* Accent – derived from --accent: #9e91ad */
+	--color-blush-50: #f6f4f8;
+	--color-blush-100: #ece8f0;
+	--color-blush-200: #d6cfe0;
+	--color-blush-300: #bab0ca;
+	--color-blush-400: #9e91ad;
 
-	--color-primary: #1c1917;
-	--color-accent: #3a5b3a;
-	--color-accent-light: #e4eadf;
-	--color-surface: #fdfbf7;
-	--color-surface-alt: #f5f0ea;
-	--color-muted: #6b6560;
-	--color-border: #e8e1d9;
+	/* Secondary – derived from --secondary: #b1b6c5 */
+	--color-secondary-50: #f4f5f7;
+	--color-secondary-100: #e8eaef;
+	--color-secondary-200: #d0d3de;
+	--color-secondary-300: #b1b6c5;
+	--color-secondary-400: #8e94a8;
+	--color-secondary-500: #6e758c;
+
+	--color-primary: #0b0d09;
+	--color-accent: #576147;
+	--color-accent-light: #e4e9dc;
+	--color-surface: #f8f9f7;
+	--color-surface-alt: #f0f2ed;
+	--color-muted: #6a7162;
+	--color-border: #e4e7df;
 }
 
 @layer base {
@@ -57,7 +86,7 @@
 
 	body {
 		font-family: var(--font-sans);
-		color: var(--color-stone-900);
+		color: var(--color-stone-950);
 		background-color: var(--color-surface);
 		-webkit-font-smoothing: antialiased;
 		-moz-osx-font-smoothing: grayscale;

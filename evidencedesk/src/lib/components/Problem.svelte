@@ -6,7 +6,7 @@
 				The problem
 			</p>
 			<h2
-				class="text-3xl font-extrabold leading-tight tracking-tight text-stone-900 md:text-4xl">
+				class="font-display text-3xl font-extrabold leading-tight tracking-tight text-stone-900 md:text-4xl">
 				A minister deletes a tweet.
 			</h2>
 			<p class="mt-6 text-lg leading-relaxed text-stone-500">
@@ -71,7 +71,7 @@
 						height="20"
 						viewBox="0 0 24 24"
 						fill="none"
-						stroke="#57534e"
+						stroke="#535a4c"
 						stroke-width="2"
 						stroke-linecap="round"
 						stroke-linejoin="round">
