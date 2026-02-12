@@ -31,7 +31,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#454e38"
+							stroke="#3a3681"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">
@@ -55,7 +55,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#454e38"
+							stroke="#3a3681"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">
@@ -80,7 +80,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#454e38"
+							stroke="#3a3681"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">
@@ -114,7 +114,7 @@
 							height="20"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#454e38"
+							stroke="#3a3681"
 							stroke-width="2"
 							stroke-linecap="round"
 							stroke-linejoin="round">

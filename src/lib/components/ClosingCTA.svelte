@@ -4,19 +4,19 @@
 	const t = useTranslations();
 </script>
 
-<section id="contact" class="bg-stone-800 py-20 md:py-28">
+<section id="contact" class="bg-sage-800 py-20 md:py-28">
 	<div class="mx-auto max-w-6xl px-6 text-center">
 		<h2
 			class="font-display text-3xl font-extrabold tracking-tight text-white md:text-4xl">
 			{t.closingCta.headline}
 		</h2>
-		<p class="mt-4 text-lg text-stone-400">
+		<p class="mt-4 text-lg text-sage-300">
 			{t.closingCta.description}
 		</p>
 		<div class="mt-10">
 			<a
 				href="mailto:hello@evidencedesk.app"
-				class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-sm font-bold text-stone-900 transition-colors hover:bg-stone-100">
+				class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-sm font-bold text-sage-900 transition-colors hover:bg-sage-50">
 				{t.closingCta.cta}
 				<svg
 					width="16"

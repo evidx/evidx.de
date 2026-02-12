@@ -33,7 +33,7 @@
 		<div class="mb-4 flex flex-wrap gap-2">
 			{#each cs.tags as tag}
 				<span
-					class="rounded-full bg-sand-100 px-3 py-1 text-xs font-medium text-stone-500"
+					class="rounded-full bg-secondary-50 px-3 py-1 text-xs font-medium text-secondary-500"
 					>{tag}</span>
 			{/each}
 		</div>
@@ -79,12 +79,12 @@
 			<p class="mt-3 leading-relaxed text-stone-600">{cs.next}</p>
 		</div>
 
-		<div class="mt-16 rounded-2xl bg-stone-800 p-8 text-center md:p-12">
+		<div class="mt-16 rounded-2xl bg-sage-800 p-8 text-center md:p-12">
 			<h3 class="text-xl font-bold text-white">{shared.readyHeadline}</h3>
-			<p class="mt-2 text-stone-400">{cs.readyDescription}</p>
+			<p class="mt-2 text-sage-300">{cs.readyDescription}</p>
 			<a
 				href="mailto:hello@evidencedesk.app"
-				class="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-stone-900 transition-colors hover:bg-stone-100">
+				class="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-sage-900 transition-colors hover:bg-sage-50">
 				{shared.getInTouch}
 				<svg
 					width="16"

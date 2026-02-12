@@ -28,7 +28,7 @@
 					<div class="mb-4 flex flex-wrap gap-2">
 						{#each study.tags as tag}
 							<span
-								class="rounded-full bg-sand-100 px-3 py-1 text-xs font-medium text-stone-500"
+								class="rounded-full bg-secondary-50 px-3 py-1 text-xs font-medium text-secondary-500"
 								>{tag}</span>
 						{/each}
 					</div>

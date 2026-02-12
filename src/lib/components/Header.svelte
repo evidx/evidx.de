@@ -39,7 +39,7 @@
 	<div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
 		<a href="/{locale}/" class="flex items-center gap-2">
 			<div
-				class="flex h-8 w-8 items-center justify-center rounded-lg bg-stone-900">
+				class="flex h-8 w-8 items-center justify-center rounded-lg bg-sage-500">
 				<svg
 					width="18"
 					height="18"
@@ -77,7 +77,7 @@
 				>{otherLocale}</a> -->
 			<a
 				href="#contact"
-				class="rounded-full bg-stone-900 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-stone-800">
+				class="rounded-full bg-sage-500 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-sage-600">
 				{t.header.talkToUs}
 			</a>
 		</nav>
@@ -133,7 +133,7 @@
 					onclick={() => (mobileMenuOpen = false)}>{otherLocale}</a>
 				<a
 					href="#contact"
-					class="inline-block rounded-full bg-stone-900 px-5 py-2 text-center text-sm font-medium text-white"
+					class="inline-block rounded-full bg-sage-500 px-5 py-2 text-center text-sm font-medium text-white"
 					onclick={() => (mobileMenuOpen = false)}>
 					{t.header.talkToUs}
 				</a>

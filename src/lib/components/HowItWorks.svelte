@@ -25,10 +25,10 @@
 				class="group relative rounded-2xl border border-stone-100 bg-sand-50 p-8 transition-all hover:border-stone-200 hover:bg-sand-100">
 				<div class="mb-6 flex items-center gap-3">
 					<div
-						class="flex h-10 w-10 items-center justify-center rounded-xl bg-stone-900 text-sm font-bold text-white">
+						class="flex h-10 w-10 items-center justify-center rounded-xl bg-sage-500 text-sm font-bold text-white">
 						1
 					</div>
-					<div class="h-px flex-1 bg-stone-200"></div>
+					<div class="h-px flex-1 bg-sage-200"></div>
 				</div>
 				<h3 class="mb-3 text-lg font-bold text-stone-900">
 					{t.howItWorks.captureTitle}
@@ -53,7 +53,7 @@
 								height="24"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#454e38"
+								stroke="#3a3681"
 								stroke-width="2"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -74,10 +74,10 @@
 				class="group relative rounded-2xl border border-stone-100 bg-sand-50 p-8 transition-all hover:border-stone-200 hover:bg-sand-100">
 				<div class="mb-6 flex items-center gap-3">
 					<div
-						class="flex h-10 w-10 items-center justify-center rounded-xl bg-stone-900 text-sm font-bold text-white">
+						class="flex h-10 w-10 items-center justify-center rounded-xl bg-sage-500 text-sm font-bold text-white">
 						2
 					</div>
-					<div class="h-px flex-1 bg-stone-200"></div>
+					<div class="h-px flex-1 bg-sage-200"></div>
 				</div>
 				<h3 class="mb-3 text-lg font-bold text-stone-900">
 					{t.howItWorks.verifyTitle}
@@ -93,7 +93,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#454e38"
+								stroke="#3a3681"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -109,7 +109,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#454e38"
+								stroke="#3a3681"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -125,7 +125,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#454e38"
+								stroke="#3a3681"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -141,7 +141,7 @@
 								height="16"
 								viewBox="0 0 24 24"
 								fill="none"
-								stroke="#454e38"
+								stroke="#3a3681"
 								stroke-width="2.5"
 								stroke-linecap="round"
 								stroke-linejoin="round">
@@ -160,10 +160,10 @@
 				class="group relative rounded-2xl border border-stone-100 bg-sand-50 p-8 transition-all hover:border-stone-200 hover:bg-sand-100">
 				<div class="mb-6 flex items-center gap-3">
 					<div
-						class="flex h-10 w-10 items-center justify-center rounded-xl bg-stone-900 text-sm font-bold text-white">
+						class="flex h-10 w-10 items-center justify-center rounded-xl bg-sage-500 text-sm font-bold text-white">
 						3
 					</div>
-					<div class="h-px flex-1 bg-stone-200"></div>
+					<div class="h-px flex-1 bg-sage-200"></div>
 				</div>
 				<h3 class="mb-3 text-lg font-bold text-stone-900">
 					{t.howItWorks.shareTitle}
@@ -194,7 +194,7 @@
 							height="14"
 							viewBox="0 0 24 24"
 							fill="none"
-							stroke="#454e38"
+							stroke="#3a3681"
 							stroke-width="2.5"
 							stroke-linecap="round"
 							stroke-linejoin="round">

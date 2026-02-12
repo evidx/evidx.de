@@ -78,7 +78,7 @@
 						height="20"
 						viewBox="0 0 24 24"
 						fill="none"
-						stroke="#535a4c"
+						stroke="#3b3b5a"
 						stroke-width="2"
 						stroke-linecap="round"
 						stroke-linejoin="round">

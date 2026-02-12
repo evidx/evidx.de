@@ -177,8 +177,8 @@
 							border: 2px solid {phase === 'shaking' || phase === 'tampering'
 								? '#ef4444'
 								: phase === 'preserved'
-									? '#889571'
-									: '#889571'};
+									? '#5b56b9'
+									: '#5b56b9'};
 							clip-path: inset(0 {100 - boxProgress * 100}% 0 0);
 						"></span>
 						<!-- Lock icon -->
@@ -229,7 +229,7 @@
 				<div class="mt-10 flex flex-wrap gap-4">
 					<a
 						href="#contact"
-						class="inline-flex items-center gap-2 rounded-full bg-stone-900 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-stone-800">
+						class="inline-flex items-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600">
 						{t.hero.ctaPrimary}
 						<svg
 							width="16"
@@ -273,10 +273,10 @@
 
 	<!-- Decorative blurs -->
 	<div
-		class="pointer-events-none absolute top-20 right-0 -z-10 h-125 w-125 rounded-full bg-sand-200 opacity-60 blur-3xl">
+		class="pointer-events-none absolute top-20 right-0 -z-10 h-125 w-125 rounded-full bg-sage-200 opacity-60 blur-3xl">
 	</div>
 	<div
-		class="pointer-events-none absolute bottom-0 left-1/4 -z-10 h-80 w-80 rounded-full bg-blush-100 opacity-50 blur-3xl">
+		class="pointer-events-none absolute bottom-0 left-1/4 -z-10 h-80 w-80 rounded-full bg-secondary-200 opacity-50 blur-3xl">
 	</div>
 </section>
 

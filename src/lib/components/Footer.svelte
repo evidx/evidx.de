@@ -12,7 +12,7 @@
 			<div>
 				<a href="/{locale}/" class="flex items-center gap-2">
 					<div
-						class="flex h-7 w-7 items-center justify-center rounded-md bg-stone-900">
+						class="flex h-7 w-7 items-center justify-center rounded-md bg-sage-500">
 						<svg
 							width="14"
 							height="14"
