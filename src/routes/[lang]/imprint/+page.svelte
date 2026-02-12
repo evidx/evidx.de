@@ -1,34 +1,34 @@
+<script lang="ts">
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
+</script>
+
 <svelte:head>
-	<title>Imprint — evidencedesk</title>
+	<title>{t.imprintPage.title} — evidencedesk</title>
 </svelte:head>
 
 <div class="pt-32 pb-20">
 	<div class="mx-auto max-w-2xl px-6">
 		<h1
 			class="font-display text-3xl font-extrabold tracking-tight text-stone-900">
-			Imprint
+			{t.imprintPage.title}
 		</h1>
-		<p class="mt-2 text-sm text-stone-400">Angaben gemäß § 5 TMG</p>
+		<p class="mt-2 text-sm text-stone-400">{t.imprintPage.subtitle}</p>
 
 		<div class="mt-12 space-y-10 text-sm leading-relaxed text-stone-600">
 			<section>
 				<h2
 					class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase">
-					Responsible
+					{t.imprintPage.responsibleLabel}
 				</h2>
-				<p>
-					evidencedesk<br />
-					[Your Name / Company Name]<br />
-					[Street Address]<br />
-					[Postal Code, City]<br />
-					Germany
-				</p>
+				<p class="whitespace-pre-line">{t.imprintPage.responsibleContent}</p>
 			</section>
 
 			<section>
 				<h2
 					class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase">
-					Contact
+					{t.imprintPage.contactLabel}
 				</h2>
 				<p>
 					Email: <a
@@ -41,50 +41,45 @@
 			<section>
 				<h2
 					class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase">
-					Represented by
+					{t.imprintPage.representedByLabel}
 				</h2>
-				<p>[Your Name], Geschäftsführer</p>
+				<p>{t.imprintPage.representedByContent}</p>
 			</section>
 
 			<section>
 				<h2
 					class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase">
-					VAT ID
+					{t.imprintPage.vatLabel}
 				</h2>
-				<p>USt-IdNr.: [DE XXXXXXXXX]</p>
+				<p>{t.imprintPage.vatContent}</p>
 			</section>
 
 			<section>
 				<h2
 					class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase">
-					Responsible for content (§ 18 Abs. 2 MStV)
+					{t.imprintPage.contentResponsibleLabel}
 				</h2>
-				<p>
-					[Your Name]<br />
-					[Address as above]
+				<p class="whitespace-pre-line">
+					{t.imprintPage.contentResponsibleContent}
 				</p>
 			</section>
 
 			<section>
 				<h2
 					class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase">
-					Dispute Resolution
+					{t.imprintPage.disputeLabel}
 				</h2>
 				<p>
-					The European Commission provides a platform for online dispute
-					resolution (OS):
+					{t.imprintPage.disputeContent}
 					<a
 						href="https://ec.europa.eu/consumers/odr"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="text-stone-900 underline decoration-stone-300 underline-offset-2 hover:decoration-stone-900">
 						ec.europa.eu/consumers/odr
-					</a>.
+					</a>
 				</p>
-				<p class="mt-2">
-					We are not willing or obliged to participate in dispute resolution
-					proceedings before a consumer arbitration board.
-				</p>
+				<p class="mt-2">{t.imprintPage.disputeNote}</p>
 			</section>
 		</div>
 	</div>

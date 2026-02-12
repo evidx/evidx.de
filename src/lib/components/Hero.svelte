@@ -1,5 +1,8 @@
 <script lang="ts">
 	import screenshotImg from '$lib/assets/desktop_app_screenshot.png';
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
 
 	type Phase =
 		| 'idle'
@@ -22,8 +25,8 @@
 	let scrollProgress = $state(0);
 	let sectionEl: HTMLElement | undefined = $state();
 
-	const originalWord = 'evidence';
-	const fakeWord = 'opinion';
+	const originalWord = t.hero.evidence;
+	const fakeWord = t.hero.opinion;
 	let displayWord = $state(originalWord);
 
 	function sleep(ms: number): Promise<void> {
@@ -144,11 +147,11 @@
 			<div>
 				<p
 					class="mb-4 text-sm font-medium tracking-wide text-stone-500 uppercase">
-					For investigative newsrooms
+					{t.hero.tagline}
 				</p>
 				<h1
 					class="font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-stone-900 md:text-6xl">
-					Your journalists find the&nbsp;
+					{t.hero.headlinePre}
 					<span class="relative inline-block">
 						<!-- The preserved word -->
 						<span
@@ -218,18 +221,16 @@
 						{/if}
 					</span>.
 					<br />
-					<span class="text-stone-400">We make sure it holds&nbsp;up.</span>
+					<span class="text-stone-400">{t.hero.headlinePost}</span>
 				</h1>
 				<p class="mt-8 max-w-lg text-lg leading-relaxed text-stone-500">
-					Capture, cryptographically sign, and preserve web content — creating
-					tamper-evident archives that hold up under scrutiny. On your
-					infrastructure, under your control.
+					{t.hero.description}
 				</p>
 				<div class="mt-10 flex flex-wrap gap-4">
 					<a
 						href="#contact"
 						class="inline-flex items-center gap-2 rounded-full bg-stone-900 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-stone-800">
-						Talk to us
+						{t.hero.ctaPrimary}
 						<svg
 							width="16"
 							height="16"
@@ -245,7 +246,7 @@
 					<a
 						href="#how-it-works"
 						class="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-7 py-3.5 text-sm font-semibold text-stone-700 transition-colors hover:bg-stone-50">
-						See how it works
+						{t.hero.ctaSecondary}
 					</a>
 				</div>
 			</div>
@@ -263,7 +264,7 @@
 				<div class="relative w-full max-w-lg">
 					<img
 						src={screenshotImg}
-						alt="evidencedesk desktop application"
+						alt={t.hero.screenshotAlt}
 						class="w-full rounded-xl border border-stone-200 shadow-2xl shadow-stone-200/50" />
 				</div>
 			</div>

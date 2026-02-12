@@ -1,9 +1,16 @@
+<script lang="ts">
+	import { useTranslations, getLocale } from '$lib/i18n';
+
+	const t = useTranslations();
+	const locale = getLocale();
+</script>
+
 <footer class="border-t border-sand-200 bg-sand-100">
 	<div class="mx-auto max-w-6xl px-6 py-12">
 		<div
 			class="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
 			<div>
-				<a href="/" class="flex items-center gap-2">
+				<a href="/{locale}/" class="flex items-center gap-2">
 					<div
 						class="flex h-7 w-7 items-center justify-center rounded-md bg-stone-900">
 						<svg
@@ -23,29 +30,30 @@
 						>evidencedesk</span>
 				</a>
 				<p class="mt-2 text-sm text-stone-500">
-					Preserve web evidence, cryptographically signed.
+					{t.footer.tagline}
 				</p>
 			</div>
 
 			<nav class="flex flex-wrap gap-6 text-sm">
 				<a
-					href="/imprint"
+					href="/{locale}/imprint"
 					class="text-stone-500 transition-colors hover:text-stone-900"
-					>Imprint</a>
+					>{t.footer.imprint}</a>
 				<a
-					href="/privacy"
+					href="/{locale}/privacy"
 					class="text-stone-500 transition-colors hover:text-stone-900"
-					>Privacy</a>
+					>{t.footer.privacy}</a>
 				<a
 					href="mailto:hello@evidencedesk.app"
 					class="text-stone-500 transition-colors hover:text-stone-900"
-					>Contact</a>
+					>{t.footer.contact}</a>
 			</nav>
 		</div>
 
 		<div class="mt-8 border-t border-stone-100 pt-6">
 			<p class="text-xs text-stone-400">
-				&copy; {new Date().getFullYear()} evidencedesk. All rights reserved.
+				&copy; {new Date().getFullYear()} evidencedesk. {t.footer
+					.allRightsReserved}
 			</p>
 		</div>
 	</div>

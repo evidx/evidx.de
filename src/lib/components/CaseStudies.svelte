@@ -1,24 +1,8 @@
 <script lang="ts">
-	const caseStudies = [
-		{
-			slug: 'investigative-newsroom',
-			title: 'National investigative newsroom',
-			subtitle:
-				'How a leading newsroom preserved critical evidence for a political accountability story',
-			tags: ['Investigative', 'Political reporting', 'On-premises'],
-			quote:
-				'"We needed evidence that would hold up — not just for our editors, but for the courts."',
-		},
-		{
-			slug: 'regional-broadcaster',
-			title: 'Regional public broadcaster',
-			subtitle:
-				'Integrating evidence preservation into daily editorial workflows across multiple desks',
-			tags: ['Broadcasting', 'Team workflows', 'GDPR-compliant'],
-			quote:
-				'"evidencedesk changed how our teams think about sourcing online content."',
-		},
-	];
+	import { useTranslations, getLocale } from '$lib/i18n';
+
+	const t = useTranslations();
+	const locale = getLocale();
 </script>
 
 <section
@@ -28,18 +12,18 @@
 		<div class="mb-16 text-center">
 			<p
 				class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase">
-				Case studies
+				{t.caseStudies.label}
 			</p>
 			<h2
 				class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
-				How newsrooms use evidencedesk
+				{t.caseStudies.headline}
 			</h2>
 		</div>
 
 		<div class="grid gap-8 md:grid-cols-2">
-			{#each caseStudies as study}
+			{#each t.caseStudies.studies as study}
 				<a
-					href="/case-studies/{study.slug}"
+					href="/{locale}/case-studies/{study.slug}"
 					class="group rounded-2xl border border-sand-200 bg-white p-8 transition-all duration-200 hover:border-sage-200 hover:shadow-lg hover:shadow-sage-100">
 					<div class="mb-4 flex flex-wrap gap-2">
 						{#each study.tags as tag}
@@ -61,7 +45,7 @@
 					</blockquote>
 					<div
 						class="mt-6 flex items-center gap-2 text-sm font-semibold text-sage-700 opacity-0 transition-opacity group-hover:opacity-100">
-						Read case study
+						{t.caseStudies.readCaseStudy}
 						<svg
 							width="16"
 							height="16"

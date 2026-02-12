@@ -1,66 +1,8 @@
 <script lang="ts">
-	const features = [
-		{
-			category: 'Capture',
-			items: [
-				{
-					title: 'One-click browser capture',
-					description:
-						'Capture directly from your browser session — including paywalled and authenticated content.',
-				},
-				{
-					title: 'Full WACZ archive',
-					description:
-						'Page, assets, DOM snapshot, screenshot, and video via yt-dlp — everything preserved.',
-				},
-				{
-					title: 'Tamper-evident from capture',
-					description:
-						'Integrity is established at the moment of capture, not after the fact.',
-				},
-			],
-		},
-		{
-			category: 'Sign',
-			items: [
-				{
-					title: 'C2PA cryptographic signing',
-					description:
-						'The same open standard used by major international newsrooms and media organizations.',
-				},
-				{
-					title: 'Server-witnessed timestamps',
-					description:
-						'Timestamps tied to your domain, providing independent proof of when content was archived.',
-				},
-				{
-					title: 'Verifiable chain of custody',
-					description:
-						'From capture to publication — every step is auditable and transparent.',
-				},
-			],
-		},
-		{
-			category: 'Control',
-			items: [
-				{
-					title: 'Private by default',
-					description:
-						'Nothing leaves your machine unless you choose. Your archives, your infrastructure.',
-				},
-				{
-					title: 'Team workspace',
-					description:
-						'Share and manage archives within your newsroom, with role-based access control.',
-				},
-				{
-					title: 'Interactive replay',
-					description:
-						'Share a live, explorable version of the archived page — fully verifiable.',
-				},
-			],
-		},
-	];
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
+	const features = t.features.categories;
 
 	let gridEl: HTMLDivElement | undefined = $state();
 	let highlightStyle = $state('opacity: 0;');
@@ -92,11 +34,11 @@
 		<div class="mb-16 text-center">
 			<p
 				class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase">
-				Features
+				{t.features.label}
 			</p>
 			<h2
 				class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
-				Everything you need to preserve evidence
+				{t.features.headline}
 			</h2>
 		</div>
 
@@ -111,11 +53,11 @@
 				style={highlightStyle}>
 			</div>
 
-			{#each features as group (group.category)}
+			{#each features as group (group.name)}
 				<div>
 					<h3
 						class="mb-4 pt-2 text-xs font-bold tracking-widest text-stone-400 uppercase">
-						{group.category}
+						{group.name}
 					</h3>
 					{#each group.items as feature (feature.title)}
 						<!-- svelte-ignore a11y_no_static_element_interactions -->

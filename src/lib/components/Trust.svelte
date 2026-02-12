@@ -1,18 +1,23 @@
+<script lang="ts">
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
+</script>
+
 <section class="border-t border-sand-200 bg-sand-50 py-20 md:py-28">
 	<div class="mx-auto max-w-6xl px-6">
 		<div class="mx-auto max-w-3xl">
 			<div class="mb-12 text-center">
 				<p
 					class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase">
-					Trust & Compliance
+					{t.trust.label}
 				</p>
 				<h2
 					class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
-					Your data never touches our servers
+					{t.trust.headline}
 				</h2>
 				<p class="mt-4 text-lg text-stone-500">
-					On-premises deployment means your evidence stays on your
-					infrastructure. Always.
+					{t.trust.description}
 				</p>
 			</div>
 
@@ -33,10 +38,11 @@
 							<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
 						</svg>
 					</div>
-					<h3 class="mb-1 text-sm font-bold text-stone-900">GDPR-compliant</h3>
+					<h3 class="mb-1 text-sm font-bold text-stone-900">
+						{t.trust.cards[0].title}
+					</h3>
 					<p class="text-sm text-stone-500">
-						Built in Germany, designed for European data protection standards
-						from day one.
+						{t.trust.cards[0].description}
 					</p>
 				</div>
 
@@ -57,10 +63,11 @@
 								d="M7 11V7a5 5 0 0 1 10 0v4" />
 						</svg>
 					</div>
-					<h3 class="mb-1 text-sm font-bold text-stone-900">eIDAS-aligned</h3>
+					<h3 class="mb-1 text-sm font-bold text-stone-900">
+						{t.trust.cards[1].title}
+					</h3>
 					<p class="text-sm text-stone-500">
-						Cryptographic signatures aligned with European electronic
-						identification standards.
+						{t.trust.cards[1].description}
 					</p>
 				</div>
 
@@ -90,10 +97,11 @@
 								y2="18" />
 						</svg>
 					</div>
-					<h3 class="mb-1 text-sm font-bold text-stone-900">On-premises</h3>
+					<h3 class="mb-1 text-sm font-bold text-stone-900">
+						{t.trust.cards[2].title}
+					</h3>
 					<p class="text-sm text-stone-500">
-						Deploy on your own infrastructure. No cloud dependency, no
-						third-party data access.
+						{t.trust.cards[2].description}
 					</p>
 				</div>
 
@@ -119,9 +127,11 @@
 								y2="13" /><line x1="16" y1="17" x2="8" y2="17" />
 						</svg>
 					</div>
-					<h3 class="mb-1 text-sm font-bold text-stone-900">Open standards</h3>
+					<h3 class="mb-1 text-sm font-bold text-stone-900">
+						{t.trust.cards[3].title}
+					</h3>
 					<p class="text-sm text-stone-500">
-						Built on WACZ and C2PA — open formats that prevent vendor lock-in.
+						{t.trust.cards[3].description}
 					</p>
 				</div>
 			</div>

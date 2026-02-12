@@ -1,18 +1,23 @@
+<script lang="ts">
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
+</script>
+
 <section id="contact" class="bg-stone-800 py-20 md:py-28">
 	<div class="mx-auto max-w-6xl px-6 text-center">
 		<h2
 			class="font-display text-3xl font-extrabold tracking-tight text-white md:text-4xl">
-			Let's talk about your newsroom.
+			{t.closingCta.headline}
 		</h2>
 		<p class="mt-4 text-lg text-stone-400">
-			We help investigative teams preserve the evidence that matters. Tell us
-			about your workflow.
+			{t.closingCta.description}
 		</p>
 		<div class="mt-10">
 			<a
 				href="mailto:hello@evidencedesk.app"
 				class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-sm font-bold text-stone-900 transition-colors hover:bg-stone-100">
-				Get in touch
+				{t.closingCta.cta}
 				<svg
 					width="16"
 					height="16"

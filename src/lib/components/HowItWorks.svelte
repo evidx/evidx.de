@@ -1,3 +1,9 @@
+<script lang="ts">
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
+</script>
+
 <section
 	id="how-it-works"
 	class="border-t border-sand-200 bg-sand-50 py-20 md:py-28">
@@ -5,11 +11,11 @@
 		<div class="mb-16 text-center">
 			<p
 				class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase">
-				How it works
+				{t.howItWorks.label}
 			</p>
 			<h2
 				class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl">
-				Capture. Verify. Share.
+				{t.howItWorks.headline}
 			</h2>
 		</div>
 
@@ -24,10 +30,11 @@
 					</div>
 					<div class="h-px flex-1 bg-stone-200"></div>
 				</div>
-				<h3 class="mb-3 text-lg font-bold text-stone-900">Capture</h3>
+				<h3 class="mb-3 text-lg font-bold text-stone-900">
+					{t.howItWorks.captureTitle}
+				</h3>
 				<p class="text-sm leading-relaxed text-stone-500">
-					Save online sources as complete web archives—directly from your
-					browser. Works with paywalled and authenticated content.
+					{t.howItWorks.captureDesc}
 				</p>
 				<div class="mt-6 rounded-xl border border-stone-100 bg-white p-4">
 					<div class="flex items-center gap-3">
@@ -72,11 +79,11 @@
 					</div>
 					<div class="h-px flex-1 bg-stone-200"></div>
 				</div>
-				<h3 class="mb-3 text-lg font-bold text-stone-900">Verify</h3>
+				<h3 class="mb-3 text-lg font-bold text-stone-900">
+					{t.howItWorks.verifyTitle}
+				</h3>
 				<p class="text-sm leading-relaxed text-stone-500">
-					Every archive is cryptographically signed via C2PA—the same standard
-					used by major international newsrooms. Tamper-evident from moment of
-					capture.
+					{t.howItWorks.verifyDesc}
 				</p>
 				<div class="mt-6 rounded-xl border border-stone-100 bg-white p-4">
 					<div class="space-y-2 py-4">
@@ -93,7 +100,8 @@
 								<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline
 									points="22 4 12 14.01 9 11.01" />
 							</svg>
-							<span class="text-xs text-stone-500">C2PA signature valid</span>
+							<span class="text-xs text-stone-500"
+								>{t.howItWorks.c2paValid}</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg
@@ -108,7 +116,8 @@
 								<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline
 									points="22 4 12 14.01 9 11.01" />
 							</svg>
-							<span class="text-xs text-stone-500">Timestamp verified</span>
+							<span class="text-xs text-stone-500"
+								>{t.howItWorks.timestampVerified}</span>
 						</div>
 						<div class="flex items-center gap-2">
 							<svg
@@ -139,7 +148,8 @@
 								<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline
 									points="22 4 12 14.01 9 11.01" />
 							</svg>
-							<span class="text-xs text-stone-500">Content unmodified</span>
+							<span class="text-xs text-stone-500"
+								>{t.howItWorks.contentUnmodified}</span>
 						</div>
 					</div>
 				</div>
@@ -155,10 +165,11 @@
 					</div>
 					<div class="h-px flex-1 bg-stone-200"></div>
 				</div>
-				<h3 class="mb-3 text-lg font-bold text-stone-900">Share</h3>
+				<h3 class="mb-3 text-lg font-bold text-stone-900">
+					{t.howItWorks.shareTitle}
+				</h3>
 				<p class="text-sm leading-relaxed text-stone-500">
-					Publish authenticated, interactive capsules in your story. Anyone can
-					verify—no special software required.
+					{t.howItWorks.shareDesc}
 				</p>
 				<div class="mt-6 rounded-xl border border-stone-100 bg-white p-4">
 					<div class="flex items-center justify-center py-4">
@@ -191,7 +202,7 @@
 								d="m9 12 2 2 4-4" />
 						</svg>
 						<span class="text-xs font-medium text-sage-700"
-							>Verifiable by anyone</span>
+							>{t.howItWorks.verifiableByAnyone}</span>
 					</div>
 				</div>
 			</div>

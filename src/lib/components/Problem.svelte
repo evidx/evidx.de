@@ -1,18 +1,22 @@
+<script lang="ts">
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
+</script>
+
 <section class="py-20 md:py-28">
 	<div class="mx-auto max-w-6xl px-6">
 		<div class="mx-auto max-w-2xl text-center">
 			<p
 				class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase">
-				The problem
+				{t.problem.label}
 			</p>
 			<h2
 				class="font-display text-3xl font-extrabold leading-tight tracking-tight text-stone-900 md:text-4xl">
-				A minister deletes a tweet.
+				{t.problem.headline}
 			</h2>
 			<p class="mt-6 text-lg leading-relaxed text-stone-500">
-				A company quietly rewrites a press release. A product listing changes
-				overnight. The evidence your team found this morning may be gone by
-				afternoon — and a screenshot won't hold up in court.
+				{t.problem.description}
 			</p>
 		</div>
 
@@ -35,9 +39,11 @@
 							d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
 					</svg>
 				</div>
-				<h3 class="text-sm font-bold text-stone-900">Deleted</h3>
+				<h3 class="text-sm font-bold text-stone-900">
+					{t.problem.deletedTitle}
+				</h3>
 				<p class="mt-2 text-sm leading-relaxed text-stone-500">
-					Pages vanish. Tweets disappear. Server errors replace evidence.
+					{t.problem.deletedDesc}
 				</p>
 			</div>
 			<div class="bg-sand-100 p-8">
@@ -56,10 +62,11 @@
 							d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
 					</svg>
 				</div>
-				<h3 class="text-sm font-bold text-stone-900">Altered</h3>
+				<h3 class="text-sm font-bold text-stone-900">
+					{t.problem.alteredTitle}
+				</h3>
 				<p class="mt-2 text-sm leading-relaxed text-stone-500">
-					Press releases rewritten. Product pages quietly updated. No trace
-					left.
+					{t.problem.alteredDesc}
 				</p>
 			</div>
 			<div
@@ -81,10 +88,11 @@
 							r="1.5" /><path d="m21 15-5-5L5 21" />
 					</svg>
 				</div>
-				<h3 class="text-sm font-bold text-stone-900">Unverifiable</h3>
+				<h3 class="text-sm font-bold text-stone-900">
+					{t.problem.unverifiableTitle}
+				</h3>
 				<p class="mt-2 text-sm leading-relaxed text-stone-500">
-					Screenshots can be faked. Archive.org can be slow, incomplete, or
-					blocked.
+					{t.problem.unverifiableDesc}
 				</p>
 			</div>
 		</div>

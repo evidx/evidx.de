@@ -1,0 +1,16 @@
+import { isLocale, defaultLocale } from '$lib/i18n';
+import type { Handle } from '@sveltejs/kit';
+
+export const handle: Handle = async ({ event, resolve }) => {
+	// Extract locale from route params (e.g. /en/..., /de/...)
+	const lang = event.params.lang;
+	const locale = lang && isLocale(lang) ? lang : defaultLocale;
+
+	// Store locale in event.locals for use in load functions
+	event.locals.locale = locale;
+
+	// Set the <html lang="..."> attribute dynamically
+	return resolve(event, {
+		transformPageChunk: ({ html }) => html.replace('lang="en"', `lang="${locale}"`)
+	});
+};

@@ -1,6 +1,9 @@
 <script lang="ts">
 	import mizLogo from '$lib/assets/miz-logo_v0_schrift_unten_GRAU-ROT.png';
 	import prototypeFundLogo from '$lib/assets/Prototype_Fund_Logo_2025.svg';
+	import { useTranslations } from '$lib/i18n';
+
+	const t = useTranslations();
 
 	const partners = [
 		{
@@ -20,7 +23,7 @@
 	<div class="mx-auto max-w-6xl px-6">
 		<p
 			class="mb-8 text-center text-xs font-medium tracking-widest text-stone-400 uppercase">
-			Supported by
+			{t.partners.supportedBy}
 		</p>
 		<div class="flex flex-wrap items-center justify-center gap-x-16 gap-y-8">
 			{#each partners as partner}
