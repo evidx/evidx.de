@@ -43,6 +43,7 @@
 }
 
 @theme {
+  --text-sm: 1rem;
   --font-sans: Arial, Helvetica, ui-sans-serif, sans-serif;
   --font-display: "Equity", ui-serif, Georgia, serif;
   --font-heading: "Clash Grotesk", Arial, Helvetica, sans-serif;
