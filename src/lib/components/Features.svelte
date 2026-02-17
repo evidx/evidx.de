@@ -56,7 +56,7 @@
 			{#each features as group (group.name)}
 				<div>
 					<h3
-						class="mb-4 pt-2 text-xs font-bold tracking-widest text-stone-400 uppercase">
+						class="mb-4 px-4 pt-2 text-xs font-bold tracking-widest text-stone-400 uppercase">
 						{group.name}
 					</h3>
 					{#each group.items as feature (feature.title)}
@@ -64,7 +64,7 @@
 						<div
 							class="relative z-10 cursor-default rounded-xl px-4 py-4 transition-colors duration-150"
 							onmouseenter={handleMouseEnter}>
-							<h4 class="mb-1 text-sm font-bold text-stone-900">
+							<h4 class="mb-1 text-sm font-medium text-stone-900">
 								{feature.title}
 							</h4>
 							<p class="text-sm leading-relaxed text-stone-500">

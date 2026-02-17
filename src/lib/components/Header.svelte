@@ -53,7 +53,7 @@
 					<path d="m9 12 2 2 4-4" />
 				</svg>
 			</div>
-			<span class="text-lg font-bold tracking-tight text-stone-900"
+			<span class="font-heading text-lg font-semibold tracking-tight text-stone-900"
 				>evidencedesk</span>
 		</a>
 

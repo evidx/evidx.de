@@ -26,7 +26,7 @@
 							<path d="m9 12 2 2 4-4" />
 						</svg>
 					</div>
-					<span class="text-sm font-bold tracking-tight text-stone-900"
+					<span class="font-heading text-sm font-semibold tracking-tight text-stone-900"
 						>evidencedesk</span>
 				</a>
 				<p class="mt-2 text-sm text-stone-500">
