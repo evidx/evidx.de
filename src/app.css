@@ -1,132 +1,132 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
 /* Equity – display / hero font */
 @font-face {
-	font-family: 'Equity';
-	src: url('/WOFF2 font files (best for web)/Equity A/equity_a_regular.woff2') format('woff2');
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
+  font-family: "Equity";
+  src: url("/EquityA/equity_a_regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-	font-family: 'Equity';
-	src: url('/WOFF2 font files (best for web)/Equity A/equity_a_italic.woff2') format('woff2');
-	font-weight: 400;
-	font-style: italic;
-	font-display: swap;
+  font-family: "Equity";
+  src: url("/EquityA/equity_a_italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
 }
 
 @font-face {
-	font-family: 'Equity';
-	src: url('/WOFF2 font files (best for web)/Equity A/equity_a_bold.woff2') format('woff2');
-	font-weight: 700;
-	font-style: normal;
-	font-display: swap;
+  font-family: "Equity";
+  src: url("/EquityA/equity_a_bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-	font-family: 'Equity';
-	src: url('/WOFF2 font files (best for web)/Equity A/equity_a_bold_italic.woff2') format('woff2');
-	font-weight: 700;
-	font-style: italic;
-	font-display: swap;
+  font-family: "Equity";
+  src: url("/EquityA/equity_a_bold_italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* Clash Grotesk – logo & subheadings */
 @font-face {
-	font-family: 'Clash Grotesk';
-	src: url('/ClashGrotesk_Complete/Fonts/WEB/fonts/ClashGrotesk-Variable.woff2') format('woff2');
-	font-weight: 200 700;
-	font-style: normal;
-	font-display: swap;
+  font-family: "Clash Grotesk";
+  src: url("/ClashGrotesk/ClashGrotesk-Variable.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
 }
 
 @theme {
-	--font-sans: Arial, Helvetica, ui-sans-serif, sans-serif;
-	--font-display: 'Equity', ui-serif, Georgia, serif;
-	--font-heading: 'Clash Grotesk', Arial, Helvetica, sans-serif;
-	--font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-sans: Arial, Helvetica, ui-sans-serif, sans-serif;
+  --font-display: "Equity", ui-serif, Georgia, serif;
+  --font-heading: "Clash Grotesk", Arial, Helvetica, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-	/* Text / dark scale – derived from --text: #060710 */
-	--color-stone-50: #ededf5;
-	--color-stone-100: #d5d5e4;
-	--color-stone-200: #b0b0c6;
-	--color-stone-300: #8b8ba9;
-	--color-stone-400: #67678c;
-	--color-stone-500: #4c4c72;
-	--color-stone-600: #3b3b5a;
-	--color-stone-700: #2c2c43;
-	--color-stone-800: #1c1c2e;
-	--color-stone-900: #10101d;
-	--color-stone-950: #060710;
+  /* Text / dark scale – derived from --text: #060710 */
+  --color-stone-50: #ededf5;
+  --color-stone-100: #d5d5e4;
+  --color-stone-200: #b0b0c6;
+  --color-stone-300: #8b8ba9;
+  --color-stone-400: #67678c;
+  --color-stone-500: #4c4c72;
+  --color-stone-600: #3b3b5a;
+  --color-stone-700: #2c2c43;
+  --color-stone-800: #1c1c2e;
+  --color-stone-900: #10101d;
+  --color-stone-950: #060710;
 
-	/* Primary – derived from --primary: #5b56b9 */
-	--color-sage-50: #f0effa;
-	--color-sage-100: #deddf5;
-	--color-sage-200: #c0bbeb;
-	--color-sage-300: #a19bdd;
-	--color-sage-400: #827bce;
-	--color-sage-500: #5b56b9;
-	--color-sage-600: #49449e;
-	--color-sage-700: #3a3681;
-	--color-sage-800: #2c2963;
-	--color-sage-900: #1e1c47;
+  /* Primary – derived from --primary: #5b56b9 */
+  --color-sage-50: #f0effa;
+  --color-sage-100: #deddf5;
+  --color-sage-200: #c0bbeb;
+  --color-sage-300: #a19bdd;
+  --color-sage-400: #827bce;
+  --color-sage-500: #5b56b9;
+  --color-sage-600: #49449e;
+  --color-sage-700: #3a3681;
+  --color-sage-800: #2c2963;
+  --color-sage-900: #1e1c47;
 
-	/* Surface / background – derived from --background: #f2f1f9 */
-	--color-sand-50: #f2f1f9;
-	--color-sand-100: #eae9f3;
-	--color-sand-200: #dddbe9;
-	--color-sand-300: #cac7db;
-	--color-sand-400: #b5b1c9;
+  /* Surface / background – derived from --background: #f2f1f9 */
+  --color-sand-50: #f2f1f9;
+  --color-sand-100: #eae9f3;
+  --color-sand-200: #dddbe9;
+  --color-sand-300: #cac7db;
+  --color-sand-400: #b5b1c9;
 
-	/* Accent – derived from --accent: #c2cb80 */
-	--color-blush-50: #f8f9ef;
-	--color-blush-100: #f0f2dc;
-	--color-blush-200: #e0e4ba;
-	--color-blush-300: #d1d69d;
-	--color-blush-400: #c2cb80;
-	--color-blush-500: #a5b054;
-	--color-blush-600: #889240;
-	--color-blush-700: #6b7630;
+  /* Accent – derived from --accent: #c2cb80 */
+  --color-blush-50: #f8f9ef;
+  --color-blush-100: #f0f2dc;
+  --color-blush-200: #e0e4ba;
+  --color-blush-300: #d1d69d;
+  --color-blush-400: #c2cb80;
+  --color-blush-500: #a5b054;
+  --color-blush-600: #889240;
+  --color-blush-700: #6b7630;
 
-	/* Secondary – derived from --secondary: #d6b49c */
-	--color-secondary-50: #faf6f1;
-	--color-secondary-100: #f3e9df;
-	--color-secondary-200: #e6d1c0;
-	--color-secondary-300: #d6b49c;
-	--color-secondary-400: #c5977a;
-	--color-secondary-500: #ae7c5e;
+  /* Secondary – derived from --secondary: #d6b49c */
+  --color-secondary-50: #faf6f1;
+  --color-secondary-100: #f3e9df;
+  --color-secondary-200: #e6d1c0;
+  --color-secondary-300: #d6b49c;
+  --color-secondary-400: #c5977a;
+  --color-secondary-500: #ae7c5e;
 
-	--color-primary: #060710;
-	--color-accent: #49449e;
-	--color-accent-light: #deddf5;
-	--color-surface: #f2f1f9;
-	--color-surface-alt: #eae9f3;
-	--color-muted: #4c4c72;
-	--color-border: #dddbe9;
+  --color-primary: #060710;
+  --color-accent: #49449e;
+  --color-accent-light: #deddf5;
+  --color-surface: #f2f1f9;
+  --color-surface-alt: #eae9f3;
+  --color-muted: #4c4c72;
+  --color-border: #dddbe9;
 }
 
 @layer base {
-	html {
-		scroll-behavior: smooth;
-	}
+  html {
+    scroll-behavior: smooth;
+  }
 
-	body {
-		font-family: var(--font-sans);
-		color: var(--color-stone-950);
-		background-color: var(--color-surface);
-		-webkit-font-smoothing: antialiased;
-		-moz-osx-font-smoothing: grayscale;
-	}
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-stone-950);
+    background-color: var(--color-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 
-	h3 {
-		font-family: var(--font-heading);
-		font-size: 1.375rem;
-	}
+  h3 {
+    font-family: var(--font-heading);
+    font-size: 1.375rem;
+  }
 
-	h4 {
-		font-family: var(--font-heading);
-		font-weight: 500;
-	}
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+  }
 }
