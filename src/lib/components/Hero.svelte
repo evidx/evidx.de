@@ -1,146 +1,12 @@
 <script lang="ts">
+  import { fly } from "svelte/transition";
   import screenshotImg from "$lib/assets/desktop_app_screenshot.png";
   import { useTranslations } from "$lib/i18n";
 
   const t = useTranslations();
-
-  type Phase =
-    | "idle"
-    | "boxing"
-    | "locking"
-    | "locked"
-    | "tampering"
-    | "shaking"
-    | "reverting"
-    | "preserved";
-
-  let phase = $state<Phase>("idle");
-  let boxProgress = $state(0); // 0–1 for border draw
-  let lockClosed = $state(false);
-  let tamperedWord = $state("");
-  let showTampered = $state(false);
-  let shaking = $state(false);
-  let entered = $state(false);
-  let entryDone = $state(false);
-  let scrollProgress = $state(0);
-  let sectionEl: HTMLElement | undefined = $state();
-
-  const originalWord = t.hero.evidence;
-  const fakeWord = t.hero.opinion;
-  let displayWord = $state(originalWord);
-
-  function sleep(ms: number): Promise<void> {
-    return new Promise((r) => setTimeout(r, ms));
-  }
-
-  async function animateBox() {
-    phase = "boxing";
-    const steps = 30;
-    for (let i = 1; i <= steps; i++) {
-      boxProgress = i / steps;
-      await sleep(20);
-    }
-  }
-
-  async function animateLock() {
-    phase = "locking";
-    await sleep(400);
-    lockClosed = true;
-    phase = "locked";
-    await sleep(800);
-  }
-
-  async function animateTamper() {
-    phase = "tampering";
-    // Type out the fake word character by character
-    showTampered = true;
-    tamperedWord = "";
-    for (let i = 0; i < fakeWord.length; i++) {
-      tamperedWord = fakeWord.slice(0, i + 1);
-      await sleep(70 + Math.random() * 40);
-    }
-    await sleep(300);
-  }
-
-  async function animateShake() {
-    phase = "shaking";
-    shaking = true;
-    await sleep(600);
-    shaking = false;
-  }
-
-  async function animateRevert() {
-    phase = "reverting";
-    showTampered = false;
-    tamperedWord = "";
-    displayWord = originalWord;
-    await sleep(200);
-    phase = "preserved";
-    await sleep(2000);
-  }
-
-  async function resetAndLoop() {
-    phase = "idle";
-    boxProgress = 0;
-    lockClosed = false;
-    showTampered = false;
-    tamperedWord = "";
-    displayWord = originalWord;
-    await sleep(2500);
-    runAnimation();
-  }
-
-  async function runAnimation() {
-    await animateBox();
-    await animateLock();
-    await animateTamper();
-    await animateShake();
-    await animateRevert();
-    await resetAndLoop();
-  }
-
-  $effect(() => {
-    const timer = setTimeout(runAnimation, 1800);
-    return () => clearTimeout(timer);
-  });
-
-  // Entrance animation
-  $effect(() => {
-    const t1 = setTimeout(() => {
-      entered = true;
-    }, 300);
-    // After entrance transition completes, switch to scroll-driven (no CSS transition)
-    const t2 = setTimeout(() => {
-      entryDone = true;
-    }, 1200);
-    return () => {
-      clearTimeout(t1);
-      clearTimeout(t2);
-    };
-  });
-
-  // Scroll-driven arc animation
-  $effect(() => {
-    function handleScroll() {
-      if (!sectionEl) return;
-      const rect = sectionEl.getBoundingClientRect();
-      const sectionHeight = rect.height;
-      // progress goes from 0 (section top at viewport top) to 1 (section bottom at viewport top)
-      const raw = -rect.top / sectionHeight;
-      scrollProgress = Math.max(0, Math.min(1, raw));
-    }
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    handleScroll();
-    return () => window.removeEventListener("scroll", handleScroll);
-  });
-
-  // Scroll-driven: move up and fade out at 2x scroll speed
-  let scrollY = $derived(-scrollProgress * 2 * 150);
-  let scrollOpacity = $derived(Math.max(0, 1 - scrollProgress * 2.5));
 </script>
 
 <section
-  bind:this={sectionEl}
   class="relative overflow-hidden bg-sand-50 pt-32 pb-20 md:pt-44 md:pb-32"
 >
   <div class="mx-auto max-w-6xl px-6">
@@ -189,23 +55,19 @@
       </div>
 
       <!-- Desktop app screenshot -->
-      <div
-        class="hidden items-center justify-center md:flex"
-        style="
-				opacity: {entered ? scrollOpacity : 0};
-				transform: translateY({entered ? (entryDone ? scrollY : 0) : 40}px);
-				transition: {entryDone
-          ? 'none'
-          : 'opacity 0.8s ease-out, transform 0.8s ease-out'};
-			"
-      >
-        <div class="relative w-full max-w-lg">
-          <img
-            src={screenshotImg}
-            alt={t.hero.screenshotAlt}
-            class="w-full rounded-xl border border-stone-200 shadow-2xl shadow-stone-200/50"
-          />
-        </div>
+      <div class="hidden items-center justify-center md:flex">
+        {#if true}
+          <div
+            class="relative w-full max-w-lg"
+            in:fly={{ y: 200, duration: 3000 }}
+          >
+            <img
+              src={screenshotImg}
+              alt={t.hero.screenshotAlt}
+              class="w-full rounded-xl border border-stone-200 shadow-2xl shadow-stone-200/50"
+            />
+          </div>
+        {/if}
       </div>
     </div>
   </div>
@@ -218,43 +80,3 @@
     class="pointer-events-none absolute bottom-0 left-1/4 -z-10 h-80 w-80 rounded-full bg-secondary-200 opacity-50 blur-3xl"
   ></div>
 </section>
-
-<style>
-  @keyframes hero-shake {
-    0%,
-    100% {
-      transform: translateX(0);
-    }
-    10% {
-      transform: translateX(-3px) rotate(-0.5deg);
-    }
-    20% {
-      transform: translateX(3px) rotate(0.5deg);
-    }
-    30% {
-      transform: translateX(-4px);
-    }
-    40% {
-      transform: translateX(4px);
-    }
-    50% {
-      transform: translateX(-3px) rotate(-0.3deg);
-    }
-    60% {
-      transform: translateX(3px) rotate(0.3deg);
-    }
-    70% {
-      transform: translateX(-2px);
-    }
-    80% {
-      transform: translateX(2px);
-    }
-    90% {
-      transform: translateX(-1px);
-    }
-  }
-
-  :global(.hero-shake) {
-    animation: hero-shake 0.5s ease-in-out;
-  }
-</style>
