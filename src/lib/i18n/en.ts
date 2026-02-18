@@ -19,7 +19,7 @@ export const en: TranslationSchema = {
     headlinePre: "Web content disappears. ",
     evidence: "evidence",
     opinion: "opinion",
-    headlinePost: "Your evidence shouldn't.",
+    headlinePost: "Your evidence shouldn’t.",
     description:
       "Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.",
     ctaPrimary: "Talk to us",
@@ -172,7 +172,7 @@ export const en: TranslationSchema = {
         number: "01",
         title: "Scoping",
         description:
-          "Understand your team's investigative workflow, technical environment, and compliance requirements. Define integration points and success criteria.",
+          "Understand your team’s investigative workflow, technical environment, and compliance requirements. Define integration points and success criteria.",
       },
       {
         number: "02",
@@ -184,7 +184,7 @@ export const en: TranslationSchema = {
         number: "03",
         title: "Ongoing support",
         description:
-          "Continuous updates, security patches, and feature development. Dedicated support for your newsroom's evolving needs.",
+          "Continuous updates, security patches, and feature development. Dedicated support for your newsroom’s evolving needs.",
       },
     ],
   },
@@ -216,7 +216,7 @@ export const en: TranslationSchema = {
   },
 
   closingCta: {
-    headline: "Let's talk about your newsroom.",
+    headline: "Let’s talk about your newsroom.",
     description:
       "We help investigative teams preserve the evidence that matters. Tell us about your workflow.",
     cta: "Get in touch",
@@ -301,7 +301,7 @@ export const en: TranslationSchema = {
     thirdPartyTitle: "6. Third-party services",
     googleFontsTitle: "Google Fonts",
     googleFontsContent:
-      "This website uses Google Fonts for consistent font rendering. When you access a page, your browser loads the required fonts into the browser cache. Your browser connects to Google's servers for this purpose. Google thereby becomes aware that this website has been accessed via your IP address. The use of Google Fonts is based on Art. 6 (1) (f) GDPR.",
+      "This website uses Google Fonts for consistent font rendering. When you access a page, your browser loads the required fonts into the browser cache. Your browser connects to Google’s servers for this purpose. Google thereby becomes aware that this website has been accessed via your IP address. The use of Google Fonts is based on Art. 6 (1) (f) GDPR.",
     lastUpdated: "Last updated: February 2026",
   },
 
@@ -310,8 +310,8 @@ export const en: TranslationSchema = {
     theChallenge: "The challenge",
     theSolution: "The solution",
     keyResults: "Key results",
-    whatsNext: "What's next",
-    readyHeadline: "Ready to preserve your newsroom's evidence?",
+    whatsNext: "What’s next",
+    readyHeadline: "Ready to preserve your newsroom’s evidence?",
     getInTouch: "Get in touch",
   },
 
@@ -322,9 +322,9 @@ export const en: TranslationSchema = {
       "How a leading newsroom preserved critical evidence for a political accountability story.",
     tags: ["Investigative", "Political reporting", "On-premises"],
     challenge:
-      "A national newsroom was working on a long-running investigation into public officials' social media conduct. Key evidence — tweets, public statements, and policy documents — was being deleted or modified faster than the team could document it. Standard screenshots were considered insufficient as evidence, and manual archiving was eating into investigative time.",
+      "A national newsroom was working on a long-running investigation into public officials&apo; social media conduct. Key evidence — tweets, public statements, and policy documents — was being deleted or modified faster than the team could document it. Standard screenshots were considered insufficient as evidence, and manual archiving was eating into investigative time.",
     solution:
-      "The newsroom deployed evidencedesk on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom's control.",
+      "The newsroom deployed evidencedesk on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom&apo;s control.",
     results: [
       { value: "200+", label: "Pages archived" },
       { value: "100%", label: "On-premises" },
@@ -333,7 +333,7 @@ export const en: TranslationSchema = {
     quote:
       "\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. evidencedesk gave us exactly that, without compromising our source protection.\u201D",
     next: "The newsroom is expanding the deployment to additional investigative desks and exploring integration with their editorial CMS for direct embedding of verified archives in published stories.",
-    readyDescription: "Let's talk about your investigative workflows.",
+    readyDescription: "Let&apo;s talk about your investigative workflows.",
   },
 
   caseStudyBroadcaster: {
@@ -345,7 +345,7 @@ export const en: TranslationSchema = {
     challenge:
       "A regional public broadcaster with multiple editorial desks — politics, economy, and culture — needed a unified way to document online sources. Journalists across teams were using inconsistent methods: some took screenshots, others saved PDFs, and some relied on memory. When stories were challenged legally, the documentation was often insufficient.",
     solution:
-      "evidencedesk was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster's infrastructure.",
+      "evidencedesk was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster&apo;s infrastructure.",
     results: [
       { value: "4", label: "Editorial desks" },
       { value: "30+", label: "Active journalists" },
@@ -354,6 +354,6 @@ export const en: TranslationSchema = {
     quote:
       "\u201Cevidencedesk changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D",
     next: "The broadcaster is piloting an integration with their broadcast production system, enabling verified web archives to be referenced directly in on-air segments and factcheck segments.",
-    readyDescription: "Let's talk about your editorial workflows.",
+    readyDescription: "Let&apo;s talk about your editorial workflows.",
   },
 };
