@@ -32,7 +32,7 @@
           </div>
           <span
             class="font-heading text-sm font-semibold tracking-tight text-stone-900"
-            >evidencedesk</span
+            >{PRODUCT_NAME}</span
           >
         </a>
         <p class="mt-2 text-sm text-stone-500">
