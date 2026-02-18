@@ -1,8 +1,9 @@
 import type { TranslationSchema } from "./types";
+import { PRODUCT_NAME } from "./types";
 
 export const en: TranslationSchema = {
   meta: {
-    title: "evidencedesk — Preserve web evidence, cryptographically signed",
+    title: `${PRODUCT_NAME} — Preserve web evidence, cryptographically signed`,
     description:
       "Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.",
   },
@@ -24,7 +25,7 @@ export const en: TranslationSchema = {
       "Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.",
     ctaPrimary: "Talk to us",
     ctaSecondary: "See how it works",
-    screenshotAlt: "evidencedesk desktop application",
+    screenshotAlt: `${PRODUCT_NAME} desktop application`,
   },
 
   partners: {
@@ -35,7 +36,7 @@ export const en: TranslationSchema = {
     label: "The problem",
     headline: "The web disappears &mdash; at an incredible speed.",
     description:
-      "Content is edited, deleted, taken down — often just when it matters most. evidesk lets you capture any web page, sign it cryptographically, and produce a tamper-evident archive that holds up under scrutiny. Built for investigative journalists and the teams behind them.",
+      `Content is edited, deleted, taken down — often just when it matters most. ${PRODUCT_NAME} lets you capture any web page, sign it cryptographically, and produce a tamper-evident archive that holds up under scrutiny. Built for investigative journalists and the teams behind them.`,
     deletedTitle: "Deleted",
     deletedDesc:
       "Pages vanish. Tweets disappear. Server errors replace evidence.",
@@ -178,7 +179,7 @@ export const en: TranslationSchema = {
         number: "02",
         title: "Integration",
         description:
-          "Deploy evidencedesk on your infrastructure, configure signing, and connect to existing editorial systems. Training for your team included.",
+          `Deploy ${PRODUCT_NAME} on your infrastructure, configure signing, and connect to existing editorial systems. Training for your team included.`,
       },
       {
         number: "03",
@@ -191,7 +192,7 @@ export const en: TranslationSchema = {
 
   caseStudies: {
     label: "Case studies",
-    headline: "How newsrooms use evidencedesk",
+    headline: `How newsrooms use ${PRODUCT_NAME}`,
     readCaseStudy: "Read case study",
     studies: [
       {
@@ -210,7 +211,7 @@ export const en: TranslationSchema = {
           "Integrating evidence preservation into daily editorial workflows across multiple desks",
         tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
         quote:
-          "\u201Cevidencedesk changed how our teams think about sourcing online content.\u201D",
+          `\u201C${PRODUCT_NAME} changed how our teams think about sourcing online content.\u201D`,
       },
     ],
   },
@@ -235,7 +236,7 @@ export const en: TranslationSchema = {
     subtitle: "Angaben gemäß § 5 TMG",
     responsibleLabel: "Responsible",
     responsibleContent:
-      "evidencedesk\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany",
+      `${PRODUCT_NAME}\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany`,
     contactLabel: "Contact",
     representedByLabel: "Represented by",
     representedByContent: "[Your Name], Geschäftsführer",
@@ -260,7 +261,7 @@ export const en: TranslationSchema = {
     responsibleIntro:
       "The responsible party for data processing on this website is:",
     responsibleContent:
-      "evidencedesk\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany",
+      `${PRODUCT_NAME}\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany`,
     dataCollectionTitle: "3. Data collection on this website",
     serverLogsTitle: "Server log files",
     serverLogsIntro:
@@ -317,42 +318,42 @@ export const en: TranslationSchema = {
 
   caseStudyNewsroom: {
     title: "National investigative newsroom",
-    metaTitle: "Case Study: National Investigative Newsroom — evidencedesk",
+    metaTitle: `Case Study: National Investigative Newsroom — ${PRODUCT_NAME}`,
     subtitle:
       "How a leading newsroom preserved critical evidence for a political accountability story.",
     tags: ["Investigative", "Political reporting", "On-premises"],
     challenge:
       "A national newsroom was working on a long-running investigation into public officials&apo; social media conduct. Key evidence — tweets, public statements, and policy documents — was being deleted or modified faster than the team could document it. Standard screenshots were considered insufficient as evidence, and manual archiving was eating into investigative time.",
     solution:
-      "The newsroom deployed evidencedesk on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom&apo;s control.",
+      `The newsroom deployed ${PRODUCT_NAME} on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom&apo;s control.`,
     results: [
       { value: "200+", label: "Pages archived" },
       { value: "100%", label: "On-premises" },
       { value: "0", label: "Data shared externally" },
     ],
     quote:
-      "\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. evidencedesk gave us exactly that, without compromising our source protection.\u201D",
+      `\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. ${PRODUCT_NAME} gave us exactly that, without compromising our source protection.\u201D`,
     next: "The newsroom is expanding the deployment to additional investigative desks and exploring integration with their editorial CMS for direct embedding of verified archives in published stories.",
     readyDescription: "Let&apo;s talk about your investigative workflows.",
   },
 
   caseStudyBroadcaster: {
     title: "Regional public broadcaster",
-    metaTitle: "Case Study: Regional Public Broadcaster — evidencedesk",
+    metaTitle: `Case Study: Regional Public Broadcaster — ${PRODUCT_NAME}`,
     subtitle:
       "Integrating evidence preservation into daily editorial workflows across multiple desks.",
     tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
     challenge:
       "A regional public broadcaster with multiple editorial desks — politics, economy, and culture — needed a unified way to document online sources. Journalists across teams were using inconsistent methods: some took screenshots, others saved PDFs, and some relied on memory. When stories were challenged legally, the documentation was often insufficient.",
     solution:
-      "evidencedesk was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster&apo;s infrastructure.",
+      `${PRODUCT_NAME} was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster&apo;s infrastructure.`,
     results: [
       { value: "4", label: "Editorial desks" },
       { value: "30+", label: "Active journalists" },
       { value: "3 weeks", label: "To full deployment" },
     ],
     quote:
-      "\u201Cevidencedesk changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D",
+      `\u201C${PRODUCT_NAME} changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D`,
     next: "The broadcaster is piloting an integration with their broadcast production system, enabling verified web archives to be referenced directly in on-air segments and factcheck segments.",
     readyDescription: "Let&apo;s talk about your editorial workflows.",
   },

@@ -1,8 +1,9 @@
 import type { TranslationSchema } from './types';
+import { PRODUCT_NAME } from './types';
 
 export const de: TranslationSchema = {
 	meta: {
-		title: 'evidencedesk — Webinhalte kryptografisch gesichert bewahren',
+		title: `${PRODUCT_NAME} — Webinhalte kryptografisch gesichert bewahren`,
 		description:
 			'Webinhalte erfassen, signieren und als manipulationssichere Archive bewahren. Entwickelt für investigative Journalist:innen und Redaktionen.',
 	},
@@ -24,7 +25,7 @@ export const de: TranslationSchema = {
 			'Erfassen, kryptografisch signieren und sichern Sie Webinhalte — als manipulationssichere Archive, die jeder Prüfung standhalten. Auf Ihrer Infrastruktur, unter Ihrer Kontrolle.',
 		ctaPrimary: 'Kontakt aufnehmen',
 		ctaSecondary: 'So funktioniert\u2019s',
-		screenshotAlt: 'evidencedesk Desktop-Anwendung',
+		screenshotAlt: `${PRODUCT_NAME} Desktop-Anwendung`,
 	},
 
 	partners: {
@@ -178,7 +179,7 @@ export const de: TranslationSchema = {
 				number: '02',
 				title: 'Integration',
 				description:
-					'Bereitstellung von evidencedesk auf Ihrer Infrastruktur, Konfiguration der Signierung und Anbindung an bestehende Redaktionssysteme. Schulung für Ihr Team inklusive.',
+					`Bereitstellung von ${PRODUCT_NAME} auf Ihrer Infrastruktur, Konfiguration der Signierung und Anbindung an bestehende Redaktionssysteme. Schulung für Ihr Team inklusive.`,
 			},
 			{
 				number: '03',
@@ -191,7 +192,7 @@ export const de: TranslationSchema = {
 
 	caseStudies: {
 		label: 'Fallstudien',
-		headline: 'Wie Redaktionen evidencedesk nutzen',
+		headline: `Wie Redaktionen ${PRODUCT_NAME} nutzen`,
 		readCaseStudy: 'Fallstudie lesen',
 		studies: [
 			{
@@ -210,7 +211,7 @@ export const de: TranslationSchema = {
 					'Integration der Beweissicherung in tägliche redaktionelle Workflows über mehrere Ressorts',
 				tags: ['Rundfunk', 'Team-Workflows', 'DSGVO-konform'],
 				quote:
-					'\u201Eevidencedesk hat verändert, wie unsere Teams über die Quellenarbeit mit Online-Inhalten denken.\u201C',
+					`\u201E${PRODUCT_NAME} hat verändert, wie unsere Teams über die Quellenarbeit mit Online-Inhalten denken.\u201C`,
 			},
 		],
 	},
@@ -235,7 +236,7 @@ export const de: TranslationSchema = {
 		subtitle: 'Angaben gemäß § 5 TMG',
 		responsibleLabel: 'Verantwortlich',
 		responsibleContent:
-			'evidencedesk\n[Ihr Name / Firmenname]\n[Straße]\n[PLZ, Ort]\nDeutschland',
+			`${PRODUCT_NAME}\n[Ihr Name / Firmenname]\n[Straße]\n[PLZ, Ort]\nDeutschland`,
 		contactLabel: 'Kontakt',
 		representedByLabel: 'Vertreten durch',
 		representedByContent: '[Ihr Name], Geschäftsführer',
@@ -261,7 +262,7 @@ export const de: TranslationSchema = {
 		responsibleIntro:
 			'Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:',
 		responsibleContent:
-			'evidencedesk\n[Ihr Name / Firmenname]\n[Straße]\n[PLZ, Ort]\nDeutschland',
+			`${PRODUCT_NAME}\n[Ihr Name / Firmenname]\n[Straße]\n[PLZ, Ort]\nDeutschland`,
 		dataCollectionTitle: '3. Datenerfassung auf dieser Website',
 		serverLogsTitle: 'Server-Logdateien',
 		serverLogsIntro:
@@ -318,21 +319,21 @@ export const de: TranslationSchema = {
 
 	caseStudyNewsroom: {
 		title: 'Nationale investigative Redaktion',
-		metaTitle: 'Fallstudie: Nationale investigative Redaktion — evidencedesk',
+		metaTitle: `Fallstudie: Nationale investigative Redaktion — ${PRODUCT_NAME}`,
 		subtitle:
 			'Wie eine führende Redaktion kritische Beweise für eine Story zur politischen Rechenschaftspflicht gesichert hat.',
 		tags: ['Investigativ', 'Politische Berichterstattung', 'On-Premises'],
 		challenge:
 			'Eine nationale Redaktion arbeitete an einer langfristigen Recherche zum Social-Media-Verhalten von Amtsträger:innen. Zentrale Beweise — Tweets, öffentliche Stellungnahmen und Grundsatzdokumente — wurden schneller gelöscht oder verändert, als das Team sie dokumentieren konnte. Herkömmliche Screenshots galten als unzureichend, und die manuelle Archivierung fraß wertvolle Recherchezeit.',
 		solution:
-			'Die Redaktion setzte evidencedesk auf der eigenen Infrastruktur ein und gab dem Investigativteam ein Ein-Klick-Werkzeug, um Webinhalte direkt aus authentifizierten Sitzungen kryptografisch zu signieren und zu erfassen. Jedes Archiv wurde mit Zeitstempel versehen, per C2PA signiert und On-Premises gespeichert — vollständig unter Kontrolle der Redaktion.',
+			`Die Redaktion setzte ${PRODUCT_NAME} auf der eigenen Infrastruktur ein und gab dem Investigativteam ein Ein-Klick-Werkzeug, um Webinhalte direkt aus authentifizierten Sitzungen kryptografisch zu signieren und zu erfassen. Jedes Archiv wurde mit Zeitstempel versehen, per C2PA signiert und On-Premises gespeichert — vollständig unter Kontrolle der Redaktion.`,
 		results: [
 			{ value: '200+', label: 'Seiten archiviert' },
 			{ value: '100%', label: 'On-Premises' },
 			{ value: '0', label: 'Daten extern geteilt' },
 		],
 		quote:
-			'\u201EWir brauchten Beweise, die standhalten — nicht nur für unsere Redakteur:innen, sondern vor Gericht. evidencedesk hat uns genau das gegeben, ohne den Quellenschutz zu gefährden.\u201C',
+			`\u201EWir brauchten Beweise, die standhalten — nicht nur für unsere Redakteur:innen, sondern vor Gericht. ${PRODUCT_NAME} hat uns genau das gegeben, ohne den Quellenschutz zu gefährden.\u201C`,
 		next: 'Die Redaktion erweitert die Bereitstellung auf weitere Investigativ-Ressorts und prüft die Integration in ihr redaktionelles CMS zur direkten Einbettung verifizierter Archive in veröffentlichte Artikel.',
 		readyDescription:
 			'Sprechen Sie mit uns über Ihre investigativen Workflows.',
@@ -341,21 +342,21 @@ export const de: TranslationSchema = {
 	caseStudyBroadcaster: {
 		title: 'Regionaler öffentlich-rechtlicher Sender',
 		metaTitle:
-			'Fallstudie: Regionaler öffentlich-rechtlicher Sender — evidencedesk',
+			`Fallstudie: Regionaler öffentlich-rechtlicher Sender — ${PRODUCT_NAME}`,
 		subtitle:
 			'Integration der Beweissicherung in tägliche redaktionelle Workflows über mehrere Ressorts.',
 		tags: ['Rundfunk', 'Team-Workflows', 'DSGVO-konform'],
 		challenge:
 			'Ein regionaler öffentlich-rechtlicher Sender mit mehreren Fachredaktionen — Politik, Wirtschaft und Kultur — brauchte eine einheitliche Methode zur Dokumentation von Online-Quellen. Journalist:innen aus verschiedenen Teams nutzten unterschiedliche Methoden: manche machten Screenshots, andere speicherten PDFs, einige verließen sich auf ihr Gedächtnis. Wenn Beiträge rechtlich angefochten wurden, war die Dokumentation oft unzureichend.',
 		solution:
-			'evidencedesk wurde als gemeinsamer Arbeitsbereich über alle Fachredaktionen hinweg bereitgestellt. Jede:r Journalist:in erfasst und signiert Webinhalte über den eigenen Browser. Archive fließen in einen gemeinsamen, durchsuchbaren Arbeitsbereich, in dem Redakteur:innen verifizierte Inhalte prüfen, annotieren und veröffentlichen können. DSGVO-Konformität wurde durch die ausschließliche Datenhaltung auf der Infrastruktur des Senders sichergestellt.',
+			`${PRODUCT_NAME} wurde als gemeinsamer Arbeitsbereich über alle Fachredaktionen hinweg bereitgestellt. Jede:r Journalist:in erfasst und signiert Webinhalte über den eigenen Browser. Archive fließen in einen gemeinsamen, durchsuchbaren Arbeitsbereich, in dem Redakteur:innen verifizierte Inhalte prüfen, annotieren und veröffentlichen können. DSGVO-Konformität wurde durch die ausschließliche Datenhaltung auf der Infrastruktur des Senders sichergestellt.`,
 		results: [
 			{ value: '4', label: 'Fachredaktionen' },
 			{ value: '30+', label: 'Aktive Journalist:innen' },
 			{ value: '3 Wochen', label: 'Bis zur vollen Bereitstellung' },
 		],
 		quote:
-			'\u201Eevidencedesk hat verändert, wie unsere Teams über die Quellenarbeit mit Online-Inhalten denken. Es ist Teil des täglichen Workflows geworden — so selbstverständlich wie das Öffnen des Browsers.\u201C',
+			`\u201E${PRODUCT_NAME} hat verändert, wie unsere Teams über die Quellenarbeit mit Online-Inhalten denken. Es ist Teil des täglichen Workflows geworden — so selbstverständlich wie das Öffnen des Browsers.\u201C`,
 		next: 'Der Sender testet eine Integration mit seinem Broadcast-Produktionssystem, um verifizierte Webarchive direkt in Sendebeiträgen und Faktencheck-Segmenten referenzieren zu können.',
 		readyDescription:
 			'Sprechen Sie mit uns über Ihre redaktionellen Workflows.',
