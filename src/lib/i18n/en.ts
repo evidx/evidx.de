@@ -33,7 +33,7 @@ export const en: TranslationSchema = {
 
   problem: {
     label: "The problem",
-    headline: "The web disappears – at an incredible speed.",
+    headline: "The web disappears &mdash; at an incredible speed.",
     description:
       "Content is edited, deleted, taken down — often just when it matters most. evidesk lets you capture any web page, sign it cryptographically, and produce a tamper-evident archive that holds up under scrutiny. Built for investigative journalists and the teams behind them.",
     deletedTitle: "Deleted",
