@@ -42,11 +42,20 @@
   font-display: swap;
 }
 
+/* Inter – body text */
+@font-face {
+  font-family: "Inter";
+  src: url("/Inter/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
   --text-sm: 1rem;
-  --font-sans: Arial, Helvetica, ui-sans-serif, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, sans-serif;
   --font-display: "Equity", ui-serif, Georgia, serif;
-  --font-heading: "Clash Grotesk", Arial, Helvetica, sans-serif;
+  --font-heading: "Clash Grotesk", "Inter", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
   /* Text / dark scale – derived from --text: #060710 */
@@ -111,10 +120,10 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    font-family: var(--font-sans);
   }
 
   body {
-    font-family: var(--font-sans);
     color: var(--color-stone-950);
     background-color: var(--color-surface);
     -webkit-font-smoothing: antialiased;
