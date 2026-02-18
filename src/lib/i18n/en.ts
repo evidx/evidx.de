@@ -1,359 +1,359 @@
-import type { TranslationSchema } from './types';
+import type { TranslationSchema } from "./types";
 
 export const en: TranslationSchema = {
-	meta: {
-		title: 'evidencedesk — Preserve web evidence, cryptographically signed',
-		description:
-			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.',
-	},
+  meta: {
+    title: "evidencedesk — Preserve web evidence, cryptographically signed",
+    description:
+      "Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.",
+  },
 
-	header: {
-		howItWorks: 'How it works',
-		features: 'Features',
-		partners: 'Partners',
-		talkToUs: 'Talk to us',
-	},
+  header: {
+    howItWorks: "How it works",
+    features: "Features",
+    partners: "Partners",
+    talkToUs: "Talk to us",
+  },
 
-	hero: {
-		tagline: 'For investigative newsrooms',
-		headlinePre: 'Your journalists find the\u00a0',
-		evidence: 'evidence',
-		opinion: 'opinion',
-		headlinePost: 'We make sure it holds\u00a0up.',
-		description:
-			'Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.',
-		ctaPrimary: 'Talk to us',
-		ctaSecondary: 'See how it works',
-		screenshotAlt: 'evidencedesk desktop application',
-	},
+  hero: {
+    tagline: "By investigators, for newsrooms.",
+    headlinePre: "Web content disappears. ",
+    evidence: "evidence",
+    opinion: "opinion",
+    headlinePost: "Your evidence shouldn't.",
+    description:
+      "Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.",
+    ctaPrimary: "Talk to us",
+    ctaSecondary: "See how it works",
+    screenshotAlt: "evidencedesk desktop application",
+  },
 
-	partners: {
-		supportedBy: 'Supported by',
-	},
+  partners: {
+    supportedBy: "Supported by",
+  },
 
-	problem: {
-		label: 'The problem',
-		headline: 'A minister deletes a tweet.',
-		description:
-			"A company quietly rewrites a press release. A product listing changes overnight. The evidence your team found this morning may be gone by afternoon — and a screenshot won't hold up in court.",
-		deletedTitle: 'Deleted',
-		deletedDesc:
-			'Pages vanish. Tweets disappear. Server errors replace evidence.',
-		alteredTitle: 'Altered',
-		alteredDesc:
-			'Press releases rewritten. Product pages quietly updated. No trace left.',
-		unverifiableTitle: 'Unverifiable',
-		unverifiableDesc:
-			'Screenshots can be faked. Archive.org can be slow, incomplete, or blocked.',
-	},
+  problem: {
+    label: "The problem",
+    headline: "The web disappears – at an incredible speed.",
+    description:
+      "Content is edited, deleted, taken down — often just when it matters most. evidesk lets you capture any web page, sign it cryptographically, and produce a tamper-evident archive that holds up under scrutiny. Built for investigative journalists and the teams behind them.",
+    deletedTitle: "Deleted",
+    deletedDesc:
+      "Pages vanish. Tweets disappear. Server errors replace evidence.",
+    alteredTitle: "Altered",
+    alteredDesc:
+      "Press releases rewritten. Product pages quietly updated. No trace left.",
+    unverifiableTitle: "Unverifiable",
+    unverifiableDesc:
+      "Screenshots can be faked. Archive.org can be slow, incomplete, or blocked.",
+  },
 
-	howItWorks: {
-		label: 'How it works',
-		headline: 'Capture. Verify. Share.',
-		captureTitle: 'Capture',
-		captureDesc:
-			'Save online sources as complete web archives—directly from your browser. Works with paywalled and authenticated content.',
-		verifyTitle: 'Verify',
-		verifyDesc:
-			'Every archive is cryptographically signed via C2PA—the same standard used by major international newsrooms. Tamper-evident from moment of capture.',
-		shareTitle: 'Share',
-		shareDesc:
-			'Publish authenticated, interactive capsules in your story. Anyone can verify—no special software required.',
-		c2paValid: 'C2PA signature valid',
-		timestampVerified: 'Timestamp verified',
-		chainIntact: 'Chain of custody intact',
-		contentUnmodified: 'Content unmodified',
-		verifiableByAnyone: 'Verifiable by anyone',
-	},
+  howItWorks: {
+    label: "How it works",
+    headline: "Capture. Verify. Share.",
+    captureTitle: "Capture",
+    captureDesc:
+      "One-click capture inside your own browser session — including paywalled and authenticated content",
+    verifyTitle: "Verify",
+    verifyDesc:
+      "Cryptographic signing via C2PA — the same standard used by major international newsrooms.",
+    shareTitle: "Share",
+    shareDesc:
+      "Private by default — nothing leaves your machine unless you choose to.",
+    c2paValid: "C2PA signature valid",
+    timestampVerified: "Timestamp verified",
+    chainIntact: "Chain of custody intact",
+    contentUnmodified: "Content unmodified",
+    verifiableByAnyone: "Verifiable by anyone",
+  },
 
-	features: {
-		label: 'Features',
-		headline: 'Everything you need to preserve evidence',
-		categories: [
-			{
-				name: 'Capture',
-				items: [
-					{
-						title: 'One-click browser capture',
-						description:
-							'Capture directly from your browser session — including paywalled and authenticated content.',
-					},
-					{
-						title: 'Full WACZ archive',
-						description:
-							'Page, assets, DOM snapshot, screenshot, and video via yt-dlp — everything preserved.',
-					},
-					{
-						title: 'Tamper-evident from capture',
-						description:
-							'Integrity is established at the moment of capture, not after the fact.',
-					},
-				],
-			},
-			{
-				name: 'Sign',
-				items: [
-					{
-						title: 'C2PA cryptographic signing',
-						description:
-							'The same open standard used by major international newsrooms and media organizations.',
-					},
-					{
-						title: 'Server-witnessed timestamps',
-						description:
-							'Timestamps tied to your domain, providing independent proof of when content was archived.',
-					},
-					{
-						title: 'Verifiable chain of custody',
-						description:
-							'From capture to publication — every step is auditable and transparent.',
-					},
-				],
-			},
-			{
-				name: 'Control',
-				items: [
-					{
-						title: 'Private by default',
-						description:
-							'Nothing leaves your machine unless you choose. Your archives, your infrastructure.',
-					},
-					{
-						title: 'Team workspace',
-						description:
-							'Share and manage archives within your newsroom, with role-based access control.',
-					},
-					{
-						title: 'Interactive replay',
-						description:
-							'Share a live, explorable version of the archived page — fully verifiable.',
-					},
-				],
-			},
-		],
-	},
+  features: {
+    label: "Features",
+    headline: "Everything you need to preserve evidence.",
+    categories: [
+      {
+        name: "Capture",
+        items: [
+          {
+            title: "One-click browser capture",
+            description:
+              "Capture directly from your browser session — including paywalled and authenticated content.",
+          },
+          {
+            title: "Full WACZ archive",
+            description:
+              "Page, assets, DOM snapshot, screenshot and other assets — everything preserved.",
+          },
+          {
+            title: "Tamper-evident from capture",
+            description:
+              "Integrity is established with every transaction. Starting from the moment of capture.",
+          },
+        ],
+      },
+      {
+        name: "Sign",
+        items: [
+          {
+            title: "C2PA cryptographic signing",
+            description:
+              "The same open standard used by major international newsrooms and media organizations.",
+          },
+          {
+            title: "Server-witnessed timestamps",
+            description:
+              "Timestamps tied to your domain, providing independent proof of when content was archived.",
+          },
+          {
+            title: "Verifiable chain of custody",
+            description:
+              "From capture to publication — every step is auditable and transparent.",
+          },
+        ],
+      },
+      {
+        name: "Control",
+        items: [
+          {
+            title: "Private by default",
+            description:
+              "Nothing leaves your machine unless you choose to. Your archives, your infrastructure.",
+          },
+          {
+            title: "Team workspace",
+            description:
+              "Share and manage archives within your newsroom, with role-based access control.",
+          },
+          {
+            title: "Interactive replay",
+            description:
+              "Share a live, explorable version of the archived page — fully verifiable.",
+          },
+        ],
+      },
+    ],
+  },
 
-	trust: {
-		label: 'Trust & Compliance',
-		headline: 'Your data never touches our servers',
-		description:
-			'On-premises deployment means your evidence stays on your infrastructure. Always.',
-		cards: [
-			{
-				title: 'GDPR-compliant',
-				description:
-					'Built in Germany, designed for European data protection standards from day one.',
-			},
-			{
-				title: 'eIDAS-aligned',
-				description:
-					'Cryptographic signatures aligned with European electronic identification standards.',
-			},
-			{
-				title: 'On-premises',
-				description:
-					'Deploy on your own infrastructure. No cloud dependency, no third-party data access.',
-			},
-			{
-				title: 'Open standards',
-				description:
-					'Built on WACZ and C2PA — open formats that prevent vendor lock-in.',
-			},
-		],
-	},
+  trust: {
+    label: "Zero-Trust & Compliance",
+    headline: "Your data never touches our servers.",
+    description:
+      "On-premises deployment means your evidence stays on your infrastructure. Always.",
+    cards: [
+      {
+        title: "GDPR-compliant",
+        description:
+          "Built in Germany, designed for European data protection standards from day one.",
+      },
+      {
+        title: "eIDAS-aligned",
+        description:
+          "Cryptographic signatures aligned with European electronic identification standards.",
+      },
+      {
+        title: "On-premises",
+        description:
+          "Deploy on your own infrastructure. No cloud dependency, no third-party data access.",
+      },
+      {
+        title: "Open standards",
+        description:
+          "Built on WACZ and C2PA — open formats that prevent vendor lock-in.",
+      },
+    ],
+  },
 
-	process: {
-		label: 'How we work',
-		headline: 'From scoping to production',
-		description:
-			'We work with your newsroom to integrate evidence preservation into existing workflows.',
-		steps: [
-			{
-				number: '01',
-				title: 'Scoping',
-				description:
-					"Understand your team's investigative workflow, technical environment, and compliance requirements. Define integration points and success criteria.",
-			},
-			{
-				number: '02',
-				title: 'Integration',
-				description:
-					'Deploy evidencedesk on your infrastructure, configure signing, and connect to existing editorial systems. Training for your team included.',
-			},
-			{
-				number: '03',
-				title: 'Ongoing support',
-				description:
-					"Continuous updates, security patches, and feature development. Dedicated support for your newsroom's evolving needs.",
-			},
-		],
-	},
+  process: {
+    label: "How we work",
+    headline: "From scoping to production",
+    description:
+      "We work with your newsroom to integrate evidence preservation into existing workflows.",
+    steps: [
+      {
+        number: "01",
+        title: "Scoping",
+        description:
+          "Understand your team's investigative workflow, technical environment, and compliance requirements. Define integration points and success criteria.",
+      },
+      {
+        number: "02",
+        title: "Integration",
+        description:
+          "Deploy evidencedesk on your infrastructure, configure signing, and connect to existing editorial systems. Training for your team included.",
+      },
+      {
+        number: "03",
+        title: "Ongoing support",
+        description:
+          "Continuous updates, security patches, and feature development. Dedicated support for your newsroom's evolving needs.",
+      },
+    ],
+  },
 
-	caseStudies: {
-		label: 'Case studies',
-		headline: 'How newsrooms use evidencedesk',
-		readCaseStudy: 'Read case study',
-		studies: [
-			{
-				slug: 'investigative-newsroom',
-				title: 'National investigative newsroom',
-				subtitle:
-					'How a leading newsroom preserved critical evidence for a political accountability story',
-				tags: ['Investigative', 'Political reporting', 'On-premises'],
-				quote:
-					'\u201CWe needed evidence that would hold up — not just for our editors, but for the courts.\u201D',
-			},
-			{
-				slug: 'regional-broadcaster',
-				title: 'Regional public broadcaster',
-				subtitle:
-					'Integrating evidence preservation into daily editorial workflows across multiple desks',
-				tags: ['Broadcasting', 'Team workflows', 'GDPR-compliant'],
-				quote:
-					'\u201Cevidencedesk changed how our teams think about sourcing online content.\u201D',
-			},
-		],
-	},
+  caseStudies: {
+    label: "Case studies",
+    headline: "How newsrooms use evidencedesk",
+    readCaseStudy: "Read case study",
+    studies: [
+      {
+        slug: "investigative-newsroom",
+        title: "National investigative newsroom",
+        subtitle:
+          "How a leading newsroom preserved critical evidence for a political accountability story",
+        tags: ["Investigative", "Political reporting", "On-premises"],
+        quote:
+          "\u201CWe needed evidence that would hold up — not just for our editors, but for the courts.\u201D",
+      },
+      {
+        slug: "regional-broadcaster",
+        title: "Regional public broadcaster",
+        subtitle:
+          "Integrating evidence preservation into daily editorial workflows across multiple desks",
+        tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
+        quote:
+          "\u201Cevidencedesk changed how our teams think about sourcing online content.\u201D",
+      },
+    ],
+  },
 
-	closingCta: {
-		headline: "Let's talk about your newsroom.",
-		description:
-			'We help investigative teams preserve the evidence that matters. Tell us about your workflow.',
-		cta: 'Get in touch',
-	},
+  closingCta: {
+    headline: "Let's talk about your newsroom.",
+    description:
+      "We help investigative teams preserve the evidence that matters. Tell us about your workflow.",
+    cta: "Get in touch",
+  },
 
-	footer: {
-		tagline: 'Preserve web evidence, cryptographically signed.',
-		imprint: 'Imprint',
-		privacy: 'Privacy',
-		contact: 'Contact',
-		allRightsReserved: 'All rights reserved.',
-	},
+  footer: {
+    tagline: "Preserve web evidence, cryptographically signed.",
+    imprint: "Imprint",
+    privacy: "Privacy",
+    contact: "Contact",
+    allRightsReserved: "All rights reserved.",
+  },
 
-	imprintPage: {
-		title: 'Imprint',
-		subtitle: 'Angaben gemäß § 5 TMG',
-		responsibleLabel: 'Responsible',
-		responsibleContent:
-			'evidencedesk\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany',
-		contactLabel: 'Contact',
-		representedByLabel: 'Represented by',
-		representedByContent: '[Your Name], Geschäftsführer',
-		vatLabel: 'VAT ID',
-		vatContent: 'USt-IdNr.: [DE XXXXXXXXX]',
-		contentResponsibleLabel: 'Responsible for content (§ 18 Abs. 2 MStV)',
-		contentResponsibleContent: '[Your Name]\n[Address as above]',
-		disputeLabel: 'Dispute Resolution',
-		disputeContent:
-			'The European Commission provides a platform for online dispute resolution (OS).',
-		disputeNote:
-			'We are not willing or obliged to participate in dispute resolution proceedings before a consumer arbitration board.',
-	},
+  imprintPage: {
+    title: "Imprint",
+    subtitle: "Angaben gemäß § 5 TMG",
+    responsibleLabel: "Responsible",
+    responsibleContent:
+      "evidencedesk\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany",
+    contactLabel: "Contact",
+    representedByLabel: "Represented by",
+    representedByContent: "[Your Name], Geschäftsführer",
+    vatLabel: "VAT ID",
+    vatContent: "USt-IdNr.: [DE XXXXXXXXX]",
+    contentResponsibleLabel: "Responsible for content (§ 18 Abs. 2 MStV)",
+    contentResponsibleContent: "[Your Name]\n[Address as above]",
+    disputeLabel: "Dispute Resolution",
+    disputeContent:
+      "The European Commission provides a platform for online dispute resolution (OS).",
+    disputeNote:
+      "We are not willing or obliged to participate in dispute resolution proceedings before a consumer arbitration board.",
+  },
 
-	privacyPage: {
-		title: 'Privacy Policy',
-		subtitle: 'Datenschutzerklärung',
-		overviewTitle: '1. Overview',
-		overviewContent:
-			'We take the protection of your personal data very seriously. This privacy policy informs you about how we handle your data when you visit our website. Personal data is collected on this website only to the extent technically necessary. Under no circumstances will the collected data be sold or otherwise transferred to third parties.',
-		responsibleTitle: '2. Responsible party',
-		responsibleIntro:
-			'The responsible party for data processing on this website is:',
-		responsibleContent:
-			'evidencedesk\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany',
-		dataCollectionTitle: '3. Data collection on this website',
-		serverLogsTitle: 'Server log files',
-		serverLogsIntro:
-			'The website provider automatically collects and stores information in server log files, which your browser automatically transmits. These are:',
-		serverLogsList: [
-			'Browser type and version',
-			'Operating system',
-			'Referrer URL',
-			'Hostname of the accessing computer',
-			'Time of the server request',
-			'IP address',
-		],
-		serverLogsNote:
-			'This data cannot be attributed to specific persons. This data is not merged with other data sources. The basis for data processing is Art. 6 (1) (f) GDPR, which permits data processing for the purposes of fulfilling a contract or pre-contractual measures.',
-		cookiesTitle: 'Cookies',
-		cookiesContent:
-			'This website does not use cookies for tracking or analytics purposes. No third-party cookies are set.',
-		emailContactTitle: 'Contact by email',
-		emailContactContent:
-			'If you contact us by email, your request including all resulting personal data (name, email, content) will be stored and processed for the purpose of handling your inquiry. We will not share this data without your consent. Processing of this data is based on Art. 6 (1) (b) GDPR if your inquiry is related to the performance of a contract, or Art. 6 (1) (f) GDPR if the inquiry is based on legitimate interest.',
-		hostingTitle: '4. Hosting',
-		hostingContent:
-			'This website is hosted externally. The personal data collected on this website is stored on the servers of the hosting provider. This may include IP addresses, contact requests, meta and communication data, contract data, contact details, names, website accesses, and other data generated via a website.',
-		hostingNote:
-			'External hosting is carried out for the purpose of fulfilling our contract with potential and existing customers (Art. 6 (1) (b) GDPR) and in the interest of a secure, fast, and efficient provision of our online presence by a professional provider (Art. 6 (1) (f) GDPR).',
-		rightsTitle: '5. Your rights',
-		rightsIntro: 'You have the right to:',
-		rightsList: [
-			'Request information about your stored personal data (Art. 15 GDPR)',
-			'Request correction of inaccurate data (Art. 16 GDPR)',
-			'Request deletion of your data (Art. 17 GDPR)',
-			'Request restriction of data processing (Art. 18 GDPR)',
-			'Object to data processing (Art. 21 GDPR)',
-			'Request data portability (Art. 20 GDPR)',
-		],
-		rightsNote:
-			'If you believe that the processing of your data violates data protection law, you have the right to lodge a complaint with a supervisory authority.',
-		thirdPartyTitle: '6. Third-party services',
-		googleFontsTitle: 'Google Fonts',
-		googleFontsContent:
-			"This website uses Google Fonts for consistent font rendering. When you access a page, your browser loads the required fonts into the browser cache. Your browser connects to Google's servers for this purpose. Google thereby becomes aware that this website has been accessed via your IP address. The use of Google Fonts is based on Art. 6 (1) (f) GDPR.",
-		lastUpdated: 'Last updated: February 2026',
-	},
+  privacyPage: {
+    title: "Privacy Policy",
+    subtitle: "Datenschutzerklärung",
+    overviewTitle: "1. Overview",
+    overviewContent:
+      "We take the protection of your personal data very seriously. This privacy policy informs you about how we handle your data when you visit our website. Personal data is collected on this website only to the extent technically necessary. Under no circumstances will the collected data be sold or otherwise transferred to third parties.",
+    responsibleTitle: "2. Responsible party",
+    responsibleIntro:
+      "The responsible party for data processing on this website is:",
+    responsibleContent:
+      "evidencedesk\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany",
+    dataCollectionTitle: "3. Data collection on this website",
+    serverLogsTitle: "Server log files",
+    serverLogsIntro:
+      "The website provider automatically collects and stores information in server log files, which your browser automatically transmits. These are:",
+    serverLogsList: [
+      "Browser type and version",
+      "Operating system",
+      "Referrer URL",
+      "Hostname of the accessing computer",
+      "Time of the server request",
+      "IP address",
+    ],
+    serverLogsNote:
+      "This data cannot be attributed to specific persons. This data is not merged with other data sources. The basis for data processing is Art. 6 (1) (f) GDPR, which permits data processing for the purposes of fulfilling a contract or pre-contractual measures.",
+    cookiesTitle: "Cookies",
+    cookiesContent:
+      "This website does not use cookies for tracking or analytics purposes. No third-party cookies are set.",
+    emailContactTitle: "Contact by email",
+    emailContactContent:
+      "If you contact us by email, your request including all resulting personal data (name, email, content) will be stored and processed for the purpose of handling your inquiry. We will not share this data without your consent. Processing of this data is based on Art. 6 (1) (b) GDPR if your inquiry is related to the performance of a contract, or Art. 6 (1) (f) GDPR if the inquiry is based on legitimate interest.",
+    hostingTitle: "4. Hosting",
+    hostingContent:
+      "This website is hosted externally. The personal data collected on this website is stored on the servers of the hosting provider. This may include IP addresses, contact requests, meta and communication data, contract data, contact details, names, website accesses, and other data generated via a website.",
+    hostingNote:
+      "External hosting is carried out for the purpose of fulfilling our contract with potential and existing customers (Art. 6 (1) (b) GDPR) and in the interest of a secure, fast, and efficient provision of our online presence by a professional provider (Art. 6 (1) (f) GDPR).",
+    rightsTitle: "5. Your rights",
+    rightsIntro: "You have the right to:",
+    rightsList: [
+      "Request information about your stored personal data (Art. 15 GDPR)",
+      "Request correction of inaccurate data (Art. 16 GDPR)",
+      "Request deletion of your data (Art. 17 GDPR)",
+      "Request restriction of data processing (Art. 18 GDPR)",
+      "Object to data processing (Art. 21 GDPR)",
+      "Request data portability (Art. 20 GDPR)",
+    ],
+    rightsNote:
+      "If you believe that the processing of your data violates data protection law, you have the right to lodge a complaint with a supervisory authority.",
+    thirdPartyTitle: "6. Third-party services",
+    googleFontsTitle: "Google Fonts",
+    googleFontsContent:
+      "This website uses Google Fonts for consistent font rendering. When you access a page, your browser loads the required fonts into the browser cache. Your browser connects to Google's servers for this purpose. Google thereby becomes aware that this website has been accessed via your IP address. The use of Google Fonts is based on Art. 6 (1) (f) GDPR.",
+    lastUpdated: "Last updated: February 2026",
+  },
 
-	caseStudyPage: {
-		backToHomepage: 'Back to homepage',
-		theChallenge: 'The challenge',
-		theSolution: 'The solution',
-		keyResults: 'Key results',
-		whatsNext: "What's next",
-		readyHeadline: "Ready to preserve your newsroom's evidence?",
-		getInTouch: 'Get in touch',
-	},
+  caseStudyPage: {
+    backToHomepage: "Back to homepage",
+    theChallenge: "The challenge",
+    theSolution: "The solution",
+    keyResults: "Key results",
+    whatsNext: "What's next",
+    readyHeadline: "Ready to preserve your newsroom's evidence?",
+    getInTouch: "Get in touch",
+  },
 
-	caseStudyNewsroom: {
-		title: 'National investigative newsroom',
-		metaTitle: 'Case Study: National Investigative Newsroom — evidencedesk',
-		subtitle:
-			'How a leading newsroom preserved critical evidence for a political accountability story.',
-		tags: ['Investigative', 'Political reporting', 'On-premises'],
-		challenge:
-			"A national newsroom was working on a long-running investigation into public officials' social media conduct. Key evidence — tweets, public statements, and policy documents — was being deleted or modified faster than the team could document it. Standard screenshots were considered insufficient as evidence, and manual archiving was eating into investigative time.",
-		solution:
-			"The newsroom deployed evidencedesk on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom's control.",
-		results: [
-			{ value: '200+', label: 'Pages archived' },
-			{ value: '100%', label: 'On-premises' },
-			{ value: '0', label: 'Data shared externally' },
-		],
-		quote:
-			'\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. evidencedesk gave us exactly that, without compromising our source protection.\u201D',
-		next: 'The newsroom is expanding the deployment to additional investigative desks and exploring integration with their editorial CMS for direct embedding of verified archives in published stories.',
-		readyDescription: "Let's talk about your investigative workflows.",
-	},
+  caseStudyNewsroom: {
+    title: "National investigative newsroom",
+    metaTitle: "Case Study: National Investigative Newsroom — evidencedesk",
+    subtitle:
+      "How a leading newsroom preserved critical evidence for a political accountability story.",
+    tags: ["Investigative", "Political reporting", "On-premises"],
+    challenge:
+      "A national newsroom was working on a long-running investigation into public officials' social media conduct. Key evidence — tweets, public statements, and policy documents — was being deleted or modified faster than the team could document it. Standard screenshots were considered insufficient as evidence, and manual archiving was eating into investigative time.",
+    solution:
+      "The newsroom deployed evidencedesk on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom's control.",
+    results: [
+      { value: "200+", label: "Pages archived" },
+      { value: "100%", label: "On-premises" },
+      { value: "0", label: "Data shared externally" },
+    ],
+    quote:
+      "\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. evidencedesk gave us exactly that, without compromising our source protection.\u201D",
+    next: "The newsroom is expanding the deployment to additional investigative desks and exploring integration with their editorial CMS for direct embedding of verified archives in published stories.",
+    readyDescription: "Let's talk about your investigative workflows.",
+  },
 
-	caseStudyBroadcaster: {
-		title: 'Regional public broadcaster',
-		metaTitle: 'Case Study: Regional Public Broadcaster — evidencedesk',
-		subtitle:
-			'Integrating evidence preservation into daily editorial workflows across multiple desks.',
-		tags: ['Broadcasting', 'Team workflows', 'GDPR-compliant'],
-		challenge:
-			'A regional public broadcaster with multiple editorial desks — politics, economy, and culture — needed a unified way to document online sources. Journalists across teams were using inconsistent methods: some took screenshots, others saved PDFs, and some relied on memory. When stories were challenged legally, the documentation was often insufficient.',
-		solution:
-			"evidencedesk was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster's infrastructure.",
-		results: [
-			{ value: '4', label: 'Editorial desks' },
-			{ value: '30+', label: 'Active journalists' },
-			{ value: '3 weeks', label: 'To full deployment' },
-		],
-		quote:
-			'\u201Cevidencedesk changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D',
-		next: 'The broadcaster is piloting an integration with their broadcast production system, enabling verified web archives to be referenced directly in on-air segments and factcheck segments.',
-		readyDescription: "Let's talk about your editorial workflows.",
-	},
+  caseStudyBroadcaster: {
+    title: "Regional public broadcaster",
+    metaTitle: "Case Study: Regional Public Broadcaster — evidencedesk",
+    subtitle:
+      "Integrating evidence preservation into daily editorial workflows across multiple desks.",
+    tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
+    challenge:
+      "A regional public broadcaster with multiple editorial desks — politics, economy, and culture — needed a unified way to document online sources. Journalists across teams were using inconsistent methods: some took screenshots, others saved PDFs, and some relied on memory. When stories were challenged legally, the documentation was often insufficient.",
+    solution:
+      "evidencedesk was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster's infrastructure.",
+    results: [
+      { value: "4", label: "Editorial desks" },
+      { value: "30+", label: "Active journalists" },
+      { value: "3 weeks", label: "To full deployment" },
+    ],
+    quote:
+      "\u201Cevidencedesk changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D",
+    next: "The broadcaster is piloting an integration with their broadcast production system, enabling verified web archives to be referenced directly in on-air segments and factcheck segments.",
+    readyDescription: "Let's talk about your editorial workflows.",
+  },
 };
