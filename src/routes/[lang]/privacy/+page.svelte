@@ -16,7 +16,6 @@
     >
       {t.privacyPage.title}
     </h1>
-    <p class="mt-2 text-sm text-stone-400">{t.privacyPage.subtitle}</p>
 
     <div class="mt-12 space-y-10 text-sm leading-relaxed text-stone-600">
       <section>
@@ -35,7 +34,7 @@
           {t.privacyPage.responsibleTitle}
         </h2>
         <p>{t.privacyPage.responsibleIntro}</p>
-        <p class="mt-2 whitespace-pre-line">
+        <p class="mt-2 whitespace-pre-line ml-4">
           {t.privacyPage.responsibleContent}
         </p>
         <p class="mt-2">
@@ -58,7 +57,7 @@
           {t.privacyPage.serverLogsTitle}
         </h3>
         <p>{t.privacyPage.serverLogsIntro}</p>
-        <ul class="mt-2 list-inside list-disc space-y-1 text-stone-500">
+        <ul class="mt-2 list-inside list-disc space-y-1 text-stone-500 ml-4">
           {#each t.privacyPage.serverLogsList as item}
             <li>{item}</li>
           {/each}
@@ -93,35 +92,12 @@
           {t.privacyPage.rightsTitle}
         </h2>
         <p>{t.privacyPage.rightsIntro}</p>
-        <ul class="mt-2 list-inside list-disc space-y-1 text-stone-500">
+        <ul class="mt-2 list-inside list-disc space-y-1 text-stone-500 ml-4">
           {#each t.privacyPage.rightsList as item}
             <li>{item}</li>
           {/each}
         </ul>
         <p class="mt-2">{t.privacyPage.rightsNote}</p>
-      </section>
-
-      <section>
-        <h2
-          class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase"
-        >
-          {t.privacyPage.thirdPartyTitle}
-        </h2>
-
-        <h3 class="mt-4 mb-2 font-semibold text-stone-800">
-          {t.privacyPage.googleFontsTitle}
-        </h3>
-        <p>
-          {t.privacyPage.googleFontsContent}
-          <a
-            href="https://policies.google.com/privacy"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-stone-900 underline decoration-stone-300 underline-offset-2 hover:decoration-stone-900"
-          >
-            policies.google.com/privacy
-          </a>
-        </p>
       </section>
 
       <section>

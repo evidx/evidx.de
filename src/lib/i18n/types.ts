@@ -181,8 +181,6 @@ export type TranslationSchema = {
     rightsList: string[];
     rightsNote: string;
     thirdPartyTitle: string;
-    googleFontsTitle: string;
-    googleFontsContent: string;
     lastUpdated: string;
   };
 

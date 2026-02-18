@@ -35,8 +35,7 @@ export const en: TranslationSchema = {
   problem: {
     label: "The problem",
     headline: "The web disappears &mdash; at an incredible speed.",
-    description:
-      `Content is edited, deleted, taken down — often just when it matters most. ${PRODUCT_NAME} lets you capture any web page, sign it cryptographically, and produce a tamper-evident archive that holds up under scrutiny. Built for investigative journalists and the teams behind them.`,
+    description: `Content is edited, deleted, taken down — often just when it matters most. ${PRODUCT_NAME} lets you capture any web page, sign it cryptographically, and produce a tamper-evident archive that holds up under scrutiny. Built for investigative journalists and the teams behind them.`,
     deletedTitle: "Deleted",
     deletedDesc:
       "Pages vanish. Tweets disappear. Server errors replace evidence.",
@@ -178,8 +177,7 @@ export const en: TranslationSchema = {
       {
         number: "02",
         title: "Integration",
-        description:
-          `Deploy ${PRODUCT_NAME} on your infrastructure, configure signing, and connect to existing editorial systems. Training for your team included.`,
+        description: `Deploy ${PRODUCT_NAME} on your infrastructure, configure signing, and connect to existing editorial systems. Training for your team included.`,
       },
       {
         number: "03",
@@ -210,8 +208,7 @@ export const en: TranslationSchema = {
         subtitle:
           "Integrating evidence preservation into daily editorial workflows across multiple desks",
         tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
-        quote:
-          `\u201C${PRODUCT_NAME} changed how our teams think about sourcing online content.\u201D`,
+        quote: `\u201C${PRODUCT_NAME} changed how our teams think about sourcing online content.\u201D`,
       },
     ],
   },
@@ -233,17 +230,18 @@ export const en: TranslationSchema = {
 
   imprintPage: {
     title: "Imprint",
-    subtitle: "Angaben gemäß § 5 TMG",
+    subtitle:
+      "Information pursuant to Section 5 of the German Telemedia Act (TMG)",
     responsibleLabel: "Responsible",
-    responsibleContent:
-      `${PRODUCT_NAME}\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany`,
+    responsibleContent: `${PRODUCT_NAME}\nDOT STUDIO GmbH\nPrinzenstraße 85F\n10696 Berlin\nGermany\n\nHRB 260543B, Amtsgericht Berlin-Charlottenburg`,
     contactLabel: "Contact",
     representedByLabel: "Represented by",
-    representedByContent: "[Your Name], Geschäftsführer",
+    representedByContent: "Tilman Miraß, Geschäftsführer",
     vatLabel: "VAT ID",
-    vatContent: "USt-IdNr.: [DE XXXXXXXXX]",
+    vatContent: "DE366365261",
     contentResponsibleLabel: "Responsible for content (§ 18 Abs. 2 MStV)",
-    contentResponsibleContent: "[Your Name]\n[Address as above]",
+    contentResponsibleContent:
+      "Tilman Miraß\nDOT STUDIO GmbH\nPrinzenstraße 85F\n10696 Berlin\nGermany",
     disputeLabel: "Dispute Resolution",
     disputeContent:
       "The European Commission provides a platform for online dispute resolution (OS).",
@@ -260,8 +258,7 @@ export const en: TranslationSchema = {
     responsibleTitle: "2. Responsible party",
     responsibleIntro:
       "The responsible party for data processing on this website is:",
-    responsibleContent:
-      `${PRODUCT_NAME}\n[Your Name / Company Name]\n[Street Address]\n[Postal Code, City]\nGermany`,
+    responsibleContent: `DOT STUDIO GmbH\nPrinzenstraße 85F\n10696 Berlin\nGermany\n\nHRB 260543B, Amtsgericht Berlin-Charlottenburg`,
     dataCollectionTitle: "3. Data collection on this website",
     serverLogsTitle: "Server log files",
     serverLogsIntro:
@@ -300,9 +297,6 @@ export const en: TranslationSchema = {
     rightsNote:
       "If you believe that the processing of your data violates data protection law, you have the right to lodge a complaint with a supervisory authority.",
     thirdPartyTitle: "6. Third-party services",
-    googleFontsTitle: "Google Fonts",
-    googleFontsContent:
-      "This website uses Google Fonts for consistent font rendering. When you access a page, your browser loads the required fonts into the browser cache. Your browser connects to Google’s servers for this purpose. Google thereby becomes aware that this website has been accessed via your IP address. The use of Google Fonts is based on Art. 6 (1) (f) GDPR.",
     lastUpdated: "Last updated: February 2026",
   },
 
@@ -324,15 +318,13 @@ export const en: TranslationSchema = {
     tags: ["Investigative", "Political reporting", "On-premises"],
     challenge:
       "A national newsroom was working on a long-running investigation into public officials&apo; social media conduct. Key evidence — tweets, public statements, and policy documents — was being deleted or modified faster than the team could document it. Standard screenshots were considered insufficient as evidence, and manual archiving was eating into investigative time.",
-    solution:
-      `The newsroom deployed ${PRODUCT_NAME} on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom&apo;s control.`,
+    solution: `The newsroom deployed ${PRODUCT_NAME} on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom&apo;s control.`,
     results: [
       { value: "200+", label: "Pages archived" },
       { value: "100%", label: "On-premises" },
       { value: "0", label: "Data shared externally" },
     ],
-    quote:
-      `\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. ${PRODUCT_NAME} gave us exactly that, without compromising our source protection.\u201D`,
+    quote: `\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. ${PRODUCT_NAME} gave us exactly that, without compromising our source protection.\u201D`,
     next: "The newsroom is expanding the deployment to additional investigative desks and exploring integration with their editorial CMS for direct embedding of verified archives in published stories.",
     readyDescription: "Let&apo;s talk about your investigative workflows.",
   },
@@ -345,15 +337,13 @@ export const en: TranslationSchema = {
     tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
     challenge:
       "A regional public broadcaster with multiple editorial desks — politics, economy, and culture — needed a unified way to document online sources. Journalists across teams were using inconsistent methods: some took screenshots, others saved PDFs, and some relied on memory. When stories were challenged legally, the documentation was often insufficient.",
-    solution:
-      `${PRODUCT_NAME} was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster&apo;s infrastructure.`,
+    solution: `${PRODUCT_NAME} was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster&apo;s infrastructure.`,
     results: [
       { value: "4", label: "Editorial desks" },
       { value: "30+", label: "Active journalists" },
       { value: "3 weeks", label: "To full deployment" },
     ],
-    quote:
-      `\u201C${PRODUCT_NAME} changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D`,
+    quote: `\u201C${PRODUCT_NAME} changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D`,
     next: "The broadcaster is piloting an integration with their broadcast production system, enabling verified web archives to be referenced directly in on-air segments and factcheck segments.",
     readyDescription: "Let&apo;s talk about your editorial workflows.",
   },
