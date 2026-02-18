@@ -5,6 +5,7 @@ export const defaultLocale: Locale = "en";
 
 /** Product name — change here to update everywhere. */
 export const PRODUCT_NAME = "ProofSource";
+export const MAIL_ADDRESS = "hello@proofsource.app";
 
 export type FeatureItem = {
   title: string;

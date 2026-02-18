@@ -1,6 +1,6 @@
 <script lang="ts">
   import { useTranslations, getLocale } from "$lib/i18n";
-  import { PRODUCT_NAME } from "$lib/i18n/types";
+  import { MAIL_ADDRESS, PRODUCT_NAME } from "$lib/i18n/types";
 
   const t = useTranslations();
   const locale = getLocale();
@@ -52,7 +52,7 @@
           >{t.footer.privacy}</a
         >
         <a
-          href="mailto:hello@evidencedesk.app"
+          href="mailto:{MAIL_ADDRESS}"
           class="text-stone-500 transition-colors hover:text-stone-900"
           >{t.footer.contact}</a
         >

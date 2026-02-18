@@ -1,6 +1,6 @@
 <script lang="ts">
   import { useTranslations } from "$lib/i18n";
-  import { PRODUCT_NAME } from "$lib/i18n/types";
+  import { MAIL_ADDRESS, PRODUCT_NAME } from "$lib/i18n/types";
 
   const t = useTranslations();
 </script>
@@ -40,9 +40,9 @@
         </p>
         <p class="mt-2">
           Email: <a
-            href="mailto:hello@evidencedesk.app"
+            href="mailto:{MAIL_ADDRESS}"
             class="text-stone-900 underline decoration-stone-300 underline-offset-2 hover:decoration-stone-900"
-            >hello@evidencedesk.app</a
+            >{MAIL_ADDRESS}</a
           >
         </p>
       </section>
