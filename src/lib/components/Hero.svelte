@@ -63,7 +63,7 @@
           >
             <div class="overflow-hidden rounded-xl shadow-[0_35px_60px_-15px] shadow-stone-200/50">
               <video
-                src="/demo.mp4"
+                src="/demo2.mp4"
                 autoplay
                 loop
                 muted
