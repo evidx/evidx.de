@@ -22,7 +22,7 @@
     <div class="grid gap-12 md:grid-cols-3">
       {#each t.team.members as member}
         <div class="text-left">
-          <div class="mb-6 aspect-square overflow-hidden rounded-2xl">
+          <div class="mb-6 aspect-square w-1/2 md:w-full overflow-hidden rounded-2xl">
             <img
               src={member.photo}
               alt={member.name}
