@@ -55,7 +55,7 @@
       </div>
 
       <!-- Desktop app screenshot -->
-      <div class="hidden items-center justify-center md:flex">
+      <div class="flex items-center justify-center">
         {#if true}
           <div
             class="relative w-full max-w-lg"
