@@ -61,14 +61,15 @@
             class="relative w-full max-w-lg"
             in:fly={{ y: 200, duration: 3000 }}
           >
-            <div class="overflow-hidden rounded-xl shadow-2xl shadow-stone-200/50">
+            <div class="overflow-hidden rounded-xl shadow-[0_35px_60px_-15px] shadow-stone-200/50">
               <video
                 src="/demo.mp4"
                 autoplay
                 loop
                 muted
                 playsinline
-                class="w-[calc(100%+4px)] max-w-none -m-[2px]"
+                preload="auto"
+                class="w-[calc(100%+12px)] max-w-none -m-[6px]"
               ></video>
             </div>
           </div>

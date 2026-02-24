@@ -32,9 +32,11 @@
           <h3 class="mb-1 text-lg font-bold text-stone-900">
             {member.name}
           </h3>
-          <p class="mb-4 text-sm font-medium text-sage-700">
-            {member.role}
-          </p>
+          {#if member.role}
+            <p class="mb-4 text-sm font-medium text-sage-700">
+              {member.role}
+            </p>
+          {/if}
           <p class="text-xs leading-relaxed text-stone-500">
             {member.bio}
           </p>

@@ -26,16 +26,16 @@
 			{t.partners.supportedBy}
 		</p>
 		<div class="flex flex-wrap items-center justify-center gap-x-16 gap-y-8">
-			{#each partners as partner}
+			{#each partners as partner, i}
 				<a
 					href={partner.url}
 					target="_blank"
 					rel="noopener noreferrer"
-					class="opacity-50 grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0">
+					class="{i === 0 ? 'opacity-70' : 'opacity-30'} grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0">
 					<img
 						src={partner.logo}
 						alt={partner.name}
-						class="h-12 w-auto object-contain" />
+						class="h-20 w-auto object-contain" />
 				</a>
 			{/each}
 		</div>
