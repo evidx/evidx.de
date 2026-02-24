@@ -71,17 +71,17 @@
   --color-stone-900: #10101d;
   --color-stone-950: #060710;
 
-  /* Primary – derived from --primary: #5b56b9 */
-  --color-sage-50: #f0effa;
-  --color-sage-100: #deddf5;
-  --color-sage-200: #c0bbeb;
-  --color-sage-300: #a19bdd;
-  --color-sage-400: #827bce;
-  --color-sage-500: #5b56b9;
-  --color-sage-600: #49449e;
-  --color-sage-700: #3a3681;
-  --color-sage-800: #2c2963;
-  --color-sage-900: #1e1c47;
+  /* Primary – derived from --primary: #3c0d5e */
+  --color-sage-50: #f3edf7;
+  --color-sage-100: #e3d4ec;
+  --color-sage-200: #c5a6d8;
+  --color-sage-300: #a677c1;
+  --color-sage-400: #8748a9;
+  --color-sage-500: #3c0d5e;
+  --color-sage-600: #310b4e;
+  --color-sage-700: #26093e;
+  --color-sage-800: #1c062e;
+  --color-sage-900: #12041f;
 
   /* Surface / background – derived from --background: #f2f1f9 */
   --color-sand-50: #f2f1f9;
@@ -109,8 +109,8 @@
   --color-secondary-500: #ae7c5e;
 
   --color-primary: #060710;
-  --color-accent: #49449e;
-  --color-accent-light: #deddf5;
+  --color-accent: #310b4e;
+  --color-accent-light: #e3d4ec;
   --color-surface: #f2f1f9;
   --color-surface-alt: #eae9f3;
   --color-muted: #4c4c72;

@@ -220,19 +220,19 @@ export const en: TranslationSchema = {
       {
         name: "Basile Simon",
         role: "Strategy & Outreach Lead, Developer",
-        bio: "Basile is a researcher bridging between engineering, law, and journalism. He leads the law program at the Starling Lab for Data Integrity out of Stanford and USC, and is a resident with the ECCHR law firm in the cross-NGO investigative group Investigative Commons. He co-founded Airwars, a civilian harm watchdog in 2014, and designed archiving and verifications workflows since.",
+        bio: "Basile is a researcher working at the intersection of engineering, law, and journalism. He leads the law program at the Starling Lab for Data Integrity at Stanford and USC, and is a resident with the ECCHR law firm in the cross-NGO investigative group Investigative Commons. He co-founded Airwars, a civilian harm watchdog, in 2014 and has designed archiving and verification workflows ever since.",
         photo: "/team/basile.png",
       },
       {
         name: "Niko Para",
         role: "Technical Lead, Developer",
-        bio: "Niko co-founded Syrian Archive in 2014, and has since worked in Berlin and New York City with diverse NGOs, Media Orgs, and Businesses in both the public and private sectors, including Security Force Monitor at Columbia University Law's Human Rights Institute. He is a founder of DOT • STUDIO in 2024 – a development agency for projects with social impact.",
+        bio: "Niko co-founded Syrian Archive in 2014 and has since worked in Berlin and New York with NGOs, media organisations, and businesses across the public and private sectors, including Security Force Monitor at Columbia Law School's Human Rights Institute. He co-founded DOT • STUDIO in 2024 — a development agency for projects with social impact.",
         photo: "/team/niko.png",
       },
       {
         name: "Tilman Miraß",
         role: "Project Lead, Developer",
-        bio: "Tilman works at the intersection of technology, politics and journalism. As a developer for Deutsche Welle he has developed AI-powered tools for investigative journalism, and is a founder of DOT • STUDIO in 2024.",
+        bio: "Tilman works at the intersection of technology, politics, and journalism. As a developer at Deutsche Welle, he built AI-powered tools for investigative journalism. He co-founded DOT • STUDIO in 2024.",
         photo: "/team/tilman.png",
       },
     ],
@@ -306,7 +306,7 @@ export const en: TranslationSchema = {
       "If you contact us by email, your request including all resulting personal data (name, email, content) will be stored and processed for the purpose of handling your inquiry. We will not share this data without your consent. Processing of this data is based on Art. 6 (1) (b) GDPR if your inquiry is related to the performance of a contract, or Art. 6 (1) (f) GDPR if the inquiry is based on legitimate interest.",
     hostingTitle: "4. Hosting",
     hostingContent:
-      "This website is hosted externally. The personal data collected on this website is stored on the servers of the hosting provider. This may include IP addresses, contact requests, meta and communication data, contract data, contact details, names, website accesses, and other data generated via a website.",
+      "This website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. The personal data collected on this website is stored on Vercel's servers. This may include IP addresses, contact requests, meta and communication data, contract data, contact details, names, website accesses, and other data generated via a website. Vercel may process data in the United States. Data transfer to the US is covered by Vercel's compliance with the EU–US Data Privacy Framework.",
     hostingNote:
       "External hosting is carried out for the purpose of fulfilling our contract with potential and existing customers (Art. 6 (1) (b) GDPR) and in the interest of a secure, fast, and efficient provision of our online presence by a professional provider (Art. 6 (1) (f) GDPR).",
     rightsTitle: "5. Your rights",

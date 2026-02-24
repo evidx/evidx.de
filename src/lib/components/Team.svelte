@@ -5,7 +5,7 @@
 </script>
 
 <section id="team" class="border-t border-sand-200 py-20 md:py-28">
-  <div class="mx-auto max-w-6xl px-6">
+  <div class="mx-auto max-w-6xl px-6 md:px-24">
     <div class="mb-16 text-center">
       <p
         class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase"
