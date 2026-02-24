@@ -21,12 +21,12 @@
 
     <div class="grid gap-12 md:grid-cols-3">
       {#each t.team.members as member}
-        <div class="text-center">
-          <div class="mb-6 overflow-hidden rounded-2xl">
+        <div class="text-left">
+          <div class="mb-6 aspect-square overflow-hidden rounded-2xl">
             <img
               src={member.photo}
               alt={member.name}
-              class="h-auto w-full object-cover"
+              class="h-full w-full object-cover"
             />
           </div>
           <h3 class="mb-1 text-lg font-bold text-stone-900">
@@ -35,7 +35,7 @@
           <p class="mb-4 text-sm font-medium text-sage-700">
             {member.role}
           </p>
-          <p class="text-sm leading-relaxed text-stone-500">
+          <p class="text-xs leading-relaxed text-stone-500">
             {member.bio}
           </p>
         </div>

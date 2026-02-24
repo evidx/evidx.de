@@ -4,8 +4,8 @@ export const locales: Locale[] = ["en", "de"];
 export const defaultLocale: Locale = "en";
 
 /** Product name — change here to update everywhere. */
-export const PRODUCT_NAME = "ProofSource";
-export const MAIL_ADDRESS = "hello@proofsource.app";
+export const PRODUCT_NAME = "DEPT";
+export const MAIL_ADDRESS = "hi@digitalevidencetoolkit.org";
 
 export type FeatureItem = {
   title: string;

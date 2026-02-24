@@ -15,6 +15,7 @@
 <Partners />
 <Problem />
 <HowItWorks />
+<img src="/diagram.webp" alt="Diagram" class="w-full" />
 <Features />
 <Trust />
 <Process />
