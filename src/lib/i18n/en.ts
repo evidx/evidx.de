@@ -213,8 +213,33 @@ export const en: TranslationSchema = {
     ],
   },
 
+  team: {
+    label: "Team",
+    headline: "Built by investigators, for investigators",
+    members: [
+      {
+        name: "Basile Simon",
+        role: "Strategy & Outreach Lead, Developer",
+        bio: "Basile is a researcher bridging between engineering, law, and journalism. He leads the law program at the Starling Lab for Data Integrity out of Stanford and USC, and is a resident with the ECCHR law firm in the cross-NGO investigative group Investigative Commons. He co-founded Airwars, a civilian harm watchdog in 2014, and designed archiving and verifications workflows since.",
+        photo: "/team/basile.svg",
+      },
+      {
+        name: "Niko Para",
+        role: "Technical Lead, Developer",
+        bio: "Niko co-founded Syrian Archive in 2014, and has since worked in Berlin and New York City with diverse NGOs, Media Orgs, and Businesses in both the public and private sectors, including Security Force Monitor at Columbia University Law's Human Rights Institute. He is a founder of DOT • STUDIO in 2024 – a development agency for projects with social impact.",
+        photo: "/team/niko.svg",
+      },
+      {
+        name: "Tilman Miraß",
+        role: "Project Lead, Developer",
+        bio: "Tilman works at the intersection of technology, politics and journalism. As a developer for Deutsche Welle he has developed AI-powered tools for investigative journalism, and is a founder of DOT • STUDIO in 2024.",
+        photo: "/team/tilman.svg",
+      },
+    ],
+  },
+
   closingCta: {
-    headline: "Let’s talk about your newsroom.",
+    headline: "Let's talk about your newsroom.",
     description:
       "We help investigative teams preserve the evidence that matters. Tell us about your workflow.",
     cta: "Get in touch",

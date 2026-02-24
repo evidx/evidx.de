@@ -1,0 +1,45 @@
+<script lang="ts">
+  import { useTranslations } from "$lib/i18n";
+
+  const t = useTranslations();
+</script>
+
+<section id="team" class="border-t border-sand-200 py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="mb-16 text-center">
+      <p
+        class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase"
+      >
+        {t.team.label}
+      </p>
+      <h2
+        class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl"
+      >
+        {t.team.headline}
+      </h2>
+    </div>
+
+    <div class="grid gap-12 md:grid-cols-3">
+      {#each t.team.members as member}
+        <div class="text-center">
+          <div class="mb-6 overflow-hidden rounded-2xl">
+            <img
+              src={member.photo}
+              alt={member.name}
+              class="h-auto w-full object-cover"
+            />
+          </div>
+          <h3 class="mb-1 text-lg font-bold text-stone-900">
+            {member.name}
+          </h3>
+          <p class="mb-4 text-sm font-medium text-sage-700">
+            {member.role}
+          </p>
+          <p class="text-sm leading-relaxed text-stone-500">
+            {member.bio}
+          </p>
+        </div>
+      {/each}
+    </div>
+  </div>
+</section>

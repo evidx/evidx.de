@@ -41,6 +41,13 @@ export type CaseStudyResult = {
   label: string;
 };
 
+export type TeamMember = {
+  name: string;
+  role: string;
+  bio: string;
+  photo: string;
+};
+
 export type TranslationSchema = {
   meta: {
     title: string;
@@ -123,6 +130,12 @@ export type TranslationSchema = {
     headline: string;
     readCaseStudy: string;
     studies: CaseStudyCard[];
+  };
+
+  team: {
+    label: string;
+    headline: string;
+    members: TeamMember[];
   };
 
   closingCta: {

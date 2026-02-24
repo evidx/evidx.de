@@ -216,6 +216,31 @@ export const de: TranslationSchema = {
 		],
 	},
 
+	team: {
+		label: 'Team',
+		headline: 'Gebaut von Investigativen, für Investigative',
+		members: [
+			{
+				name: 'Basile Simon',
+				role: 'Strategy & Outreach Lead, Entwickler',
+				bio: 'Basile ist ein Forscher an der Schnittstelle von Technik, Recht und Journalismus. Er leitet das Rechtsprogramm des Starling Lab for Data Integrity an Stanford und USC und arbeitet als Resident bei der Anwaltskanzlei ECCHR in der NGO-übergreifenden Investigativgruppe Investigative Commons. Er gründete 2014 Airwars, eine Watchdog-Organisation für zivile Schäden, und entwickelt seitdem Archivierungs- und Verifikations-Workflows.',
+				photo: '/team/basile.svg',
+			},
+			{
+				name: 'Niko Para',
+				role: 'Technical Lead, Entwickler',
+				bio: 'Niko gründete 2014 das Syrian Archive und arbeitete seitdem in Berlin und New York City mit diversen NGOs, Medienorganisationen und Unternehmen sowohl im öffentlichen als auch im privaten Sektor, darunter Security Force Monitor am Human Rights Institute der Columbia University Law School. Er ist 2024 Mitgründer von DOT • STUDIO – eine Entwicklungsagentur für Projekte mit sozialem Impact.',
+				photo: '/team/niko.svg',
+			},
+			{
+				name: 'Tilman Miraß',
+				role: 'Project Lead, Entwickler',
+				bio: 'Tilman arbeitet an der Schnittstelle von Technologie, Politik und Journalismus. Als Entwickler für die Deutsche Welle entwickelte er KI-gestützte Tools für investigativen Journalismus und ist 2024 Mitgründer von DOT • STUDIO. Zuvor war er Teil des Peng Collective und schuf taktische Medieninterventionen.',
+				photo: '/team/tilman.svg',
+			},
+		],
+	},
+
 	closingCta: {
 		headline: 'Lassen Sie uns über Ihre Redaktion sprechen.',
 		description:
