@@ -144,11 +144,6 @@
           onclick={() => (mobileMenuOpen = false)}>{t.header.partners}</a
         >
         <a
-          href={switchLocalePath(otherLocale)}
-          class="text-sm font-medium uppercase text-stone-400"
-          onclick={() => (mobileMenuOpen = false)}>{otherLocale}</a
-        >
-        <a
           href="#contact"
           class="inline-block rounded-full bg-sage-500 px-5 py-2 text-center text-sm font-medium text-white"
           onclick={() => (mobileMenuOpen = false)}
