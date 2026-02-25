@@ -26,7 +26,7 @@
   <meta property="og:description" content={t.meta.description} />
   <meta
     property="og:image"
-    content="https://digitalevidencetoolkit.org/og.jpg"
+    content="https://digitalevidencetoolkit.org/og.png"
   />
 
   <!-- Twitter -->
@@ -35,7 +35,7 @@
   <meta name="twitter:description" content={t.meta.description} />
   <meta
     name="twitter:image"
-    content="https://digitalevidencetoolkit.org/og.jpg"
+    content="https://digitalevidencetoolkit.org/og.png"
   />
 </svelte:head>
 
