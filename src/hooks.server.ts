@@ -1,3 +1,4 @@
+import { redirect } from '@sveltejs/kit';
 import { isLocale, defaultLocale } from '$lib/i18n';
 import type { Handle } from '@sveltejs/kit';
 
@@ -10,7 +11,14 @@ export const handle: Handle = async ({ event, resolve }) => {
 	event.locals.locale = locale;
 
 	// Set the <html lang="..."> attribute dynamically
-	return resolve(event, {
+	const response = await resolve(event, {
 		transformPageChunk: ({ html }) => html.replace('lang="en"', `lang="${locale}"`)
 	});
+
+	// Redirect to home on 404
+	if (response.status === 404) {
+		redirect(307, '/');
+	}
+
+	return response;
 };
