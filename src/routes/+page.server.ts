@@ -15,7 +15,7 @@ function detectLocale(event: RequestEvent): Locale {
 	return preferred ?? defaultLocale;
 }
 
-export function load(event: RequestEvent) {
-	const locale = detectLocale(event);
-	redirect(307, `/${locale}/`);
+export function load() {
+	// Force English only for now
+	redirect(307, `/en/`);
 }
