@@ -1,10 +1,9 @@
 <script lang="ts">
-  import { useTranslations, getLocale } from "$lib/i18n";
+  import { useTranslations } from "$lib/i18n";
   import { MAIL_ADDRESS } from "$lib/i18n/types";
 
   const t = useTranslations();
-  const locale = getLocale();
-  const cs = t.caseStudyBroadcaster;
+  const cs = t.caseStudyNewsroom;
   const shared = t.caseStudyPage;
 </script>
 
@@ -15,7 +14,7 @@
 <article class="pt-32 pb-20 md:pt-40">
   <div class="mx-auto max-w-3xl px-6">
     <a
-      href="/{locale}/#case-studies"
+      href="/#case-studies"
       class="mb-8 inline-flex items-center gap-2 text-sm text-stone-400 transition-colors hover:text-stone-600"
     >
       <svg

@@ -1,8 +1,7 @@
 <script lang="ts">
-	import { useTranslations, getLocale } from '$lib/i18n';
+	import { useTranslations } from '$lib/i18n';
 
 	const t = useTranslations();
-	const locale = getLocale();
 </script>
 
 <section
@@ -23,7 +22,7 @@
 		<div class="grid gap-8 md:grid-cols-2">
 			{#each t.caseStudies.studies as study}
 				<a
-					href="/{locale}/case-studies/{study.slug}"
+					href="/case-studies/{study.slug}"
 					class="group rounded-2xl border border-sand-200 bg-white p-8 transition-all duration-200 hover:border-sage-200 hover:shadow-lg hover:shadow-sage-100">
 					<div class="mb-4 flex flex-wrap gap-2">
 						{#each study.tags as tag}

@@ -1,11 +1,8 @@
 <script lang="ts">
-  import { useTranslations, getLocale, locales } from "$lib/i18n";
-  import type { Locale } from "$lib/i18n";
-  import { page } from "$app/state";
+  import { useTranslations } from "$lib/i18n";
   import { PRODUCT_NAME } from "$lib/i18n/types";
 
   const t = useTranslations();
-  const locale = getLocale();
 
   let scrolled = $state(false);
   let mobileMenuOpen = $state(false);
@@ -21,16 +18,6 @@
   function toggleMenu() {
     mobileMenuOpen = !mobileMenuOpen;
   }
-
-  /** Build the same path in another locale. */
-  function switchLocalePath(target: Locale): string {
-    const path = page.url.pathname;
-    // Replace /en/ or /de/ prefix with target locale
-    const stripped = path.replace(/^\/(en|de)/, "");
-    return `/${target}${stripped || "/"}`;
-  }
-
-  const otherLocale: Locale = locale === "en" ? "de" : "en";
 </script>
 
 <header
@@ -39,7 +26,7 @@
     : 'bg-transparent'}"
 >
   <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-    <a href="/{locale}/" class="flex items-center gap-2">
+    <a href="/" class="flex items-center gap-2">
       <div
         class="flex h-8 w-8 items-center justify-center rounded-lg bg-sage-500"
       >
@@ -79,11 +66,6 @@
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.partners}</a
       >
-      <!-- hide language switch for now -->
-      <!-- <a
-				href={switchLocalePath(otherLocale)}
-				class="text-sm font-medium uppercase text-stone-400 transition-colors hover:text-stone-900"
-				>{otherLocale}</a> -->
       <a
         href="#contact"
         class="rounded-full bg-sage-500 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-sage-600"
