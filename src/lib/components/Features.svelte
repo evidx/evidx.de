@@ -62,11 +62,12 @@
       ></div>
 
       {#each features as group, i (group.name)}
+        {@const Icon = groupIcons[i]}
         <div>
           <h3
             class="mb-4 flex items-center justify-center gap-2 px-4 pt-2 text-sm font-bold tracking-widest text-stone-400 uppercase"
           >
-            <svelte:component this={groupIcons[i]} />
+            <Icon />
             {group.name}
           </h3>
           {#each group.items as feature (feature.title)}
