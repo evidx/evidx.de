@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Team from '$lib/components/Team.svelte';
 	let { data } = $props();
 </script>
 
@@ -19,7 +20,13 @@
 		{/if}
 		<hr class="my-12 border-sand-200" />
 		<div class="prose prose-stone max-w-none">
-			{@html data.html}
+			{@html data.htmlBefore}
+		</div>
+	</div>
+	<Team compact={true} />
+	<div class="mx-auto max-w-3xl px-6">
+		<div class="prose prose-stone max-w-none">
+			{@html data.htmlAfter}
 		</div>
 	</div>
 </article>
