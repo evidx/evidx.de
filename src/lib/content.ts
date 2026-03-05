@@ -1,9 +1,12 @@
-import fs from 'node:fs';
-import path from 'node:path';
 import matter from 'gray-matter';
 import { marked } from 'marked';
 
-const CONTENT_DIR = path.resolve('src/content');
+// Bundle all markdown files at build time via Vite — no fs needed at runtime.
+const modules = import.meta.glob('/src/content/**/*.md', {
+	query: '?raw',
+	import: 'default',
+	eager: true
+}) as Record<string, string>;
 
 export type ContentMeta = {
 	title: string;
@@ -18,9 +21,16 @@ export type ContentPage = ContentMeta & {
 	html: string;
 };
 
-/** Parse a single markdown file into frontmatter + rendered HTML. */
-function parseFile(filePath: string, slug: string): ContentPage {
-	const raw = fs.readFileSync(filePath, 'utf-8');
+/** Resolve a content path key from the glob map. */
+function getRaw(contentPath: string): string {
+	const key = `/src/content/${contentPath}`;
+	const raw = modules[key];
+	if (!raw) throw new Error(`Content not found: ${contentPath}`);
+	return raw;
+}
+
+/** Parse raw markdown string into frontmatter + rendered HTML. */
+function parse(raw: string, slug: string): ContentPage {
 	const { data, content } = matter(raw);
 	return {
 		title: data.title ?? '',
@@ -35,25 +45,22 @@ function parseFile(filePath: string, slug: string): ContentPage {
 
 /** Load a single content page by section and slug (e.g. "news", "newsletter-1"). */
 export function getPage(section: string, slug: string): ContentPage {
-	const filePath = path.join(CONTENT_DIR, section, `${slug}.md`);
-	return parseFile(filePath, slug);
+	return parse(getRaw(`${section}/${slug}.md`), slug);
 }
 
 /** Load a top-level content page (e.g. "about"). */
 export function getTopLevelPage(slug: string): ContentPage {
-	const filePath = path.join(CONTENT_DIR, `${slug}.md`);
-	return parseFile(filePath, slug);
+	return parse(getRaw(`${slug}.md`), slug);
 }
 
 /** List all content pages in a section, sorted by date descending. */
 export function listPages(section: string): ContentMeta[] {
-	const dir = path.join(CONTENT_DIR, section);
-	const files = fs.readdirSync(dir).filter((f) => f.endsWith('.md') && f !== '_index.md');
+	const prefix = `/src/content/${section}/`;
 
-	return files
-		.map((f) => {
-			const slug = f.replace(/\.md$/, '');
-			const raw = fs.readFileSync(path.join(dir, f), 'utf-8');
+	return Object.entries(modules)
+		.filter(([key]) => key.startsWith(prefix) && !key.endsWith('/_index.md'))
+		.map(([key, raw]) => {
+			const slug = key.replace(prefix, '').replace(/\.md$/, '');
 			const { data } = matter(raw);
 			return {
 				title: data.title ?? slug,
@@ -72,8 +79,7 @@ export function listPages(section: string): ContentMeta[] {
 
 /** Load the _index.md metadata for a section. */
 export function getSectionMeta(section: string): ContentMeta {
-	const filePath = path.join(CONTENT_DIR, section, '_index.md');
-	const raw = fs.readFileSync(filePath, 'utf-8');
+	const raw = getRaw(`${section}/_index.md`);
 	const { data } = matter(raw);
 	return {
 		title: data.title ?? section,
