@@ -1,6 +1,6 @@
 <script lang="ts">
+  import { PUBLIC_MAIL_ADDRESS, PUBLIC_PRODUCT_NAME } from "$env/static/public";
   import { useTranslations } from "$lib/i18n";
-  import { MAIL_ADDRESS, PRODUCT_NAME } from "$lib/i18n/types";
 
   const t = useTranslations();
 </script>
@@ -31,7 +31,7 @@
           </div>
           <span
             class="font-heading text-sm font-semibold tracking-tight text-stone-900"
-            >{PRODUCT_NAME}</span
+            >{PUBLIC_PRODUCT_NAME}</span
           >
         </a>
         <p class="mt-2 text-sm text-stone-500">
@@ -51,7 +51,7 @@
           >{t.footer.privacy}</a
         >
         <a
-          href="mailto:{MAIL_ADDRESS}"
+          href="mailto:{PUBLIC_MAIL_ADDRESS}"
           class="text-stone-500 transition-colors hover:text-stone-900"
           >{t.footer.contact}</a
         >
@@ -59,9 +59,9 @@
     </div>
 
     <div class="mt-8 border-t border-stone-100 pt-6">
-<p class="text-xs text-stone-400">
+      <p class="text-xs text-stone-400">
         &copy; {new Date().getFullYear()}
-        {PRODUCT_NAME}. {t.footer.allRightsReserved}
+        {PUBLIC_PRODUCT_NAME}. {t.footer.allRightsReserved}
       </p>
     </div>
   </div>
