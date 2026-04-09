@@ -1,6 +1,6 @@
 <script lang="ts">
+  import { PUBLIC_MAIL_ADDRESS } from "$env/static/public";
   import { useTranslations } from "$lib/i18n";
-  import { MAIL_ADDRESS } from "$lib/i18n/types";
 
   const t = useTranslations();
 </script>
@@ -17,7 +17,7 @@
     </p>
     <div class="mt-10">
       <a
-        href="mailto:{MAIL_ADDRESS}"
+        href="mailto:{PUBLIC_MAIL_ADDRESS}"
         class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-sm font-bold text-sage-900 transition-colors hover:bg-sage-50"
       >
         {t.closingCta.cta}

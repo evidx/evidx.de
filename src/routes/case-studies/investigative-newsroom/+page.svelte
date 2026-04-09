@@ -1,6 +1,6 @@
 <script lang="ts">
+  import { PUBLIC_MAIL_ADDRESS } from "$env/static/public";
   import { useTranslations } from "$lib/i18n";
-  import { MAIL_ADDRESS } from "$lib/i18n/types";
 
   const t = useTranslations();
   const cs = t.caseStudyNewsroom;
@@ -89,7 +89,7 @@
       <h3 class="text-xl font-bold text-white">{shared.readyHeadline}</h3>
       <p class="mt-2 text-sage-300">{cs.readyDescription}</p>
       <a
-        href="mailto:{MAIL_ADDRESS}"
+        href="mailto:{PUBLIC_MAIL_ADDRESS}"
         class="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-sage-900 transition-colors hover:bg-sage-50"
       >
         {shared.getInTouch}

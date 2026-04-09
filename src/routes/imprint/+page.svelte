@@ -1,12 +1,12 @@
 <script lang="ts">
+  import { PUBLIC_MAIL_ADDRESS, PUBLIC_PRODUCT_NAME } from "$env/static/public";
   import { useTranslations } from "$lib/i18n";
-  import { MAIL_ADDRESS, PRODUCT_NAME } from "$lib/i18n/types";
 
   const t = useTranslations();
 </script>
 
 <svelte:head>
-  <title>{t.imprintPage.title} — {PRODUCT_NAME}</title>
+  <title>{t.imprintPage.title} — {PUBLIC_PRODUCT_NAME}</title>
 </svelte:head>
 
 <div class="pt-32 pb-20">
@@ -36,9 +36,9 @@
         </h2>
         <p>
           Email: <a
-            href="mailto:{MAIL_ADDRESS}"
+            href="mailto:{PUBLIC_MAIL_ADDRESS}"
             class="text-stone-900 underline decoration-stone-300 underline-offset-2 hover:decoration-stone-900"
-            >{MAIL_ADDRESS}</a
+            >{PUBLIC_MAIL_ADDRESS}</a
           >
         </p>
       </section>

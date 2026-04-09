@@ -1,6 +1,6 @@
 <script lang="ts">
+  import { PUBLIC_PRODUCT_NAME } from "$env/static/public";
   import { useTranslations } from "$lib/i18n";
-  import { PRODUCT_NAME } from "$lib/i18n/types";
 
   const t = useTranslations();
 
@@ -46,8 +46,9 @@
       </div>
       <span
         class="font-heading text-xl font-medium tracking-normal text-stone-900"
-        >{PRODUCT_NAME}</span
       >
+        {PUBLIC_PRODUCT_NAME}
+      </span>
     </a>
 
     <nav class="hidden items-center gap-8 md:flex">
