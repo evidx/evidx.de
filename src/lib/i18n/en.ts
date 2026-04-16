@@ -11,6 +11,7 @@ export const en: TranslationSchema = {
   header: {
     howItWorks: "How it works",
     features: "Features",
+    news: "News",
     partners: "Partners",
     talkToUs: "Talk to us",
   },

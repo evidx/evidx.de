@@ -53,22 +53,27 @@
 
     <nav class="hidden items-center gap-8 md:flex">
       <a
-        href="#how-it-works"
+        href="/#how-it-works"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.howItWorks}</a
       >
       <a
-        href="#features"
+        href="/#features"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.features}</a
       >
       <a
-        href="#partners"
+        href="/news"
+        class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
+        >{t.header.news}</a
+      >
+      <a
+        href="/#partners"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.partners}</a
       >
       <a
-        href="#contact"
+        href="/#contact"
         class="rounded-full bg-sage-500 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-sage-600"
       >
         {t.header.talkToUs}
