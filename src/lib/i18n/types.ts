@@ -146,6 +146,7 @@ export type TranslationSchema = {
     privacy: string;
     contact: string;
     allRightsReserved: string;
+    madeInGermany: string;
   };
 
   imprintPage: {

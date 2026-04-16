@@ -252,6 +252,7 @@ export const en: TranslationSchema = {
     privacy: "Privacy",
     contact: "Contact",
     allRightsReserved: "All rights reserved.",
+    madeInGermany: "Made in Germany.",
   },
 
   imprintPage: {

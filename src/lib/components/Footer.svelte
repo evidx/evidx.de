@@ -38,24 +38,28 @@
           {t.footer.tagline}
         </p>
       </div>
-
-      <nav class="flex flex-wrap gap-6 text-sm">
-        <a
-          href="/imprint"
-          class="text-stone-500 transition-colors hover:text-stone-900"
-          >{t.footer.imprint}</a
-        >
-        <a
-          href="/privacy"
-          class="text-stone-500 transition-colors hover:text-stone-900"
-          >{t.footer.privacy}</a
-        >
-        <a
-          href="mailto:{PUBLIC_MAIL_ADDRESS}"
-          class="text-stone-500 transition-colors hover:text-stone-900"
-          >{t.footer.contact}</a
-        >
-      </nav>
+      <div class="flex flex-col items-end">
+        <nav class="flex flex-wrap gap-6 text-sm">
+          <a
+            href="/imprint"
+            class="text-stone-500 transition-colors hover:text-stone-900"
+            >{t.footer.imprint}</a
+          >
+          <a
+            href="/privacy"
+            class="text-stone-500 transition-colors hover:text-stone-900"
+            >{t.footer.privacy}</a
+          >
+          <a
+            href="mailto:{PUBLIC_MAIL_ADDRESS}"
+            class="text-stone-500 transition-colors hover:text-stone-900"
+            >{t.footer.contact}</a
+          >
+        </nav>
+        <p class="mt-2 text-sm text-stone-500 font-bold">
+          {t.footer.madeInGermany}
+        </p>
+      </div>
     </div>
 
     <div class="mt-8 border-t border-stone-100 pt-6">
