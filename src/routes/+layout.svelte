@@ -11,7 +11,8 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={Favicon} />
+	<link rel="icon" type="image/png" href="/favicon.png" />
+	<link rel="icon" type="image/svg+xml" href={Favicon} />
 	<title>{t.meta.title}</title>
 	<meta name="description" content={t.meta.description} />
 
