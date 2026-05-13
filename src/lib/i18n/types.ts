@@ -64,8 +64,10 @@ export type TranslationSchema = {
     opinion: string;
     headlinePost: string;
     description: string;
+    proofNote: string;
     ctaPrimary: string;
     ctaSecondary: string;
+    ctaNote: string;
     screenshotAlt: string;
   };
 

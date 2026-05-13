@@ -26,7 +26,13 @@
         <p class="mt-8 max-w-lg text-lg leading-relaxed text-stone-500">
           {t.hero.description}
         </p>
-        <div class="mt-10 flex flex-wrap gap-4">
+        <p
+          class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-stone-600"
+        >
+          <span class="inline-block h-1.5 w-1.5 rounded-full bg-sage-500"></span>
+          {t.hero.proofNote}
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
           <a
             href="#contact"
             class="inline-flex items-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600"
@@ -52,6 +58,9 @@
             {t.hero.ctaSecondary}
           </a>
         </div>
+        <p class="mt-4 text-xs text-stone-500">
+          {t.hero.ctaNote}
+        </p>
       </div>
 
       <!-- Desktop app screenshot -->
