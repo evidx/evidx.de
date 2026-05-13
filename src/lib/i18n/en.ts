@@ -241,6 +241,15 @@ export const en: TranslationSchema = {
     ],
   },
 
+  fromTheField: {
+    label: "From the field",
+    headline: "Notes on web evidence, law, and journalism.",
+    description:
+      "Why screenshots fail in court, what the Archive.today ban means for reporters, and how investigators preserve evidence that holds up.",
+    readArticle: "Read article",
+    viewAll: "All articles",
+  },
+
   closingCta: {
     headline: "Let's talk about your newsroom.",
     description:

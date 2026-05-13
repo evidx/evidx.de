@@ -136,6 +136,14 @@ export type TranslationSchema = {
     members: TeamMember[];
   };
 
+  fromTheField: {
+    label: string;
+    headline: string;
+    description: string;
+    readArticle: string;
+    viewAll: string;
+  };
+
   closingCta: {
     headline: string;
     description: string;
