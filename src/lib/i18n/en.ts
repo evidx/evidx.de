@@ -24,9 +24,11 @@ export const en: TranslationSchema = {
     headlinePost: "Your evidence shouldn’t.",
     description:
       "Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.",
+    proofNote: "In pilot with European investigative newsrooms.",
     ctaPrimary: "Talk to us",
     ctaSecondary: "See how it works",
     screenshotAlt: `${PUBLIC_PRODUCT_NAME} desktop application`,
+    ctaNote: "30-minute call and demo to hear about your workflows.",
   },
 
   partners: {
@@ -237,6 +239,15 @@ export const en: TranslationSchema = {
         photo: "/team/tilman.png",
       },
     ],
+  },
+
+  fromTheField: {
+    label: "From the field",
+    headline: "Notes on web evidence, law, and journalism.",
+    description:
+      "Why screenshots fail in court, what the Archive.today ban means for reporters, and how investigators preserve evidence that holds up.",
+    readArticle: "Read article",
+    viewAll: "All articles",
   },
 
   closingCta: {

@@ -64,8 +64,10 @@ export type TranslationSchema = {
     opinion: string;
     headlinePost: string;
     description: string;
+    proofNote: string;
     ctaPrimary: string;
     ctaSecondary: string;
+    ctaNote: string;
     screenshotAlt: string;
   };
 
@@ -132,6 +134,14 @@ export type TranslationSchema = {
     label: string;
     headline: string;
     members: TeamMember[];
+  };
+
+  fromTheField: {
+    label: string;
+    headline: string;
+    description: string;
+    readArticle: string;
+    viewAll: string;
   };
 
   closingCta: {
