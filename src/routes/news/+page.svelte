@@ -18,14 +18,18 @@
 			<p class="mt-4 text-lg text-stone-500">{data.meta.description}</p>
 		{/if}
 
-		<div class="mt-12 space-y-8">
+		<div class="mt-12 divide-y divide-stone-100">
 			{#each data.posts as post}
 				<a
 					href="/news/{post.slug}"
-					class="group block rounded-2xl border border-sand-200 bg-white p-6 transition-all hover:border-sage-200 hover:shadow-lg hover:shadow-sage-100"
+					class="group block py-6 transition-colors hover:text-sage-700"
 				>
-					{#if post.date}
-						<time class="text-xs text-stone-400">{post.date}</time>
+					{#if post.date || post.author}
+						<div class="flex gap-2 text-xs text-stone-400">
+							{#if post.author}<span>{post.author}</span>{/if}
+							{#if post.date && post.author}<span>·</span>{/if}
+							{#if post.date}<time>{post.date}</time>{/if}
+						</div>
 					{/if}
 					<h2 class="mt-1 text-lg font-bold text-stone-900 transition-colors group-hover:text-sage-700">
 						{post.title}
