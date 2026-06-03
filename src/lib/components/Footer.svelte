@@ -38,7 +38,7 @@
           {t.footer.tagline}
         </p>
       </div>
-      <div class="flex flex-col items-end">
+      <div class="flex flex-col items-start md:items-end">
         <nav class="flex flex-wrap gap-6 text-sm">
           <a
             href="/imprint"

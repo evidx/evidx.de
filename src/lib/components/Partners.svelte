@@ -25,7 +25,7 @@
 			class="mb-8 text-center text-xs font-medium tracking-widest text-stone-400 uppercase">
 			{t.partners.supportedBy}
 		</p>
-		<div class="flex flex-wrap items-center justify-center gap-x-16 gap-y-8">
+		<div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-8 md:gap-x-16">
 			{#each partners as partner, i}
 				<a
 					href={partner.url}
@@ -35,7 +35,7 @@
 					<img
 						src={partner.logo}
 						alt={partner.name}
-						class="h-20 w-auto object-contain" />
+						class="h-12 w-auto object-contain md:h-20" />
 				</a>
 			{/each}
 		</div>
