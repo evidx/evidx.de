@@ -127,6 +127,11 @@
           onclick={() => (mobileMenuOpen = false)}>{t.header.features}</a
         >
         <a
+          href="/news"
+          class="text-sm font-medium text-stone-600"
+          onclick={() => (mobileMenuOpen = false)}>{t.header.news}</a
+        >
+        <a
           href="#partners"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.partners}</a
