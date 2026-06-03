@@ -55,13 +55,13 @@ export const en: TranslationSchema = {
     headline: "Capture. Verify. Share.",
     captureTitle: "Capture",
     captureDesc:
-      "One-click capture inside your own browser session — including paywalled and authenticated content",
+      "One-click capture inside your own browser session – including logged-in content.",
     verifyTitle: "Verify",
     verifyDesc:
       "Cryptographic signing via C2PA — the same standard used by major international newsrooms.",
     shareTitle: "Share",
     shareDesc:
-      "Private by default — nothing leaves your machine unless you choose to.",
+      "Private by default — nothing leaves your machine unless you choose to. Re-publish rich embeds.",
     c2paValid: "C2PA signature valid",
     timestampVerified: "Timestamp verified",
     chainIntact: "Chain of custody intact",
@@ -79,7 +79,7 @@ export const en: TranslationSchema = {
           {
             title: "One-click browser capture",
             description:
-              "Capture directly from your browser — including paywalled and authenticated content.",
+              "Capture directly from your browser – including logged-in content.",
           },
           {
             title: "Full WACZ archive",
