@@ -244,7 +244,16 @@ export const en: TranslationSchema = {
       { name: "???", role: "Design and user experience" },
     ],
     advisorsHeadline: "Advisors",
-    advisors: ["Mirko", "Tessa", "Beni", "Michael"],
+    // Each advisor is one HTML string. Use <strong> to bold (e.g. the name) and
+    // <a href="…"> for links to profiles/affiliations. Example:
+    //   "<strong>Jane Doe</strong> — Investigative editor at
+    //    <a href=\"https://example.com\">Der Spiegel</a>."
+    advisors: [
+      "<strong>Mirko Lorenz</strong> — Innovation Manager, <a href='https://www.dw.com'>Deutsche Welle</a>; Chairman and former CEO, <a href='https://www.datawrapper.de/'>Datawrapper GmbH</a>",
+      "<strong>Tessa</strong> — Senior Engineer, <a href='https://webrecorder.net/'>Webrecorder</a>; librarian and scholar in North America",
+      "<strong>Beni Buess</strong> — Former head of product, <a href='https://livingdocs.io/en/'>Livingdocs AG</a>",
+      "<strong>Michael Ertl</strong> — Editor / Chef von Diest, <a href='https://www.tagesschau.de/'>Taggeschau / ARD</a>",
+    ],
   },
 
   fromTheField: {

@@ -141,6 +141,7 @@ export type TranslationSchema = {
     supportHeadline: string;
     supportStaff: SupportMember[];
     advisorsHeadline: string;
+    /** Each entry is an HTML string — supports <strong> and <a href>. */
     advisors: string[];
   };
 

@@ -102,11 +102,15 @@
         >
           {t.team.advisorsHeadline}
         </h3>
-        <ul class="flex flex-wrap gap-x-8 gap-y-3">
+        <div class="grid gap-x-10 gap-y-6 sm:grid-cols-2">
           {#each t.team.advisors as advisor}
-            <li class="text-sm font-medium text-stone-700">{advisor}</li>
+            <p
+              class="text-sm leading-relaxed text-stone-600 [&_a]:font-medium [&_a]:text-sage-700 [&_a]:underline [&_a]:decoration-sage-300 [&_a]:underline-offset-2 hover:[&_a]:text-sage-800 [&_strong]:font-semibold [&_strong]:text-stone-900"
+            >
+              {@html advisor}
+            </p>
           {/each}
-        </ul>
+        </div>
       </div>
     {/if}
   </div>
