@@ -158,8 +158,7 @@ export const en: TranslationSchema = {
       },
       {
         title: "Courtroom and library-ready",
-        description:
-          "Built on standards designed to stand the test of time.",
+        description: "Built on standards designed to stand the test of time.",
       },
     ],
   },
@@ -238,6 +237,14 @@ export const en: TranslationSchema = {
         photo: "/team/tilman.png",
       },
     ],
+    supportHeadline: "Support staff",
+    supportStaff: [
+      { name: "Malie", role: "Engineering and customer support" },
+      { name: "Phuong", role: "Design and user experience" },
+      { name: "???", role: "Design and user experience" },
+    ],
+    advisorsHeadline: "Advisors",
+    advisors: ["Mirko", "Tessa", "Beni", "Michael"],
   },
 
   fromTheField: {

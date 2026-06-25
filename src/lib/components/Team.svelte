@@ -5,7 +5,10 @@
   let { compact = false }: { compact?: boolean } = $props();
 </script>
 
-<section id="team" class="{compact ? '' : 'border-t border-sand-200'} py-20 md:py-28">
+<section
+  id="team"
+  class="{compact ? '' : 'border-t border-sand-200'} py-20 md:py-28"
+>
   <div class="mx-auto max-w-6xl px-6 md:px-24">
     {#if compact}
       <h3 class="mb-12 font-heading text-xl font-semibold text-stone-900">
@@ -29,7 +32,9 @@
     <div class="grid gap-12 md:grid-cols-3">
       {#each t.team.members as member}
         <div class="text-left">
-          <div class="mb-6 aspect-square w-1/2 md:w-full overflow-hidden rounded-2xl">
+          <div
+            class="mb-6 aspect-square w-1/2 md:w-full overflow-hidden rounded-2xl"
+          >
             <img
               src={member.photo}
               alt={member.name}
@@ -50,5 +55,59 @@
         </div>
       {/each}
     </div>
+
+    {#if t.team.supportStaff.length > 0}
+      <div class="mt-16 pt-0">
+        <h3
+          class="mb-8 text-xs font-semibold tracking-widest text-stone-400 uppercase"
+        >
+          {t.team.supportHeadline}
+        </h3>
+        <div class="grid gap-8 sm:grid-cols-2 md:grid-cols-3">
+          {#each t.team.supportStaff as member}
+            <div class="flex items-center gap-4">
+              <div
+                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sand-100 text-stone-400"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-stone-900">{member.name}</p>
+                <p class="text-xs text-stone-500">{member.role}</p>
+              </div>
+            </div>
+          {/each}
+        </div>
+      </div>
+    {/if}
+
+    {#if t.team.advisors.length > 0}
+      <hr class="mt-16 border-sand-200" />
+      <div class="mt-12">
+        <h3
+          class="mb-8 text-xs font-semibold tracking-widest text-stone-400 uppercase"
+        >
+          {t.team.advisorsHeadline}
+        </h3>
+        <ul class="flex flex-wrap gap-x-8 gap-y-3">
+          {#each t.team.advisors as advisor}
+            <li class="text-sm font-medium text-stone-700">{advisor}</li>
+          {/each}
+        </ul>
+      </div>
+    {/if}
   </div>
 </section>

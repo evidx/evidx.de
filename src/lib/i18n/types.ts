@@ -43,6 +43,11 @@ export type TeamMember = {
   photo: string;
 };
 
+export type SupportMember = {
+  name: string;
+  role: string;
+};
+
 export type TranslationSchema = {
   meta: {
     title: string;
@@ -133,6 +138,10 @@ export type TranslationSchema = {
     label: string;
     headline: string;
     members: TeamMember[];
+    supportHeadline: string;
+    supportStaff: SupportMember[];
+    advisorsHeadline: string;
+    advisors: string[];
   };
 
   fromTheField: {
