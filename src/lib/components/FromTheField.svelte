@@ -50,7 +50,7 @@
       </a>
     </div>
 
-    <div class="grid gap-6 md:grid-cols-3">
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
       {#each posts as post}
         <a
           href="/news/{post.slug}"

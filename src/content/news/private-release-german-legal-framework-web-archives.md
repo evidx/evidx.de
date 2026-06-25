@@ -1,5 +1,5 @@
 ---
-title: "The German Evidentiary Paradox: Why Web Archives Might Fail in Civil Court"
+title: "The German Evidentiary Paradox: Why Web Archives Might Fail in Court"
 description: "Discover why German civil law imposes stricter authentication on digital evidence than criminal proceedings. Learn how § 371a ZPO, qualified signatures, and mandatory e-filing determine if your web archives survive judicial scrutiny."
 author: Basile Simon
 date: 2025-11-18
