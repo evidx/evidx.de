@@ -55,17 +55,16 @@ export const en: TranslationSchema = {
     headline: "Capture. Verify. Share.",
     captureTitle: "Capture",
     captureDesc:
-      "One-click capture inside your own browser session – including logged-in content.",
-    verifyTitle: "Verify",
+      "One-click capture – including social media and logged-in content.",
+    verifyTitle: "Organise and research",
     verifyDesc:
-      "Cryptographic signing via C2PA — the same standard used by major international newsrooms.",
+      "Draw on your archive in your research workflows. Deep-link to specific highlights, and collaborate.",
     shareTitle: "Share",
     shareDesc:
-      "Private by default — nothing leaves your machine unless you choose to. Re-publish rich embeds.",
-    c2paValid: "C2PA signature valid",
+      "With your team, or on your website – it’s your choice. Private by default — nothing leaves your machine unless you choose to.",
+    c2paValid: "Captured by…",
     timestampVerified: "Timestamp verified",
     chainIntact: "Chain of custody intact",
-    contentUnmodified: "Content unmodified",
     verifiableByAnyone: "Verifiable by anyone",
   },
 
@@ -158,9 +157,9 @@ export const en: TranslationSchema = {
           "Deploy on your own infrastructure. No cloud dependency, no third-party data access.",
       },
       {
-        title: "Open standards",
+        title: "Courtroom and library-ready",
         description:
-          "Built on WACZ and C2PA — open formats that prevent vendor lock-in.",
+          "Built on standards designed to stand the test of time.",
       },
     ],
   },

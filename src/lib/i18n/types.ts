@@ -99,7 +99,6 @@ export type TranslationSchema = {
     c2paValid: string;
     timestampVerified: string;
     chainIntact: string;
-    contentUnmodified: string;
     verifiableByAnyone: string;
   };
 
