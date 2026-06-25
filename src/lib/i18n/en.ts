@@ -229,7 +229,7 @@ export const en: TranslationSchema = {
       {
         name: "Niko Para",
         role: "",
-        bio: "Niko co-founded Syrian Archive in 2014 and has since worked in Berlin and New York with NGOs and media organisations across the public and private sectors, including Security Force Monitor at Columbia Law School's Human Rights Institute. He co-founded DOT • STUDIO in 2024 — a development agency for projects with social impact.",
+        bio: "Niko co-founded Syrian Archive in 2014 and has since worked with NGOs and media organisations, including Security Force Monitor. He co-founded DOT • STUDIO with Tilman.",
         photo: "/team/niko.png",
       },
       {
