@@ -57,11 +57,11 @@
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.howItWorks}</a
       >
-      <a
+      <!-- <a
         href="/#features"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.features}</a
-      >
+      > -->
       <a
         href="/news"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
@@ -121,11 +121,11 @@
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.howItWorks}</a
         >
-        <a
+        <!-- <a
           href="#features"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.features}</a
-        >
+        > -->
         <a
           href="/news"
           class="text-sm font-medium text-stone-600"

@@ -51,7 +51,7 @@ export type TranslationSchema = {
 
   header: {
     howItWorks: string;
-    features: string;
+    //features: string;
     news: string;
     partners: string;
     talkToUs: string;

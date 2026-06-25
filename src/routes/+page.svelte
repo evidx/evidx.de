@@ -2,7 +2,7 @@
   import Hero from "$lib/components/Hero.svelte";
   import Partners from "$lib/components/Partners.svelte";
   import HowItWorks from "$lib/components/HowItWorks.svelte";
-  import Features from "$lib/components/Features.svelte";
+  // import Features from "$lib/components/Features.svelte";
   import Trust from "$lib/components/Trust.svelte";
   import FromTheField from "$lib/components/FromTheField.svelte";
   import Team from "$lib/components/Team.svelte";
@@ -14,7 +14,7 @@
 <Hero />
 <Partners />
 <HowItWorks />
-<Features />
+<!-- <Features /> -->
 <Trust />
 <FromTheField posts={data.recentPosts} />
 <Team />

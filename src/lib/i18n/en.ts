@@ -10,7 +10,7 @@ export const en: TranslationSchema = {
 
   header: {
     howItWorks: "How it works",
-    features: "Features",
+    // features: "Features",
     news: "News",
     partners: "Partners",
     talkToUs: "Talk to us",
@@ -68,72 +68,72 @@ export const en: TranslationSchema = {
     verifiableByAnyone: "Verifiable by anyone",
   },
 
-  features: {
-    label: "Features",
-    headline: "Everything you need to preserve evidence.",
-    categories: [
-      {
-        name: "Capture",
-        items: [
-          {
-            title: "One-click browser capture",
-            description:
-              "Capture directly from your browser – including logged-in content.",
-          },
-          {
-            title: "Full WACZ archive",
-            description:
-              "Page, assets, DOM snapshot, screenshot and other assets — everything preserved.",
-          },
-          {
-            title: "Tamper-evident from capture",
-            description:
-              "Integrity is established with every transaction. Starting from the moment of capture.",
-          },
-        ],
-      },
-      {
-        name: "Sign",
-        items: [
-          {
-            title: "C2PA cryptographic signing",
-            description:
-              "The same open standard used by major international newsrooms and media organizations.",
-          },
-          {
-            title: "Server-witnessed timestamps",
-            description:
-              "Timestamps tied to your domain, providing independent proof of when content was archived.",
-          },
-          {
-            title: "Verifiable chain of custody",
-            description:
-              "From capture to publication — every step is auditable and transparent.",
-          },
-        ],
-      },
-      {
-        name: "Control",
-        items: [
-          {
-            title: "Private by default",
-            description:
-              "Nothing leaves your machine unless you choose to. Your archives, your infrastructure.",
-          },
-          {
-            title: "Team workspace",
-            description:
-              "Share and manage archives within your newsroom, with role-based access control.",
-          },
-          {
-            title: "Interactive replay",
-            description:
-              "Share a live, explorable version of the archived page — fully verifiable.",
-          },
-        ],
-      },
-    ],
-  },
+  // features: {
+  //   label: "Features",
+  //   headline: "Everything you need to preserve evidence.",
+  //   categories: [
+  //     {
+  //       name: "Capture",
+  //       items: [
+  //         {
+  //           title: "One-click browser capture",
+  //           description:
+  //             "Capture directly from your browser – including logged-in content.",
+  //         },
+  //         {
+  //           title: "Full WACZ archive",
+  //           description:
+  //             "Page, assets, DOM snapshot, screenshot and other assets — everything preserved.",
+  //         },
+  //         {
+  //           title: "Tamper-evident from capture",
+  //           description:
+  //             "Integrity is established with every transaction. Starting from the moment of capture.",
+  //         },
+  //       ],
+  //     },
+  //     {
+  //       name: "Sign",
+  //       items: [
+  //         {
+  //           title: "C2PA cryptographic signing",
+  //           description:
+  //             "The same open standard used by major international newsrooms and media organizations.",
+  //         },
+  //         {
+  //           title: "Server-witnessed timestamps",
+  //           description:
+  //             "Timestamps tied to your domain, providing independent proof of when content was archived.",
+  //         },
+  //         {
+  //           title: "Verifiable chain of custody",
+  //           description:
+  //             "From capture to publication — every step is auditable and transparent.",
+  //         },
+  //       ],
+  //     },
+  //     {
+  //       name: "Control",
+  //       items: [
+  //         {
+  //           title: "Private by default",
+  //           description:
+  //             "Nothing leaves your machine unless you choose to. Your archives, your infrastructure.",
+  //         },
+  //         {
+  //           title: "Team workspace",
+  //           description:
+  //             "Share and manage archives within your newsroom, with role-based access control.",
+  //         },
+  //         {
+  //           title: "Interactive replay",
+  //           description:
+  //             "Share a live, explorable version of the archived page — fully verifiable.",
+  //         },
+  //       ],
+  //     },
+  //   ],
+  // },
 
   trust: {
     label: "Zero-Trust & Compliance",
