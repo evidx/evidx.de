@@ -34,7 +34,9 @@
         </p>
         <div class="mt-8 flex flex-wrap gap-4">
           <a
-            href="#contact"
+            href="https://app.cal.com/basilesimon/30min"
+            target="_blank"
+            rel="noopener noreferrer"
             class="inline-flex items-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600"
           >
             {t.hero.ctaPrimary}

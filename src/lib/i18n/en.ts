@@ -18,14 +18,14 @@ export const en: TranslationSchema = {
 
   hero: {
     tagline: "By investigators, for newsrooms.",
-    headlinePre: "Web content disappears. ",
+    headlinePre: "Online sources disappear. ",
     evidence: "evidence",
     opinion: "opinion",
     headlinePost: "Your evidence shouldn’t.",
     description:
-      "Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.",
+      "Capture, preserve, and re-use web content — creating tamper-evident capsules that hold up under scrutiny. On your infrastructure, under your control.",
     proofNote: "In pilot with European investigative newsrooms.",
-    ctaPrimary: "Talk to us",
+    ctaPrimary: "Book a call",
     ctaSecondary: "See how it works",
     screenshotAlt: `${PUBLIC_PRODUCT_NAME} desktop application`,
     ctaNote: "30-minute call and demo to hear about your workflows.",
