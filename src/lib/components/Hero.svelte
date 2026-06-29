@@ -73,17 +73,13 @@
       <div class="flex items-center justify-center">
         {#if true}
           <div class="relative w-full max-w-lg">
-            <div class="overflow-hidden rounded-xl shadow-[0_35px_60px_-15px] shadow-stone-200/50">
-              <video
-                src="/demo2.mp4"
-                autoplay
-                loop
-                muted
-                playsinline
-                preload="auto"
-                class="w-[calc(100%+12px)] max-w-none -m-[6px]"
-              ></video>
-            </div>
+            <img
+              src="/images/evidx-dashboard.png"
+              alt={t.hero.screenshotAlt}
+              width="1800"
+              height="1173"
+              class="w-full"
+            />
           </div>
         {/if}
       </div>

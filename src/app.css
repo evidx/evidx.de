@@ -131,12 +131,16 @@
 }
 
 @layer components {
-  /* Yellow highlighter for key phrases, à la a marker swipe */
+  /* Yellow highlighter for key phrases, à la a marker swipe.
+     mix-blend-mode: multiply keeps the highlight visually behind the text —
+     dark glyphs (including an overlapping neighbouring line) show straight
+     through, while the white background turns yellow. */
   .mark {
     background-color: var(--color-highlight);
     padding: 0.04em 0.18em;
     border-radius: 0.12em;
     box-decoration-break: clone;
     -webkit-box-decoration-break: clone;
+    mix-blend-mode: multiply;
   }
 }
