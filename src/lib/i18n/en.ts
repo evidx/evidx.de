@@ -221,7 +221,7 @@ export const en: TranslationSchema = {
       {
         name: "Basile Simon",
         role: "",
-        bio: "Basile is a researcher working at the intersection of engineering, law, and journalism. He co-founded Airwars, a civilian harm watchdog, in 2014 and has designed archiving and verification workflows ever since.",
+        bio: "Basile is a researcher working at the intersection of engineering, law, and journalism. He co-founded Airwars in 2014 and has designed archiving and verification workflows ever since.",
         photo: "/team/basile.png",
       },
       {
