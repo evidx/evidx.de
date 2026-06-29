@@ -4,6 +4,12 @@
   import { useTranslations } from "$lib/i18n";
 
   const t = useTranslations();
+
+  // Keep copy intact, but give the key word the signature highlighter.
+  const headlineSecond = t.hero.headlinePost.replace(
+    t.hero.evidence,
+    `<span class="mark">${t.hero.evidence}</span>`,
+  );
 </script>
 
 <section
@@ -18,10 +24,10 @@
           {t.hero.tagline}
         </p>
         <h1
-          class="font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-stone-900 md:text-6xl"
+          class="font-heading text-4xl font-bold leading-[1.05] tracking-tight text-stone-950 md:text-6xl"
         >
           {t.hero.headlinePre}
-          <span class="text-stone-400 block">{t.hero.headlinePost}</span>
+          <span class="block">{@html headlineSecond}</span>
         </h1>
         <p class="mt-8 max-w-lg text-lg leading-relaxed text-stone-500">
           {t.hero.description}
@@ -88,12 +94,4 @@
       </div>
     </div>
   </div>
-
-  <!-- Decorative blurs -->
-  <div
-    class="pointer-events-none absolute top-20 right-0 -z-10 h-125 w-125 rounded-full bg-sage-200 opacity-60 blur-3xl"
-  ></div>
-  <div
-    class="pointer-events-none absolute bottom-0 left-1/4 -z-10 h-80 w-80 rounded-full bg-secondary-200 opacity-50 blur-3xl"
-  ></div>
 </section>

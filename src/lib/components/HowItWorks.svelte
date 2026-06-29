@@ -58,7 +58,7 @@
                 height="24"
                 viewBox="0 0 24 24"
                 fill="none"
-                stroke="#3a3681"
+                stroke="#0a0a0a"
                 stroke-width="2"
                 stroke-linecap="round"
                 stroke-linejoin="round"
@@ -99,7 +99,7 @@
                   height="16"
                   viewBox="0 0 24 24"
                   fill="none"
-                  stroke="#3a3681"
+                  stroke="#0a0a0a"
                   stroke-width="2.5"
                   stroke-linecap="round"
                   stroke-linejoin="round"
@@ -137,7 +137,7 @@
           <div class="flex items-center justify-center py-4">
             <div class="flex -space-x-2">
               <div
-                class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-blush-100 text-xs font-semibold text-blush-400"
+                class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-blush-300 text-xs font-semibold text-stone-900"
               >
                 J
               </div>
@@ -159,7 +159,7 @@
               height="14"
               viewBox="0 0 24 24"
               fill="none"
-              stroke="#3a3681"
+              stroke="#0a0a0a"
               stroke-width="2.5"
               stroke-linecap="round"
               stroke-linejoin="round"
@@ -190,7 +190,7 @@
               height="18"
               viewBox="0 0 24 24"
               fill="none"
-              stroke="#3a3681"
+              stroke="#0a0a0a"
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
