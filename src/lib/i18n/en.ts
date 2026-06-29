@@ -58,7 +58,7 @@ export const en: TranslationSchema = {
       "One click turns any page — social media and logged-in content included — into a faithful, interactive capsule, made right on your machine.",
     verifyTitle: "Organise & collaborate",
     verifyDesc:
-      "Build a shared source desk: organise captures, deep-link to the exact highlight, and work them through alongside your team.",
+      "Build a shared source desk: organise captures, deep-link to the exact highlight, and collaborate with your team.",
     shareTitle: "Publish & embed",
     shareDesc:
       "Keep a capsule private, share it with your team, or publish and embed it on your own site. Private by default — nothing leaves your machine unless you choose.",
@@ -241,7 +241,6 @@ export const en: TranslationSchema = {
     supportStaff: [
       { name: "Malie", role: "Engineering and customer support" },
       { name: "Phuong", role: "Design and user experience" },
-      { name: "???", role: "Design and user experience" },
     ],
     advisorsHeadline: "Advisors",
     // Each advisor is one HTML string. Use <strong> to bold (e.g. the name) and
