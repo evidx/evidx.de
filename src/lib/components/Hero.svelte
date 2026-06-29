@@ -1,6 +1,4 @@
 <script lang="ts">
-  import { fly } from "svelte/transition";
-
   import { useTranslations } from "$lib/i18n";
 
   const t = useTranslations();
@@ -74,10 +72,7 @@
       <!-- Desktop app screenshot -->
       <div class="flex items-center justify-center">
         {#if true}
-          <div
-            class="relative w-full max-w-lg"
-            in:fly={{ y: 200, duration: 3000 }}
-          >
+          <div class="relative w-full max-w-lg">
             <div class="overflow-hidden rounded-xl shadow-[0_35px_60px_-15px] shadow-stone-200/50">
               <video
                 src="/demo2.mp4"

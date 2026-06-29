@@ -52,16 +52,16 @@ export const en: TranslationSchema = {
 
   howItWorks: {
     label: "How it works",
-    headline: "Capture. Verify. Share.",
+    headline: "How it works",
     captureTitle: "Capture",
     captureDesc:
-      "One-click capture – including social media and logged-in content.",
-    verifyTitle: "Organise and research",
+      "One click turns any page — social media and logged-in content included — into a faithful, interactive capsule, made right on your machine.",
+    verifyTitle: "Organise & collaborate",
     verifyDesc:
-      "Draw on your archive in your research workflows. Deep-link to specific highlights, and collaborate.",
-    shareTitle: "Share",
+      "Build a shared source desk: organise captures, deep-link to the exact highlight, and work them through alongside your team.",
+    shareTitle: "Publish & embed",
     shareDesc:
-      "With your team, or on your website – it’s your choice. Private by default — nothing leaves your machine unless you choose to.",
+      "Keep a capsule private, share it with your team, or publish and embed it on your own site. Private by default — nothing leaves your machine unless you choose.",
     c2paValid: "Captured by…",
     timestampVerified: "Timestamp verified",
     chainIntact: "Chain of custody intact",
@@ -252,7 +252,7 @@ export const en: TranslationSchema = {
       "<strong>Mirko Lorenz</strong> — Innovation Manager, <a href='https://www.dw.com'>Deutsche Welle</a>; Chairman and former CEO, <a href='https://www.datawrapper.de/'>Datawrapper GmbH</a>",
       "<strong>Tessa</strong> — Senior Engineer, <a href='https://webrecorder.net/'>Webrecorder</a>; librarian and scholar in North America",
       "<strong>Beni Buess</strong> — Former head of product, <a href='https://livingdocs.io/en/'>Livingdocs AG</a>",
-      "<strong>Michael Ertl</strong> — Editor / Chef von Diest, <a href='https://www.tagesschau.de/'>Taggeschau / ARD</a>",
+      "<strong>Michael Ertl</strong> — Editor / Chef vom Dienst, <a href='https://www.tagesschau.de/'>Tagesschau / ARD</a>",
     ],
   },
 

@@ -7,170 +7,142 @@
 <section id="how-it-works" class="border-t border-sand-200 bg-sand-50 py-20 md:py-28">
   <div class="mx-auto max-w-6xl px-6">
     <div class="mx-auto mb-16 max-w-2xl text-center">
-      <p class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase">
-        {t.howItWorks.label}
-      </p>
       <h2
         class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl"
       >
         {t.howItWorks.headline}
       </h2>
-      <p class="mt-4 text-lg text-stone-500">
-        {t.trust.headline}
-        {t.trust.description}
-      </p>
     </div>
 
-    <div class="grid gap-8 md:grid-cols-3">
+    <div class="mx-auto max-w-5xl space-y-16 md:space-y-24">
       <!-- Capture -->
-      <div
-        class="group relative rounded-2xl border border-stone-100 bg-sand-50 p-8 transition-all hover:border-stone-200 hover:bg-sand-100"
-      >
-        <div class="mb-6 flex items-center gap-3">
-          <div
-            class="flex h-10 w-10 items-center justify-center rounded-xl bg-sage-500 text-sm font-bold text-white"
-          >
-            1
-          </div>
-          <div class="h-px flex-1 bg-sage-200"></div>
+      <div class="group grid items-center gap-8 md:grid-cols-2 md:gap-16">
+        <div>
+          <h3 class="text-2xl font-bold text-stone-900">
+            {t.howItWorks.captureTitle}
+          </h3>
+          <p class="mt-4 text-base leading-relaxed text-stone-500">
+            {t.howItWorks.captureDesc}
+          </p>
         </div>
-        <h3 class="mb-3 text-lg font-bold text-stone-900">
-          {t.howItWorks.captureTitle}
-        </h3>
-        <p class="text-sm leading-relaxed text-stone-500">
-          {t.howItWorks.captureDesc}
-        </p>
-        <div class="mt-6 rounded-xl border border-stone-100 bg-white p-4">
-          <div class="flex items-center gap-3">
-            <div class="flex gap-1.5">
-              <div class="h-2.5 w-2.5 rounded-full bg-stone-200"></div>
-              <div class="h-2.5 w-2.5 rounded-full bg-stone-200"></div>
-              <div class="h-2.5 w-2.5 rounded-full bg-stone-200"></div>
-            </div>
-            <div class="h-5 flex-1 rounded bg-stone-50"></div>
-          </div>
-          <div class="mt-3 flex items-center justify-center py-6">
+        <!-- Illustration: a browser with a "New capture" action -->
+        <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:p-10">
+          <div class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm">
             <div
-              class="flex h-12 w-12 items-center justify-center rounded-xl bg-sage-100 transition-colors group-hover:bg-sage-200"
+              class="flex items-center gap-1.5 border-b border-stone-100 bg-sand-100 px-3 py-2.5"
             >
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#0a0a0a"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline
-                  points="7 10 12 15 17 10"
-                /><line x1="12" y1="15" x2="12" y2="3" />
-              </svg>
+              <div class="h-2.5 w-2.5 rounded-full bg-stone-300"></div>
+              <div class="h-2.5 w-2.5 rounded-full bg-stone-300"></div>
+              <div class="h-2.5 w-2.5 rounded-full bg-stone-300"></div>
+              <div class="ml-2 h-4 flex-1 rounded bg-stone-100"></div>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Organise and research -->
-      <div
-        class="group relative rounded-2xl border border-stone-100 bg-sand-50 p-8 transition-all hover:border-stone-200 hover:bg-sand-100"
-      >
-        <div class="mb-6 flex items-center gap-3">
-          <div
-            class="flex h-10 w-10 items-center justify-center rounded-xl bg-sage-500 text-sm font-bold text-white"
-          >
-            2
-          </div>
-          <div class="h-px flex-1 bg-sage-200"></div>
-        </div>
-        <h3 class="mb-3 text-lg font-bold text-stone-900">
-          {t.howItWorks.verifyTitle}
-        </h3>
-        <p class="text-sm leading-relaxed text-stone-500">
-          {t.howItWorks.verifyDesc}
-        </p>
-        <div class="mt-6 rounded-xl border border-stone-100 bg-white p-4">
-          <div class="space-y-2 py-4">
-            {#each [t.howItWorks.c2paValid, t.howItWorks.timestampVerified, t.howItWorks.chainIntact] as item}
-              <div class="flex items-center gap-2">
-                <svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="#0a0a0a"
-                  stroke-width="2.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+            <div class="space-y-2.5 p-5">
+              <div class="h-2.5 w-1/2 rounded bg-stone-100"></div>
+              <div class="h-2.5 w-full rounded bg-stone-100"></div>
+              <div class="h-2.5 w-5/6 rounded bg-stone-100"></div>
+              <div class="pt-3">
+                <span
+                  class="inline-flex items-center gap-2 rounded-md bg-highlight px-3 py-1.5 text-sm font-semibold text-stone-950 transition-transform group-hover:-translate-y-0.5"
                 >
-                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline
-                    points="22 4 12 14.01 9 11.01"
-                  />
-                </svg>
-                <span class="text-xs text-stone-500">{item}</span>
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#0a0a0a"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"
+                    /><circle cx="12" cy="13" r="3" />
+                  </svg>
+                  New capture
+                </span>
               </div>
-            {/each}
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Share -->
-      <div
-        class="group relative rounded-2xl border border-stone-100 bg-sand-50 p-8 transition-all hover:border-stone-200 hover:bg-sand-100"
-      >
-        <div class="mb-6 flex items-center gap-3">
-          <div
-            class="flex h-10 w-10 items-center justify-center rounded-xl bg-sage-500 text-sm font-bold text-white"
-          >
-            3
-          </div>
-          <div class="h-px flex-1 bg-sage-200"></div>
+      <!-- Organise & collaborate -->
+      <div class="group grid items-center gap-8 md:grid-cols-2 md:gap-16">
+        <div class="md:order-2">
+          <h3 class="text-2xl font-bold text-stone-900">
+            {t.howItWorks.verifyTitle}
+          </h3>
+          <p class="mt-4 text-base leading-relaxed text-stone-500">
+            {t.howItWorks.verifyDesc}
+          </p>
         </div>
-        <h3 class="mb-3 text-lg font-bold text-stone-900">
-          {t.howItWorks.shareTitle}
-        </h3>
-        <p class="text-sm leading-relaxed text-stone-500">
-          {t.howItWorks.shareDesc}
-        </p>
-        <div class="mt-6 rounded-xl border border-stone-100 bg-white p-4">
-          <div class="flex items-center justify-center py-4">
-            <div class="flex -space-x-2">
+        <!-- Illustration: a highlighted passage with a connected annotation -->
+        <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:order-1 md:p-10">
+          <div class="rounded-xl border border-stone-200 bg-white p-5 shadow-sm">
+            <div class="space-y-2.5">
+              <div class="h-2.5 w-full rounded bg-stone-100"></div>
+              <div class="h-2.5 w-5/6 rounded bg-stone-100"></div>
+              <div class="h-3.5 w-2/3 rounded bg-highlight"></div>
+              <div class="h-2.5 w-3/4 rounded bg-stone-100"></div>
+            </div>
+            <div
+              class="mt-5 flex items-start gap-2.5 rounded-lg border border-stone-200 border-l-2 border-l-highlight bg-sand-50 p-3"
+            >
               <div
-                class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-blush-300 text-xs font-semibold text-stone-900"
+                class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-stone-900 text-[9px] font-bold text-white"
               >
-                J
+                NP
               </div>
-              <div
-                class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-sage-100 text-xs font-semibold text-sage-700"
-              >
-                E
-              </div>
-              <div
-                class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-secondary-100 text-xs font-semibold text-secondary-500"
-              >
-                L
+              <div class="flex-1 space-y-2 pt-0.5">
+                <div class="h-2 w-1/2 rounded bg-stone-300"></div>
+                <div class="h-2 w-3/4 rounded bg-stone-100"></div>
               </div>
             </div>
           </div>
-          <div class="mt-2 flex items-center justify-center gap-2">
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="#0a0a0a"
-              stroke-width="2.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path
-                d="m9 12 2 2 4-4"
-              />
-            </svg>
-            <span class="text-xs font-medium text-sage-700"
-              >{t.howItWorks.verifiableByAnyone}</span
-            >
+        </div>
+      </div>
+
+      <!-- Publish & embed -->
+      <div class="group grid items-center gap-8 md:grid-cols-2 md:gap-16">
+        <div>
+          <h3 class="text-2xl font-bold text-stone-900">
+            {t.howItWorks.shareTitle}
+          </h3>
+          <p class="mt-4 text-base leading-relaxed text-stone-500">
+            {t.howItWorks.shareDesc}
+          </p>
+        </div>
+        <!-- Illustration: an embedded capture with reviewer comments -->
+        <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:p-10">
+          <div class="rounded-xl border border-stone-200 bg-white p-4 shadow-sm">
+            <div class="flex gap-3">
+              <div class="flex-1 overflow-hidden rounded-lg border border-stone-200">
+                <div class="flex items-center gap-1 bg-sand-100 px-2.5 py-2">
+                  <div class="h-2 w-2 rounded-full bg-stone-300"></div>
+                  <div class="h-2 w-2 rounded-full bg-stone-300"></div>
+                  <div class="ml-1 h-2.5 flex-1 rounded bg-stone-100"></div>
+                </div>
+                <div class="space-y-2 p-3">
+                  <div class="h-2 w-full rounded bg-stone-100"></div>
+                  <div class="h-12 w-full rounded bg-stone-50"></div>
+                  <div class="h-2 w-2/3 rounded bg-stone-100"></div>
+                </div>
+              </div>
+              <div class="w-2/5 space-y-2.5">
+                <div
+                  class="rounded-md border-l-2 border-stone-900 bg-sand-50 p-2"
+                >
+                  <div class="h-2 w-2/3 rounded bg-stone-300"></div>
+                  <div class="mt-1.5 h-2 w-full rounded bg-stone-100"></div>
+                </div>
+                <div
+                  class="rounded-md border-l-2 border-highlight bg-sand-50 p-2"
+                >
+                  <div class="h-2 w-2/3 rounded bg-stone-300"></div>
+                  <div class="mt-1.5 h-2 w-full rounded bg-stone-100"></div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
