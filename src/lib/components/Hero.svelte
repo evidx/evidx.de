@@ -33,7 +33,8 @@
         <p
           class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-stone-600"
         >
-          <span class="inline-block h-1.5 w-1.5 rounded-full bg-sage-500"></span>
+          <span class="inline-block h-1.5 w-1.5 rounded-full bg-sage-500"
+          ></span>
           {t.hero.proofNote}
         </p>
         <div class="mt-8 flex flex-wrap gap-4">
@@ -73,13 +74,22 @@
       <div class="flex items-center justify-center">
         {#if true}
           <div class="relative w-full max-w-lg">
-            <img
+            <!-- <img
               src="/images/evidx-dashboard.png"
               alt={t.hero.screenshotAlt}
               width="1800"
               height="1173"
               class="w-full"
-            />
+            /> -->
+            <video
+              src="/demo2.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              class="w-[calc(100%+12px)] max-w-none -m-[6px]"
+            ></video>
           </div>
         {/if}
       </div>
