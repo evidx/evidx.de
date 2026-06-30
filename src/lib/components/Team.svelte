@@ -95,7 +95,9 @@
               </h3>
               <div class="space-y-3">
                 {#each t.team.supportStaff as member}
-                  <div class="flex items-baseline justify-between gap-4">
+                  <div
+                    class="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+                  >
                     <p class="text-lg font-bold text-stone-900">
                       {member.name}
                     </p>
