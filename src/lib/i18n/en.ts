@@ -52,7 +52,9 @@ export const en: TranslationSchema = {
 
   howItWorks: {
     label: "How it works",
-    headline: "How it works",
+    headline: "From capture to published evidence",
+    subhead:
+      "One workflow — from the moment you capture a page to a verifiable source in your published story.",
     captureTitle: "Capture",
     captureDesc:
       "One click turns any page — social media and logged-in content included — into a faithful, interactive capsule, made right on your machine.",
@@ -217,6 +219,7 @@ export const en: TranslationSchema = {
   team: {
     label: "Team",
     headline: "Built by investigators, for investigators",
+    foundersHeadline: "Founders",
     members: [
       {
         name: "Basile Simon",
@@ -239,8 +242,8 @@ export const en: TranslationSchema = {
     ],
     supportHeadline: "Support staff",
     supportStaff: [
-      { name: "Malie", role: "Engineering and customer support" },
-      { name: "Phuong", role: "Design and user experience" },
+      { name: "Phương Trịnh", role: "Design and user experience" },
+      { name: "Malie Bertram", role: "Engineering and customer support" },
     ],
     advisorsHeadline: "Advisors",
     // Each advisor is one HTML string. Use <strong> to bold (e.g. the name) and

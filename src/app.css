@@ -61,15 +61,36 @@
   --color-sage-800: #0f0f0f;
   --color-sage-900: #000000;
 
-  /* Surface / background – clean white with faint grey steps */
+  /* Surface / background – white with faint warm-grey steps (figma borders) */
   --color-sand-50: #ffffff;
-  --color-sand-100: #fafafa;
-  --color-sand-200: #ededed;
-  --color-sand-300: #e0e0e0;
-  --color-sand-400: #cfcfcf;
+  --color-sand-100: #f7f5f0;
+  --color-sand-200: #dddbd5;
+  --color-sand-300: #d3d1c7;
+  --color-sand-400: #c4bfb4;
 
-  /* Highlighter accent – the signature marker yellow */
+  /* Highlighter accent – the signature marker yellow / brand gold */
   --color-highlight: #ffe24d;
+  --color-gold: #f3cd4e;
+
+  /* Clay / terracotta accent (figma #e96d32) */
+  --color-clay-50: #fdf1ea;
+  --color-clay-100: #fbe0d1;
+  --color-clay-200: #f5c0a4;
+  --color-clay-300: #f09b70;
+  --color-clay-400: #e96d32;
+  --color-clay-500: #d65a20;
+  --color-clay-600: #b4471a;
+  --color-clay-700: #8a3614;
+
+  /* Sage green accent (figma #afc5bc) */
+  --color-moss-50: #f1f5f3;
+  --color-moss-100: #e3ebe7;
+  --color-moss-200: #cdddd5;
+  --color-moss-300: #afc5bc;
+  --color-moss-400: #8aa89c;
+  --color-moss-500: #6c8a7e;
+  --color-moss-600: #556e64;
+
   --color-blush-50: #fffdf0;
   --color-blush-100: #fff6cc;
   --color-blush-200: #ffec99;
@@ -93,7 +114,7 @@
   --color-surface: #ffffff;
   --color-surface-alt: #fafafa;
   --color-muted: #6b7280;
-  --color-border: #ededed;
+  --color-border: #dddbd5;
 }
 
 @layer base {
@@ -138,9 +159,14 @@
   .mark {
     background-color: var(--color-highlight);
     padding: 0.04em 0.18em;
-    border-radius: 0.12em;
+    border-radius: 2px;
     box-decoration-break: clone;
     -webkit-box-decoration-break: clone;
     mix-blend-mode: multiply;
+  }
+  /* Teal/sage variant of the highlighter — light fill, keeps the
+     multiply "behind the text" behaviour with dark text. */
+  .mark--teal {
+    background-color: var(--color-moss-300);
   }
 }

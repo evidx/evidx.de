@@ -2,19 +2,35 @@
   import { useTranslations } from "$lib/i18n";
 
   const t = useTranslations();
+
+  // Trust-strip icons rotate through the brand palette (gold · clay · sage · ink)
+  const trustAccents = [
+    { box: "bg-gold/30", icon: "#8a6d00" },
+    { box: "bg-clay-100", icon: "#b4471a" },
+    { box: "bg-moss-100", icon: "#55776a" },
+    { box: "bg-stone-100", icon: "#333333" },
+  ];
 </script>
 
 <section id="how-it-works" class="border-t border-sand-200 bg-sand-50 py-20 md:py-28">
   <div class="mx-auto max-w-6xl px-6">
-    <div class="mx-auto mb-16 max-w-2xl text-center">
+    <div class="mb-16 max-w-2xl">
+      <p
+        class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase"
+      >
+        {t.howItWorks.label}
+      </p>
       <h2
         class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl"
       >
         {t.howItWorks.headline}
       </h2>
+      <p class="mt-4 text-lg text-stone-500">
+        {t.howItWorks.subhead}
+      </p>
     </div>
 
-    <div class="mx-auto max-w-5xl space-y-16 md:space-y-24">
+    <div class="space-y-16 md:space-y-24">
       <!-- Capture -->
       <div class="group grid items-center gap-8 md:grid-cols-2 md:gap-16">
         <div>
@@ -42,7 +58,7 @@
               <div class="h-2.5 w-5/6 rounded bg-stone-100"></div>
               <div class="pt-3">
                 <span
-                  class="inline-flex items-center gap-2 rounded-md bg-highlight px-3 py-1.5 text-sm font-semibold text-stone-950 transition-transform group-hover:-translate-y-0.5"
+                  class="inline-flex items-center gap-2 rounded-md bg-moss-300 px-3 py-1.5 text-sm font-semibold text-stone-950 transition-transform group-hover:-translate-y-0.5"
                 >
                   <svg
                     width="15"
@@ -76,26 +92,42 @@
             {t.howItWorks.verifyDesc}
           </p>
         </div>
-        <!-- Illustration: a highlighted passage with a connected annotation -->
+        <!-- Illustration: a pinned highlight linked to numbered comment cards -->
         <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:order-1 md:p-10">
-          <div class="rounded-xl border border-stone-200 bg-white p-5 shadow-sm">
-            <div class="space-y-2.5">
-              <div class="h-2.5 w-full rounded bg-stone-100"></div>
-              <div class="h-2.5 w-5/6 rounded bg-stone-100"></div>
-              <div class="h-3.5 w-2/3 rounded bg-highlight"></div>
-              <div class="h-2.5 w-3/4 rounded bg-stone-100"></div>
-            </div>
-            <div
-              class="mt-5 flex items-start gap-2.5 rounded-lg border border-stone-200 border-l-2 border-l-highlight bg-sand-50 p-3"
-            >
-              <div
-                class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-stone-900 text-[9px] font-bold text-white"
-              >
-                NP
+          <div class="rounded-xl border border-stone-200 bg-white p-4 shadow-sm">
+            <div class="flex gap-3">
+              <!-- captured page with a pinned highlight -->
+              <div class="flex-1 space-y-2.5 rounded-lg border border-stone-200 p-3">
+                <div class="h-2.5 w-3/4 rounded bg-stone-100"></div>
+                <div class="relative">
+                  <div class="h-3.5 w-full rounded bg-highlight"></div>
+                  <span
+                    class="absolute -top-2 -left-2 flex h-5 w-5 items-center justify-center rounded-full bg-clay-400 text-[9px] font-bold text-white shadow-sm"
+                  >
+                    1
+                  </span>
+                </div>
+                <div class="h-2.5 w-5/6 rounded bg-stone-100"></div>
+                <div class="h-2.5 w-2/3 rounded bg-stone-100"></div>
               </div>
-              <div class="flex-1 space-y-2 pt-0.5">
-                <div class="h-2 w-1/2 rounded bg-stone-300"></div>
-                <div class="h-2 w-3/4 rounded bg-stone-100"></div>
+              <!-- numbered comment cards -->
+              <div class="w-2/5 space-y-3">
+                {#each [1, 2] as n}
+                  <div
+                    class="relative rounded-lg border border-stone-200 bg-sand-50 p-2.5"
+                  >
+                    <span
+                      class="absolute -top-2 -left-2 flex h-5 w-5 items-center justify-center rounded-full bg-clay-400 text-[9px] font-bold text-white shadow-sm"
+                    >
+                      {n}
+                    </span>
+                    <div class="flex items-center gap-1.5">
+                      <div class="h-3.5 w-3.5 rounded-full bg-stone-300"></div>
+                      <div class="h-1.5 w-1/2 rounded bg-stone-200"></div>
+                    </div>
+                    <div class="mt-2 h-1.5 w-3/4 rounded bg-stone-100"></div>
+                  </div>
+                {/each}
               </div>
             </div>
           </div>
@@ -112,36 +144,37 @@
             {t.howItWorks.shareDesc}
           </p>
         </div>
-        <!-- Illustration: an embedded capture with reviewer comments -->
+        <!-- Illustration: a capture embedded inside a published article -->
         <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:p-10">
-          <div class="rounded-xl border border-stone-200 bg-white p-4 shadow-sm">
-            <div class="flex gap-3">
-              <div class="flex-1 overflow-hidden rounded-lg border border-stone-200">
-                <div class="flex items-center gap-1 bg-sand-100 px-2.5 py-2">
-                  <div class="h-2 w-2 rounded-full bg-stone-300"></div>
-                  <div class="h-2 w-2 rounded-full bg-stone-300"></div>
-                  <div class="ml-1 h-2.5 flex-1 rounded bg-stone-100"></div>
-                </div>
-                <div class="space-y-2 p-3">
-                  <div class="h-2 w-full rounded bg-stone-100"></div>
-                  <div class="h-12 w-full rounded bg-stone-50"></div>
-                  <div class="h-2 w-2/3 rounded bg-stone-100"></div>
-                </div>
+          <div class="rounded-xl border border-stone-200 bg-white p-5 shadow-sm">
+            <!-- article headline + intro paragraph -->
+            <div class="h-3 w-1/2 rounded bg-stone-300"></div>
+            <div class="mt-3 space-y-2">
+              <div class="h-2 w-full rounded bg-stone-100"></div>
+              <div class="h-2 w-11/12 rounded bg-stone-100"></div>
+            </div>
+            <!-- the embedded capture -->
+            <figure class="my-3.5 overflow-hidden rounded-lg border border-stone-200">
+              <div class="flex items-center gap-1 bg-sand-100 px-2.5 py-2">
+                <div class="h-2 w-2 rounded-full bg-stone-300"></div>
+                <div class="h-2 w-2 rounded-full bg-stone-300"></div>
+                <div class="ml-1 h-2.5 flex-1 rounded bg-stone-100"></div>
               </div>
-              <div class="w-2/5 space-y-2.5">
-                <div
-                  class="rounded-md border-l-2 border-stone-900 bg-sand-50 p-2"
-                >
-                  <div class="h-2 w-2/3 rounded bg-stone-300"></div>
-                  <div class="mt-1.5 h-2 w-full rounded bg-stone-100"></div>
-                </div>
-                <div
-                  class="rounded-md border-l-2 border-highlight bg-sand-50 p-2"
-                >
-                  <div class="h-2 w-2/3 rounded bg-stone-300"></div>
-                  <div class="mt-1.5 h-2 w-full rounded bg-stone-100"></div>
-                </div>
+              <div class="space-y-2 p-3">
+                <div class="h-2 w-5/6 rounded bg-stone-100"></div>
+                <div class="h-10 w-full rounded bg-stone-50"></div>
+                <div class="h-2 w-2/3 rounded bg-stone-100"></div>
               </div>
+            </figure>
+            <!-- caption under the embed -->
+            <div class="mb-4 flex items-center gap-1.5">
+              <div class="h-1.5 w-1.5 rounded-full bg-clay-400"></div>
+              <div class="h-1.5 w-2/5 rounded bg-stone-200"></div>
+            </div>
+            <!-- rest of the article -->
+            <div class="space-y-2">
+              <div class="h-2 w-full rounded bg-stone-100"></div>
+              <div class="h-2 w-10/12 rounded bg-stone-100"></div>
             </div>
           </div>
         </div>
@@ -155,14 +188,16 @@
       {#each t.trust.cards as card, i}
         <div class="bg-sand-50 p-6">
           <div
-            class="mb-3 flex h-9 w-9 items-center justify-center rounded-lg bg-sage-50"
+            class="mb-3 flex h-9 w-9 items-center justify-center rounded-lg {trustAccents[
+              i
+            ].box}"
           >
             <svg
               width="18"
               height="18"
               viewBox="0 0 24 24"
               fill="none"
-              stroke="#0a0a0a"
+              stroke={trustAccents[i].icon}
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"

@@ -6,7 +6,7 @@
   // Keep copy intact, but give the key word the signature highlighter.
   const headlineSecond = t.hero.headlinePost.replace(
     t.hero.evidence,
-    `<span class="mark">${t.hero.evidence}</span>`,
+    `<span class="mark mark--teal">${t.hero.evidence}</span>`,
   );
 </script>
 

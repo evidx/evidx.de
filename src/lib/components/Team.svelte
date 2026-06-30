@@ -9,54 +9,126 @@
   id="team"
   class="{compact ? '' : 'border-t border-sand-200'} py-20 md:py-28"
 >
-  <div class="mx-auto max-w-6xl px-6 md:px-24">
+  <div class="mx-auto max-w-6xl px-6">
     {#if compact}
       <h3 class="mb-12 font-heading text-xl font-semibold text-stone-900">
         {t.team.headline}
       </h3>
+
+      <div class="grid gap-12 md:grid-cols-3">
+        {#each t.team.members as member}
+          <div class="text-left">
+            <div
+              class="mb-6 aspect-square w-1/2 md:w-full overflow-hidden rounded-2xl"
+            >
+              <img
+                src={member.photo}
+                alt={member.name}
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <h3 class="mb-1 text-lg font-bold text-stone-900">{member.name}</h3>
+            {#if member.role}
+              <p class="mb-4 text-sm font-medium text-moss-500">{member.role}</p>
+            {/if}
+            <p class="text-xs leading-relaxed text-stone-500">{member.bio}</p>
+          </div>
+        {/each}
+      </div>
     {:else}
-      <div class="mb-16 text-center">
+      <div class="mb-16">
         <p
           class="mb-3 text-xs font-semibold tracking-widest text-stone-400 uppercase"
         >
           {t.team.label}
         </p>
         <h2
-          class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-4xl"
+          class="font-heading text-3xl font-bold tracking-tight text-stone-950 md:text-4xl"
         >
           {t.team.headline}
         </h2>
       </div>
+
+      <div class="grid items-start gap-10 md:grid-cols-2 md:gap-16">
+        <!-- Group photo -->
+        <div class="overflow-hidden rounded-2xl">
+          <img
+            src="/team/group.jpg"
+            alt="The team behind evidx"
+            class="h-auto w-full"
+          />
+        </div>
+
+        <!-- People listed: founders, then support staff -->
+        <div class="space-y-12">
+          <div>
+            <h3
+              class="mb-6 text-xs font-semibold tracking-widest text-stone-400 uppercase"
+            >
+              {t.team.foundersHeadline}
+            </h3>
+            <div class="space-y-6">
+              {#each t.team.members as member}
+                <div>
+                  <h4 class="text-lg font-bold text-stone-900">
+                    {member.name}
+                  </h4>
+                  {#if member.role}
+                    <p class="text-sm font-medium text-moss-500">
+                      {member.role}
+                    </p>
+                  {/if}
+                  <p class="mt-1.5 text-sm leading-relaxed text-stone-500">
+                    {member.bio}
+                  </p>
+                </div>
+              {/each}
+            </div>
+          </div>
+
+          {#if t.team.supportStaff.length > 0}
+            <div>
+              <h3
+                class="mb-6 text-xs font-semibold tracking-widest text-stone-400 uppercase"
+              >
+                {t.team.supportHeadline}
+              </h3>
+              <div class="space-y-3">
+                {#each t.team.supportStaff as member}
+                  <div class="flex items-baseline justify-between gap-4">
+                    <p class="text-lg font-bold text-stone-900">
+                      {member.name}
+                    </p>
+                    <p class="text-sm text-stone-500">{member.role}</p>
+                  </div>
+                {/each}
+              </div>
+            </div>
+          {/if}
+
+          {#if t.team.advisors.length > 0}
+            <div>
+              <h3
+                class="mb-6 text-xs font-semibold tracking-widest text-stone-400 uppercase"
+              >
+                {t.team.advisorsHeadline}
+              </h3>
+              <div class="space-y-4">
+                {#each t.team.advisors as advisor}
+                  <p
+                    class="text-sm leading-relaxed text-stone-600 [&_a]:font-medium [&_a]:text-moss-600 [&_a]:underline [&_a]:decoration-moss-300 [&_a]:underline-offset-2 hover:[&_a]:text-moss-700 [&_strong]:font-semibold [&_strong]:text-stone-900"
+                  >
+                    {@html advisor}
+                  </p>
+                {/each}
+              </div>
+            </div>
+          {/if}
+        </div>
+      </div>
     {/if}
 
-    <div class="grid gap-12 md:grid-cols-3">
-      {#each t.team.members as member}
-        <div class="text-left">
-          <div
-            class="mb-6 aspect-square w-1/2 md:w-full overflow-hidden rounded-2xl"
-          >
-            <img
-              src={member.photo}
-              alt={member.name}
-              class="h-full w-full object-cover"
-            />
-          </div>
-          <h3 class="mb-1 text-lg font-bold text-stone-900">
-            {member.name}
-          </h3>
-          {#if member.role}
-            <p class="mb-4 text-sm font-medium text-sage-700">
-              {member.role}
-            </p>
-          {/if}
-          <p class="text-xs leading-relaxed text-stone-500">
-            {member.bio}
-          </p>
-        </div>
-      {/each}
-    </div>
-
-    {#if t.team.supportStaff.length > 0}
+    {#if t.team.supportStaff.length > 0 && compact}
       <div class="mt-16 pt-0">
         <h3
           class="mb-8 text-xs font-semibold tracking-widest text-stone-400 uppercase"
@@ -94,7 +166,7 @@
       </div>
     {/if}
 
-    {#if t.team.advisors.length > 0}
+    {#if t.team.advisors.length > 0 && compact}
       <hr class="mt-16 border-sand-200" />
       <div class="mt-12">
         <h3
@@ -105,7 +177,7 @@
         <div class="grid gap-x-10 gap-y-6 sm:grid-cols-2">
           {#each t.team.advisors as advisor}
             <p
-              class="text-sm leading-relaxed text-stone-600 [&_a]:font-medium [&_a]:text-sage-700 [&_a]:underline [&_a]:decoration-sage-300 [&_a]:underline-offset-2 hover:[&_a]:text-sage-800 [&_strong]:font-semibold [&_strong]:text-stone-900"
+              class="text-sm leading-relaxed text-stone-600 [&_a]:font-medium [&_a]:text-moss-600 [&_a]:underline [&_a]:decoration-moss-300 [&_a]:underline-offset-2 hover:[&_a]:text-moss-700 [&_strong]:font-semibold [&_strong]:text-stone-900"
             >
               {@html advisor}
             </p>

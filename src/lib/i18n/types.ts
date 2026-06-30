@@ -95,6 +95,7 @@ export type TranslationSchema = {
   howItWorks: {
     label: string;
     headline: string;
+    subhead: string;
     captureTitle: string;
     captureDesc: string;
     verifyTitle: string;
@@ -137,6 +138,7 @@ export type TranslationSchema = {
   team: {
     label: string;
     headline: string;
+    foundersHeadline: string;
     members: TeamMember[];
     supportHeadline: string;
     supportStaff: SupportMember[];
