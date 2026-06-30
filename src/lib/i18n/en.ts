@@ -249,7 +249,7 @@ export const en: TranslationSchema = {
     //    <a href=\"https://example.com\">Der Spiegel</a>."
     advisors: [
       "<strong>Mirko Lorenz</strong> — Innovation Manager, <a href='https://www.dw.com'>Deutsche Welle</a>; Chairman and former CEO, <a href='https://www.datawrapper.de/'>Datawrapper GmbH</a>",
-      "<strong>Tessa</strong> — Senior Engineer, <a href='https://webrecorder.net/'>Webrecorder</a>; librarian and scholar in North America",
+      "<strong>Tessa Walsh</strong> — Senior Engineer, <a href='https://webrecorder.net/'>Webrecorder</a>; librarian and scholar in North America",
       "<strong>Beni Buess</strong> — Former head of product, <a href='https://livingdocs.io/en/'>Livingdocs AG</a>",
       "<strong>Michael Ertl</strong> — Editor / Chef vom Dienst, <a href='https://www.tagesschau.de/'>Tagesschau / ARD</a>",
     ],
