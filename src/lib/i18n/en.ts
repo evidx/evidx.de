@@ -10,7 +10,7 @@ export const en: TranslationSchema = {
 
   header: {
     howItWorks: "How it works",
-    features: "Features",
+    // features: "Features",
     news: "News",
     partners: "Partners",
     talkToUs: "Talk to us",
@@ -18,14 +18,14 @@ export const en: TranslationSchema = {
 
   hero: {
     tagline: "By investigators, for newsrooms.",
-    headlinePre: "Web content disappears. ",
+    headlinePre: "Online sources disappear. ",
     evidence: "evidence",
     opinion: "opinion",
     headlinePost: "Your evidence shouldn’t.",
     description:
-      "Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.",
+      "Capture, preserve, and re-use web content — creating tamper-evident capsules that hold up under scrutiny. On your infrastructure, under your control.",
     proofNote: "In pilot with European investigative newsrooms.",
-    ctaPrimary: "Talk to us",
+    ctaPrimary: "Book a call",
     ctaSecondary: "See how it works",
     screenshotAlt: `${PUBLIC_PRODUCT_NAME} desktop application`,
     ctaNote: "30-minute call and demo to hear about your workflows.",
@@ -52,89 +52,90 @@ export const en: TranslationSchema = {
 
   howItWorks: {
     label: "How it works",
-    headline: "Capture. Verify. Share.",
+    headline: "From capture to published evidence",
+    subhead:
+      "One workflow — from the moment you capture a page to a verifiable source in your published story.",
     captureTitle: "Capture",
     captureDesc:
-      "One-click capture inside your own browser session – including logged-in content.",
-    verifyTitle: "Verify",
+      "One click turns any page — social media and logged-in content included — into a faithful, interactive capsule, made right on your machine.",
+    verifyTitle: "Organise & collaborate",
     verifyDesc:
-      "Cryptographic signing via C2PA — the same standard used by major international newsrooms.",
-    shareTitle: "Share",
+      "Build a shared source desk: organise captures, deep-link to the exact highlight, and collaborate with your team.",
+    shareTitle: "Publish & embed",
     shareDesc:
-      "Private by default — nothing leaves your machine unless you choose to. Re-publish rich embeds.",
-    c2paValid: "C2PA signature valid",
+      "Keep a capsule private, share it with your team, or publish and embed it on your own site. Private by default — nothing leaves your machine unless you choose.",
+    c2paValid: "Captured by…",
     timestampVerified: "Timestamp verified",
     chainIntact: "Chain of custody intact",
-    contentUnmodified: "Content unmodified",
     verifiableByAnyone: "Verifiable by anyone",
   },
 
-  features: {
-    label: "Features",
-    headline: "Everything you need to preserve evidence.",
-    categories: [
-      {
-        name: "Capture",
-        items: [
-          {
-            title: "One-click browser capture",
-            description:
-              "Capture directly from your browser – including logged-in content.",
-          },
-          {
-            title: "Full WACZ archive",
-            description:
-              "Page, assets, DOM snapshot, screenshot and other assets — everything preserved.",
-          },
-          {
-            title: "Tamper-evident from capture",
-            description:
-              "Integrity is established with every transaction. Starting from the moment of capture.",
-          },
-        ],
-      },
-      {
-        name: "Sign",
-        items: [
-          {
-            title: "C2PA cryptographic signing",
-            description:
-              "The same open standard used by major international newsrooms and media organizations.",
-          },
-          {
-            title: "Server-witnessed timestamps",
-            description:
-              "Timestamps tied to your domain, providing independent proof of when content was archived.",
-          },
-          {
-            title: "Verifiable chain of custody",
-            description:
-              "From capture to publication — every step is auditable and transparent.",
-          },
-        ],
-      },
-      {
-        name: "Control",
-        items: [
-          {
-            title: "Private by default",
-            description:
-              "Nothing leaves your machine unless you choose to. Your archives, your infrastructure.",
-          },
-          {
-            title: "Team workspace",
-            description:
-              "Share and manage archives within your newsroom, with role-based access control.",
-          },
-          {
-            title: "Interactive replay",
-            description:
-              "Share a live, explorable version of the archived page — fully verifiable.",
-          },
-        ],
-      },
-    ],
-  },
+  // features: {
+  //   label: "Features",
+  //   headline: "Everything you need to preserve evidence.",
+  //   categories: [
+  //     {
+  //       name: "Capture",
+  //       items: [
+  //         {
+  //           title: "One-click browser capture",
+  //           description:
+  //             "Capture directly from your browser – including logged-in content.",
+  //         },
+  //         {
+  //           title: "Full WACZ archive",
+  //           description:
+  //             "Page, assets, DOM snapshot, screenshot and other assets — everything preserved.",
+  //         },
+  //         {
+  //           title: "Tamper-evident from capture",
+  //           description:
+  //             "Integrity is established with every transaction. Starting from the moment of capture.",
+  //         },
+  //       ],
+  //     },
+  //     {
+  //       name: "Sign",
+  //       items: [
+  //         {
+  //           title: "C2PA cryptographic signing",
+  //           description:
+  //             "The same open standard used by major international newsrooms and media organizations.",
+  //         },
+  //         {
+  //           title: "Server-witnessed timestamps",
+  //           description:
+  //             "Timestamps tied to your domain, providing independent proof of when content was archived.",
+  //         },
+  //         {
+  //           title: "Verifiable chain of custody",
+  //           description:
+  //             "From capture to publication — every step is auditable and transparent.",
+  //         },
+  //       ],
+  //     },
+  //     {
+  //       name: "Control",
+  //       items: [
+  //         {
+  //           title: "Private by default",
+  //           description:
+  //             "Nothing leaves your machine unless you choose to. Your archives, your infrastructure.",
+  //         },
+  //         {
+  //           title: "Team workspace",
+  //           description:
+  //             "Share and manage archives within your newsroom, with role-based access control.",
+  //         },
+  //         {
+  //           title: "Interactive replay",
+  //           description:
+  //             "Share a live, explorable version of the archived page — fully verifiable.",
+  //         },
+  //       ],
+  //     },
+  //   ],
+  // },
 
   trust: {
     label: "Zero-Trust & Compliance",
@@ -158,9 +159,8 @@ export const en: TranslationSchema = {
           "Deploy on your own infrastructure. No cloud dependency, no third-party data access.",
       },
       {
-        title: "Open standards",
-        description:
-          "Built on WACZ and C2PA — open formats that prevent vendor lock-in.",
+        title: "Courtroom and library-ready",
+        description: "Built on standards designed to stand the test of time.",
       },
     ],
   },
@@ -219,17 +219,18 @@ export const en: TranslationSchema = {
   team: {
     label: "Team",
     headline: "Built by investigators, for investigators",
+    foundersHeadline: "Founders",
     members: [
       {
         name: "Basile Simon",
         role: "",
-        bio: "Basile is a researcher working at the intersection of engineering, law, and journalism. He leads the law program at the Starling Lab at Stanford and USC, and a member of the cross-NGO group Investigative Commons. He co-founded Airwars, a civilian harm watchdog, in 2014 and has designed archiving and verification workflows ever since.",
+        bio: "Basile is a researcher working at the intersection of engineering, law, and journalism. He co-founded Airwars in 2014 and has designed archiving and verification workflows ever since.",
         photo: "/team/basile.png",
       },
       {
         name: "Niko Para",
         role: "",
-        bio: "Niko co-founded Syrian Archive in 2014 and has since worked in Berlin and New York with NGOs and media organisations across the public and private sectors, including Security Force Monitor at Columbia Law School's Human Rights Institute. He co-founded DOT • STUDIO in 2024 — a development agency for projects with social impact.",
+        bio: "Niko co-founded Syrian Archive in 2014 and has since worked with NGOs and media organisations, including Security Force Monitor. He co-founded DOT • STUDIO with Tilman.",
         photo: "/team/niko.png",
       },
       {
@@ -238,6 +239,22 @@ export const en: TranslationSchema = {
         bio: "Tilman works at the intersection of technology, politics, and journalism. As a developer at Deutsche Welle, he built AI-powered tools for investigative journalism. He co-founded DOT • STUDIO in 2024.",
         photo: "/team/tilman.png",
       },
+    ],
+    supportHeadline: "Support staff",
+    supportStaff: [
+      { name: "Phương Trịnh", role: "User experience" },
+      { name: "Malie Bertram", role: "Engineering and customer support" },
+    ],
+    advisorsHeadline: "Advisors",
+    // Each advisor is one HTML string. Use <strong> to bold (e.g. the name) and
+    // <a href="…"> for links to profiles/affiliations. Example:
+    //   "<strong>Jane Doe</strong> — Investigative editor at
+    //    <a href=\"https://example.com\">Der Spiegel</a>."
+    advisors: [
+      "<strong>Mirko Lorenz</strong> — Innovation Manager, <a href='https://www.dw.com'>Deutsche Welle</a>; Chairman and former CEO, <a href='https://www.datawrapper.de/'>Datawrapper GmbH</a>",
+      "<strong>Tessa Walsh</strong> — Senior Engineer, <a href='https://webrecorder.net/'>Webrecorder</a>; librarian and scholar in North America",
+      "<strong>Beni Buess</strong> — Former head of product, <a href='https://livingdocs.io/en/'>Livingdocs AG</a>",
+      "<strong>Michael Ertl</strong> — Editor / Chef vom Dienst, <a href='https://www.tagesschau.de/'>Tagesschau / ARD</a>",
     ],
   },
 

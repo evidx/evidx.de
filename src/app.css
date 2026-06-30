@@ -1,45 +1,23 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
-/* Equity – display / hero font */
+/* Instrument Sans – display, headings & logo */
 @font-face {
-  font-family: "Equity";
-  src: url("/EquityA/equity_a_regular.woff2") format("woff2");
-  font-weight: 400;
+  font-family: "Instrument Sans";
+  src: url("/InstrumentSans/InstrumentSans-Variable.woff2") format("woff2");
+  font-weight: 400 700;
   font-style: normal;
+  font-stretch: 100%;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Equity";
-  src: url("/EquityA/equity_a_italic.woff2") format("woff2");
-  font-weight: 400;
+  font-family: "Instrument Sans";
+  src: url("/InstrumentSans/InstrumentSans-Italic-Variable.woff2")
+    format("woff2");
+  font-weight: 400 700;
   font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Equity";
-  src: url("/EquityA/equity_a_bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Equity";
-  src: url("/EquityA/equity_a_bold_italic.woff2") format("woff2");
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-/* Clash Grotesk – logo & subheadings */
-@font-face {
-  font-family: "Clash Grotesk";
-  src: url("/ClashGrotesk/ClashGrotesk-Variable.woff2") format("woff2");
-  font-weight: 200 700;
-  font-style: normal;
+  font-stretch: 100%;
   font-display: swap;
 }
 
@@ -55,67 +33,89 @@
 @theme {
   --text-sm: 1rem;
   --font-sans: "Inter", ui-sans-serif, sans-serif;
-  --font-display: "Equity", ui-serif, Georgia, serif;
-  --font-heading: "Clash Grotesk", "Inter", sans-serif;
+  --font-display: "Instrument Sans", "Inter", ui-sans-serif, sans-serif;
+  --font-heading: "Instrument Sans", "Inter", ui-sans-serif, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  /* Text / dark scale – derived from --text: #060710 */
-  --color-stone-50: #ededf5;
-  --color-stone-100: #d5d5e4;
-  --color-stone-200: #b0b0c6;
-  --color-stone-300: #8b8ba9;
-  --color-stone-400: #67678c;
-  --color-stone-500: #4c4c72;
-  --color-stone-600: #3b3b5a;
-  --color-stone-700: #2c2c43;
-  --color-stone-800: #1c1c2e;
-  --color-stone-900: #10101d;
-  --color-stone-950: #060710;
+  /* Text / neutral scale – near-black to light grey (figma text/primary #333) */
+  --color-stone-50: #fafafa;
+  --color-stone-100: #f4f4f4;
+  --color-stone-200: #e6e6e6;
+  --color-stone-300: #d4d4d4;
+  --color-stone-400: #a1a1a1;
+  --color-stone-500: #737373;
+  --color-stone-600: #525252;
+  --color-stone-700: #333333;
+  --color-stone-800: #1f1f1f;
+  --color-stone-900: #141414;
+  --color-stone-950: #0a0a0a;
 
-  /* Primary – derived from --primary: #3c0d5e */
-  --color-sage-50: #f3edf7;
-  --color-sage-100: #e3d4ec;
-  --color-sage-200: #c5a6d8;
-  --color-sage-300: #a677c1;
-  --color-sage-400: #8748a9;
-  --color-sage-500: #3c0d5e;
-  --color-sage-600: #310b4e;
-  --color-sage-700: #26093e;
-  --color-sage-800: #1c062e;
-  --color-sage-900: #12041f;
+  /* Primary accent – now a clean near-black (buttons, links, dark sections) */
+  --color-sage-50: #f6f6f6;
+  --color-sage-100: #ededed;
+  --color-sage-200: #dcdcdc;
+  --color-sage-300: #b4b4b4;
+  --color-sage-400: #5c5c5c;
+  --color-sage-500: #0a0a0a;
+  --color-sage-600: #000000;
+  --color-sage-700: #1a1a1a;
+  --color-sage-800: #0f0f0f;
+  --color-sage-900: #000000;
 
-  /* Surface / background – derived from --background: #f2f1f9 */
-  --color-sand-50: #f2f1f9;
-  --color-sand-100: #eae9f3;
-  --color-sand-200: #dddbe9;
-  --color-sand-300: #cac7db;
-  --color-sand-400: #b5b1c9;
+  /* Surface / background – white with faint warm-grey steps (figma borders) */
+  --color-sand-50: #ffffff;
+  --color-sand-100: #f7f5f0;
+  --color-sand-200: #dddbd5;
+  --color-sand-300: #d3d1c7;
+  --color-sand-400: #c4bfb4;
 
-  /* Accent – derived from --accent: #c2cb80 */
-  --color-blush-50: #f8f9ef;
-  --color-blush-100: #f0f2dc;
-  --color-blush-200: #e0e4ba;
-  --color-blush-300: #d1d69d;
-  --color-blush-400: #c2cb80;
-  --color-blush-500: #a5b054;
-  --color-blush-600: #889240;
-  --color-blush-700: #6b7630;
+  /* Highlighter accent – the signature marker yellow / brand gold */
+  --color-highlight: #ffe24d;
+  --color-gold: #f3cd4e;
 
-  /* Secondary – derived from --secondary: #d6b49c */
-  --color-secondary-50: #faf6f1;
-  --color-secondary-100: #f3e9df;
-  --color-secondary-200: #e6d1c0;
-  --color-secondary-300: #d6b49c;
-  --color-secondary-400: #c5977a;
-  --color-secondary-500: #ae7c5e;
+  /* Clay / terracotta accent (figma #e96d32) */
+  --color-clay-50: #fdf1ea;
+  --color-clay-100: #fbe0d1;
+  --color-clay-200: #f5c0a4;
+  --color-clay-300: #f09b70;
+  --color-clay-400: #e96d32;
+  --color-clay-500: #d65a20;
+  --color-clay-600: #b4471a;
+  --color-clay-700: #8a3614;
 
-  --color-primary: #060710;
-  --color-accent: #310b4e;
-  --color-accent-light: #e3d4ec;
-  --color-surface: #f2f1f9;
-  --color-surface-alt: #eae9f3;
-  --color-muted: #4c4c72;
-  --color-border: #dddbe9;
+  /* Sage green accent (figma #afc5bc) */
+  --color-moss-50: #f1f5f3;
+  --color-moss-100: #e3ebe7;
+  --color-moss-200: #cdddd5;
+  --color-moss-300: #afc5bc;
+  --color-moss-400: #8aa89c;
+  --color-moss-500: #6c8a7e;
+  --color-moss-600: #556e64;
+
+  --color-blush-50: #fffdf0;
+  --color-blush-100: #fff6cc;
+  --color-blush-200: #ffec99;
+  --color-blush-300: #ffe266;
+  --color-blush-400: #ffe24d;
+  --color-blush-500: #f5cf1a;
+  --color-blush-600: #c9a400;
+  --color-blush-700: #7a6500;
+
+  /* Secondary – soft warm neutral for subtle accents */
+  --color-secondary-50: #f8f7f5;
+  --color-secondary-100: #f0eeea;
+  --color-secondary-200: #e2ddd5;
+  --color-secondary-300: #c9c2b6;
+  --color-secondary-400: #a39a8a;
+  --color-secondary-500: #7d7568;
+
+  --color-primary: #0a0a0a;
+  --color-accent: #0a0a0a;
+  --color-accent-light: #ededed;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fafafa;
+  --color-muted: #6b7280;
+  --color-border: #dddbd5;
 }
 
 @layer base {
@@ -127,8 +127,18 @@
   body {
     color: var(--color-stone-950);
     background-color: var(--color-surface);
+    font-weight: 300; /* Inter Light */
+    font-size: 1rem; /* 16px */
+    line-height: 1.5; /* 24/16 */
+    letter-spacing: -0.02em; /* -2% */
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
   }
 
   h3 {
@@ -138,6 +148,26 @@
 
   h4 {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  /* Yellow highlighter for key phrases, à la a marker swipe.
+     mix-blend-mode: multiply keeps the highlight visually behind the text —
+     dark glyphs (including an overlapping neighbouring line) show straight
+     through, while the white background turns yellow. */
+  .mark {
+    background-color: var(--color-highlight);
+    padding: 0.04em 0.18em;
+    border-radius: 2px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    mix-blend-mode: multiply;
+  }
+  /* Teal/sage variant of the highlighter — light fill, keeps the
+     multiply "behind the text" behaviour with dark text. */
+  .mark--teal {
+    background-color: var(--color-highlight);
   }
 }

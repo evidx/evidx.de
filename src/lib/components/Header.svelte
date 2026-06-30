@@ -1,6 +1,7 @@
 <script lang="ts">
   import { PUBLIC_PRODUCT_NAME } from "$env/static/public";
   import { useTranslations } from "$lib/i18n";
+  import Logo from "$lib/components/Logo.svelte";
 
   const t = useTranslations();
 
@@ -21,34 +22,13 @@
 </script>
 
 <header
-  class="fixed top-0 right-0 left-0 z-50 transition-all duration-300 {scrolled
-    ? 'bg-sand-50 shadow-sm'
-    : 'bg-transparent'}"
+  class="fixed top-0 right-0 left-0 z-50 bg-sand-50 transition-all duration-300 {scrolled
+    ? 'shadow-sm'
+    : ''}"
 >
   <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-    <a href="/" class="flex items-center gap-2">
-      <div
-        class="flex h-8 w-8 items-center justify-center rounded-lg bg-sage-500"
-      >
-        <svg
-          width="18"
-          height="18"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="white"
-          stroke-width="2.5"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-          <path d="m9 12 2 2 4-4" />
-        </svg>
-      </div>
-      <span
-        class="font-heading text-xl font-medium tracking-normal text-stone-900"
-      >
-        {PUBLIC_PRODUCT_NAME}
-      </span>
+    <a href="/" class="flex items-center" aria-label={PUBLIC_PRODUCT_NAME}>
+      <Logo class="h-9 w-auto" />
     </a>
 
     <nav class="hidden items-center gap-8 md:flex">
@@ -57,11 +37,11 @@
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.howItWorks}</a
       >
-      <a
+      <!-- <a
         href="/#features"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.features}</a
-      >
+      > -->
       <a
         href="/news"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
@@ -121,11 +101,11 @@
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.howItWorks}</a
         >
-        <a
+        <!-- <a
           href="#features"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.features}</a
-        >
+        > -->
         <a
           href="/news"
           class="text-sm font-medium text-stone-600"

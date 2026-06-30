@@ -1,6 +1,7 @@
 <script lang="ts">
   import { PUBLIC_MAIL_ADDRESS, PUBLIC_PRODUCT_NAME } from "$env/static/public";
   import { useTranslations } from "$lib/i18n";
+  import Logo from "$lib/components/Logo.svelte";
 
   const t = useTranslations();
 </script>
@@ -11,28 +12,8 @@
       class="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center"
     >
       <div>
-        <a href="/" class="flex items-center gap-2">
-          <div
-            class="flex h-7 w-7 items-center justify-center rounded-md bg-sage-500"
-          >
-            <svg
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="white"
-              stroke-width="2.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-              <path d="m9 12 2 2 4-4" />
-            </svg>
-          </div>
-          <span
-            class="font-heading text-sm font-semibold tracking-tight text-stone-900"
-            >{PUBLIC_PRODUCT_NAME}</span
-          >
+        <a href="/" class="flex items-center" aria-label={PUBLIC_PRODUCT_NAME}>
+          <Logo class="h-7 w-auto" />
         </a>
         <p class="mt-2 text-sm text-stone-500">
           {t.footer.tagline}
@@ -56,7 +37,7 @@
             >{t.footer.contact}</a
           >
         </nav>
-        <p class="mt-2 text-sm text-stone-500 font-bold">
+        <p class="mt-2 text-sm text-accent bg-highlight font-bold">
           {t.footer.madeInGermany}
         </p>
       </div>

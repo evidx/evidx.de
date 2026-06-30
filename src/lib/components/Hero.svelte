@@ -1,13 +1,17 @@
 <script lang="ts">
-  import { fly } from "svelte/transition";
-
   import { useTranslations } from "$lib/i18n";
 
   const t = useTranslations();
+
+  // Keep copy intact, but give the key word the signature highlighter.
+  const headlineSecond = t.hero.headlinePost.replace(
+    t.hero.evidence,
+    `<span class="mark mark--teal">${t.hero.evidence}</span>`,
+  );
 </script>
 
 <section
-  class="relative overflow-hidden bg-sand-50 pt-32 pb-20 md:pt-44 md:pb-32"
+  class="relative overflow-hidden bg-[#f2f1ef] pt-32 pb-20 md:pt-44 md:pb-32"
 >
   <div class="mx-auto max-w-6xl px-6">
     <div class="grid items-center gap-12 md:grid-cols-2">
@@ -18,24 +22,27 @@
           {t.hero.tagline}
         </p>
         <h1
-          class="font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-stone-900 md:text-6xl"
+          class="font-heading text-4xl font-bold leading-[1.05] tracking-tight text-stone-950 md:text-6xl"
         >
           {t.hero.headlinePre}
-          <span class="text-stone-400 block">{t.hero.headlinePost}</span>
+          <span class="block">{@html headlineSecond}</span>
         </h1>
-        <p class="mt-8 max-w-lg text-lg leading-relaxed text-stone-500">
+        <p class="mt-8 max-w-lg text-lg leading-relaxed text-stone-900">
           {t.hero.description}
         </p>
         <p
           class="mt-6 inline-flex items-center gap-2 text-sm font-medium text-stone-600"
         >
-          <span class="inline-block h-1.5 w-1.5 rounded-full bg-sage-500"></span>
+          <span class="inline-block h-1.5 w-1.5 rounded-full bg-sage-500"
+          ></span>
           {t.hero.proofNote}
         </p>
-        <div class="mt-8 flex flex-wrap gap-4">
+        <div class="mt-8 flex flex-col gap-4 md:flex-row md:flex-wrap">
           <a
-            href="#contact"
-            class="inline-flex items-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600"
+            href="https://app.cal.com/basilesimon/30min"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600 md:w-auto"
           >
             {t.hero.ctaPrimary}
             <svg
@@ -53,7 +60,7 @@
           </a>
           <a
             href="#how-it-works"
-            class="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-7 py-3.5 text-sm font-semibold text-stone-700 transition-colors hover:bg-stone-50"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-stone-200 bg-white px-7 py-3.5 text-sm font-semibold text-stone-700 transition-colors hover:bg-stone-50 md:w-auto"
           >
             {t.hero.ctaSecondary}
           </a>
@@ -66,32 +73,32 @@
       <!-- Desktop app screenshot -->
       <div class="flex items-center justify-center">
         {#if true}
-          <div
-            class="relative w-full max-w-lg"
-            in:fly={{ y: 200, duration: 3000 }}
-          >
-            <div class="overflow-hidden rounded-xl shadow-[0_35px_60px_-15px] shadow-stone-200/50">
-              <video
-                src="/demo2.mp4"
-                autoplay
-                loop
-                muted
-                playsinline
-                preload="auto"
-                class="w-[calc(100%+12px)] max-w-none -m-[6px]"
-              ></video>
-            </div>
+          <div class="relative w-full max-w-lg">
+            <!-- <img
+              src="/images/evidx-dashboard.png"
+              alt={t.hero.screenshotAlt}
+              width="1800"
+              height="1173"
+              class="w-full"
+            /> -->
+            <video
+              src="/hero.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              class="w-[calc(100%+12px)] max-w-none -m-[6px]"
+              style="
+                -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+                -webkit-mask-composite: source-in;
+                mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+                mask-composite: intersect;
+              "
+            ></video>
           </div>
         {/if}
       </div>
     </div>
   </div>
-
-  <!-- Decorative blurs -->
-  <div
-    class="pointer-events-none absolute top-20 right-0 -z-10 h-125 w-125 rounded-full bg-sage-200 opacity-60 blur-3xl"
-  ></div>
-  <div
-    class="pointer-events-none absolute bottom-0 left-1/4 -z-10 h-80 w-80 rounded-full bg-secondary-200 opacity-50 blur-3xl"
-  ></div>
 </section>

@@ -43,6 +43,11 @@ export type TeamMember = {
   photo: string;
 };
 
+export type SupportMember = {
+  name: string;
+  role: string;
+};
+
 export type TranslationSchema = {
   meta: {
     title: string;
@@ -51,7 +56,7 @@ export type TranslationSchema = {
 
   header: {
     howItWorks: string;
-    features: string;
+    //features: string;
     news: string;
     partners: string;
     talkToUs: string;
@@ -90,6 +95,7 @@ export type TranslationSchema = {
   howItWorks: {
     label: string;
     headline: string;
+    subhead: string;
     captureTitle: string;
     captureDesc: string;
     verifyTitle: string;
@@ -99,7 +105,6 @@ export type TranslationSchema = {
     c2paValid: string;
     timestampVerified: string;
     chainIntact: string;
-    contentUnmodified: string;
     verifiableByAnyone: string;
   };
 
@@ -133,7 +138,13 @@ export type TranslationSchema = {
   team: {
     label: string;
     headline: string;
+    foundersHeadline: string;
     members: TeamMember[];
+    supportHeadline: string;
+    supportStaff: SupportMember[];
+    advisorsHeadline: string;
+    /** Each entry is an HTML string — supports <strong> and <a href>. */
+    advisors: string[];
   };
 
   fromTheField: {

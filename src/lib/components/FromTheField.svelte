@@ -50,36 +50,45 @@
       </a>
     </div>
 
-    <div class="grid gap-6 md:grid-cols-3">
+    <div class="border-t border-stone-200">
       {#each posts as post}
         <a
           href="/news/{post.slug}"
-          class="group flex flex-col rounded-2xl border border-stone-100 bg-white p-6 transition-all hover:border-sage-200 hover:shadow-md hover:shadow-sage-100/50"
+          class="group flex flex-col gap-1.5 border-b border-stone-200 py-6 transition-colors hover:bg-sand-100 md:flex-row md:items-baseline md:gap-8 md:px-2"
         >
           {#if post.date}
-            <time class="text-xs font-medium tracking-wide text-stone-400 uppercase">
+            <time
+              class="shrink-0 text-xs font-medium tracking-wide text-stone-400 uppercase md:w-32 md:pt-1"
+            >
               {formatDate(post.date)}
             </time>
           {/if}
-          <h3 class="mt-3 text-base font-bold leading-snug text-stone-900 transition-colors group-hover:text-sage-700">
-            {post.title}
-          </h3>
-          {#if post.description}
-            <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-stone-500">
-              {post.description}
-            </p>
-          {/if}
-          <span class="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-sage-700">
+          <div class="flex-1">
+            <h3
+              class="text-lg font-bold leading-snug text-stone-900 transition-colors group-hover:text-stone-500"
+            >
+              {post.title}
+            </h3>
+            {#if post.description}
+              <p class="mt-1.5 line-clamp-2 text-sm leading-relaxed text-stone-500">
+                {post.description}
+              </p>
+            {/if}
+          </div>
+          <span
+            class="mt-2 inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-stone-900 md:mt-0 md:self-center"
+          >
             {t.fromTheField.readArticle}
             <svg
-              width="12"
-              height="12"
+              width="14"
+              height="14"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
               stroke-width="2.5"
               stroke-linecap="round"
               stroke-linejoin="round"
+              class="transition-transform group-hover:translate-x-1"
             >
               <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
             </svg>
