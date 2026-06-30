@@ -37,7 +37,7 @@
             >{t.footer.contact}</a
           >
         </nav>
-        <p class="mt-2 text-sm text-stone-500 font-bold">
+        <p class="mt-2 text-sm text-accent bg-highlight font-bold">
           {t.footer.madeInGermany}
         </p>
       </div>

@@ -13,7 +13,8 @@
 
 @font-face {
   font-family: "Instrument Sans";
-  src: url("/InstrumentSans/InstrumentSans-Italic-Variable.woff2") format("woff2");
+  src: url("/InstrumentSans/InstrumentSans-Italic-Variable.woff2")
+    format("woff2");
   font-weight: 400 700;
   font-style: italic;
   font-stretch: 100%;
@@ -167,6 +168,6 @@
   /* Teal/sage variant of the highlighter — light fill, keeps the
      multiply "behind the text" behaviour with dark text. */
   .mark--teal {
-    background-color: var(--color-moss-300);
+    background-color: var(--color-highlight);
   }
 }

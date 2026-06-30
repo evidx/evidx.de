@@ -12,7 +12,10 @@
   ];
 </script>
 
-<section id="how-it-works" class="border-t border-sand-200 bg-sand-100 py-20 md:py-28">
+<section
+  id="how-it-works"
+  class="border-t border-sand-200 bg-sand-100 py-20 md:py-28"
+>
   <div class="mx-auto max-w-6xl px-6">
     <div class="mb-16 max-w-2xl">
       <p
@@ -42,8 +45,12 @@
           </p>
         </div>
         <!-- Illustration: a browser with a "New capture" action -->
-        <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:p-10">
-          <div class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm">
+        <div
+          class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:p-10"
+        >
+          <div
+            class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm"
+          >
             <div
               class="flex items-center gap-1.5 border-b border-stone-100 bg-sand-100 px-3 py-2.5"
             >
@@ -58,7 +65,7 @@
               <div class="h-2.5 w-5/6 rounded bg-stone-100"></div>
               <div class="pt-3">
                 <span
-                  class="inline-flex items-center gap-2 rounded-md bg-moss-300 px-3 py-1.5 text-sm font-semibold text-stone-950 transition-transform group-hover:-translate-y-0.5"
+                  class="inline-flex items-center gap-2 rounded-md bg-highlight px-3 py-1.5 text-sm font-semibold text-stone-950 transition-transform group-hover:-translate-y-0.5"
                 >
                   <svg
                     width="15"
@@ -93,11 +100,17 @@
           </p>
         </div>
         <!-- Illustration: a pinned highlight linked to numbered comment cards -->
-        <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:order-1 md:p-10">
-          <div class="rounded-xl border border-stone-200 bg-white p-4 shadow-sm">
+        <div
+          class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:order-1 md:p-10"
+        >
+          <div
+            class="rounded-xl border border-stone-200 bg-white p-4 shadow-sm"
+          >
             <div class="flex gap-3">
               <!-- captured page with a pinned highlight -->
-              <div class="flex-1 space-y-2.5 rounded-lg border border-stone-200 p-3">
+              <div
+                class="flex-1 space-y-2.5 rounded-lg border border-stone-200 p-3"
+              >
                 <div class="h-2.5 w-3/4 rounded bg-stone-100"></div>
                 <div class="relative">
                   <div class="h-3.5 w-full rounded bg-highlight"></div>
@@ -145,8 +158,12 @@
           </p>
         </div>
         <!-- Illustration: a capture embedded inside a published article -->
-        <div class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:p-10">
-          <div class="rounded-xl border border-stone-200 bg-white p-5 shadow-sm">
+        <div
+          class="rounded-2xl border border-stone-100 bg-sand-100 p-6 md:p-10"
+        >
+          <div
+            class="rounded-xl border border-stone-200 bg-white p-5 shadow-sm"
+          >
             <!-- article headline + intro paragraph -->
             <div class="h-3 w-1/2 rounded bg-stone-300"></div>
             <div class="mt-3 space-y-2">
@@ -154,7 +171,9 @@
               <div class="h-2 w-11/12 rounded bg-stone-100"></div>
             </div>
             <!-- the embedded capture -->
-            <figure class="my-3.5 overflow-hidden rounded-lg border border-stone-200">
+            <figure
+              class="my-3.5 overflow-hidden rounded-lg border border-stone-200"
+            >
               <div class="flex items-center gap-1 bg-sand-100 px-2.5 py-2">
                 <div class="h-2 w-2 rounded-full bg-stone-300"></div>
                 <div class="h-2 w-2 rounded-full bg-stone-300"></div>
@@ -168,7 +187,7 @@
             </figure>
             <!-- caption under the embed -->
             <div class="mb-4 flex items-center gap-1.5">
-              <div class="h-1.5 w-1.5 rounded-full bg-clay-400"></div>
+              <div class="h-1.5 w-1.5 rounded-full bg-highlight"></div>
               <div class="h-1.5 w-2/5 rounded bg-stone-200"></div>
             </div>
             <!-- rest of the article -->
@@ -235,7 +254,9 @@
             </svg>
           </div>
           <h3 class="mb-1 text-sm font-bold text-stone-900">{card.title}</h3>
-          <p class="text-xs leading-relaxed text-stone-500">{card.description}</p>
+          <p class="text-xs leading-relaxed text-stone-500">
+            {card.description}
+          </p>
         </div>
       {/each}
     </div>
