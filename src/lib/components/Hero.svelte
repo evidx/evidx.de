@@ -11,7 +11,7 @@
 </script>
 
 <section
-  class="relative overflow-hidden bg-sand-50 pt-32 pb-20 md:pt-44 md:pb-32"
+  class="relative overflow-hidden bg-[#f2f1ef] pt-32 pb-20 md:pt-44 md:pb-32"
 >
   <div class="mx-auto max-w-6xl px-6">
     <div class="grid items-center gap-12 md:grid-cols-2">
@@ -27,7 +27,7 @@
           {t.hero.headlinePre}
           <span class="block">{@html headlineSecond}</span>
         </h1>
-        <p class="mt-8 max-w-lg text-lg leading-relaxed text-stone-500">
+        <p class="mt-8 max-w-lg text-lg leading-relaxed text-stone-900">
           {t.hero.description}
         </p>
         <p
@@ -82,13 +82,19 @@
               class="w-full"
             /> -->
             <video
-              src="/demo2.mp4"
+              src="/hero.mp4"
               autoplay
               loop
               muted
               playsinline
               preload="auto"
               class="w-[calc(100%+12px)] max-w-none -m-[6px]"
+              style="
+                -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+                -webkit-mask-composite: source-in;
+                mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+                mask-composite: intersect;
+              "
             ></video>
           </div>
         {/if}

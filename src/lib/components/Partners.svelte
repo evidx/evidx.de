@@ -19,7 +19,7 @@
 	];
 </script>
 
-<section id="partners" class="border-t border-sand-200 bg-sand-100 py-16">
+<section id="partners" class="border-t border-sand-200 bg-sand-50 py-16">
 	<div class="mx-auto max-w-6xl px-6">
 		<p
 			class="mb-8 text-center text-xs font-medium tracking-widest text-stone-400 uppercase">

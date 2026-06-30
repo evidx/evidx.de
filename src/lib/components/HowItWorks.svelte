@@ -12,7 +12,7 @@
   ];
 </script>
 
-<section id="how-it-works" class="border-t border-sand-200 bg-sand-50 py-20 md:py-28">
+<section id="how-it-works" class="border-t border-sand-200 bg-sand-100 py-20 md:py-28">
   <div class="mx-auto max-w-6xl px-6">
     <div class="mb-16 max-w-2xl">
       <p
@@ -183,10 +183,10 @@
 
     <!-- Trust, as a compact supporting strip under one roof -->
     <div
-      class="mt-12 grid gap-px overflow-hidden rounded-2xl border border-stone-100 bg-stone-100 sm:grid-cols-2 lg:grid-cols-4"
+      class="mt-12 grid gap-px overflow-hidden rounded-2xl border border-sand-200 bg-sand-200 sm:grid-cols-2 lg:grid-cols-4"
     >
       {#each t.trust.cards as card, i}
-        <div class="bg-sand-50 p-6">
+        <div class="bg-sand-100 p-6">
           <div
             class="mb-3 flex h-9 w-9 items-center justify-center rounded-lg {trustAccents[
               i

@@ -22,9 +22,9 @@
 </script>
 
 <header
-  class="fixed top-0 right-0 left-0 z-50 transition-all duration-300 {scrolled
-    ? 'bg-sand-50 shadow-sm'
-    : 'bg-transparent'}"
+  class="fixed top-0 right-0 left-0 z-50 bg-sand-50 transition-all duration-300 {scrolled
+    ? 'shadow-sm'
+    : ''}"
 >
   <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
     <a href="/" class="flex items-center" aria-label={PUBLIC_PRODUCT_NAME}>
