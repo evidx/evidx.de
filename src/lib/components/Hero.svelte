@@ -37,12 +37,12 @@
           ></span>
           {t.hero.proofNote}
         </p>
-        <div class="mt-8 flex flex-wrap gap-4">
+        <div class="mt-8 flex flex-col gap-4 md:flex-row md:flex-wrap">
           <a
             href="https://app.cal.com/basilesimon/30min"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600 md:w-auto"
           >
             {t.hero.ctaPrimary}
             <svg
@@ -60,7 +60,7 @@
           </a>
           <a
             href="#how-it-works"
-            class="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-7 py-3.5 text-sm font-semibold text-stone-700 transition-colors hover:bg-stone-50"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-stone-200 bg-white px-7 py-3.5 text-sm font-semibold text-stone-700 transition-colors hover:bg-stone-50 md:w-auto"
           >
             {t.hero.ctaSecondary}
           </a>
