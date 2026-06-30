@@ -50,13 +50,15 @@
       </div>
 
       <div class="grid items-start gap-10 md:grid-cols-2 md:gap-16">
-        <!-- Group photo -->
-        <div class="overflow-hidden rounded-2xl">
-          <img
-            src="/team/group.jpg"
-            alt="The team behind evidx"
-            class="h-auto w-full"
-          />
+        <!-- Group photo: sticky on desktop so it follows the longer text column -->
+        <div class="md:self-stretch">
+          <div class="overflow-hidden rounded-2xl md:sticky md:top-24">
+            <img
+              src="/team/group.jpg"
+              alt="The team behind evidx"
+              class="h-auto w-full"
+            />
+          </div>
         </div>
 
         <!-- People listed: founders, then support staff -->
@@ -96,7 +98,7 @@
               <div class="space-y-3">
                 {#each t.team.supportStaff as member}
                   <div
-                    class="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+                    class="grid grid-cols-1 gap-0.5 sm:grid-cols-[2fr_3fr] sm:items-baseline sm:gap-6"
                   >
                     <p class="text-lg font-bold text-stone-900">
                       {member.name}
