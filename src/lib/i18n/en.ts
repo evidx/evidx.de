@@ -242,7 +242,7 @@ export const en: TranslationSchema = {
     ],
     supportHeadline: "Support staff",
     supportStaff: [
-      { name: "Phương Trịnh", role: "Design and user experience" },
+      { name: "Phương Trịnh", role: "User experience" },
       { name: "Malie Bertram", role: "Engineering and customer support" },
     ],
     advisorsHeadline: "Advisors",
