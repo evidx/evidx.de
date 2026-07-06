@@ -40,3 +40,21 @@ export function articleJsonLd(seo: Seo, canonicalUrl: string, imageUrl: string) 
 		}
 	};
 }
+
+/** Build schema.org Organization JSON-LD for the site (rendered site-wide). */
+export function organizationJsonLd() {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'Organization',
+		name: PUBLIC_PRODUCT_NAME,
+		url: SITE_URL,
+		logo: `${SITE_URL}/images/logo.png`,
+		description:
+			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.'
+	};
+}
+
+/** Serialize a JSON-LD object into a <script> tag string for use with {@html}. */
+export function jsonLdScriptTag(data: unknown): string {
+	return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}<\/script>`;
+}

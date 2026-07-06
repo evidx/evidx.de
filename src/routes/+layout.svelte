@@ -4,7 +4,14 @@
 	import { page } from '$app/state';
 	import { PUBLIC_PRODUCT_NAME } from '$env/static/public';
 	import { useTranslations } from '$lib/i18n';
-	import { SITE_URL, absoluteUrl, articleJsonLd, type Seo } from '$lib/seo';
+	import {
+		SITE_URL,
+		absoluteUrl,
+		articleJsonLd,
+		organizationJsonLd,
+		jsonLdScriptTag,
+		type Seo
+	} from '$lib/seo';
 	import Header from '$lib/components/Header.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 
@@ -19,12 +26,10 @@
 	const canonical = $derived(SITE_URL + page.url.pathname);
 	const ogImage = $derived(seo.image ? absoluteUrl(seo.image) : `${SITE_URL}/og.png`);
 
-	const jsonLd = $derived(ogType === 'article' ? articleJsonLd(seo, canonical, ogImage) : null);
-	const jsonLdScript = $derived(
-		jsonLd
-			? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}<\/script>`
-			: ''
-	);
+	const jsonLdBlocks = $derived([
+		organizationJsonLd(),
+		...(ogType === 'article' ? [articleJsonLd(seo, canonical, ogImage)] : [])
+	]);
 </script>
 
 <svelte:head>
@@ -58,9 +63,9 @@
 		<meta name="robots" content="noindex" />
 	{/if}
 
-	{#if jsonLdScript}
-		{@html jsonLdScript}
-	{/if}
+	{#each jsonLdBlocks as block}
+		{@html jsonLdScriptTag(block)}
+	{/each}
 </svelte:head>
 
 <div class="flex min-h-screen flex-col">
