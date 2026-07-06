@@ -2,4 +2,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://digitalevidencetoolkit.org/sitemap.xml
+Sitemap: https://evidx.de/sitemap.xml
