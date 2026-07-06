@@ -2,5 +2,15 @@ import { getPage } from '$lib/content';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = ({ params }) => {
-	return getPage('news', params.slug);
+	const post = getPage('news', params.slug);
+	return {
+		...post,
+		seo: {
+			title: post.title,
+			description: post.description,
+			type: 'article' as const,
+			publishedTime: post.date,
+			author: post.author
+		}
+	};
 };
