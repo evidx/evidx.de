@@ -2,13 +2,6 @@
 	let { data } = $props();
 </script>
 
-<svelte:head>
-	<title>{data.meta.title}</title>
-	{#if data.meta.description}
-		<meta name="description" content={data.meta.description} />
-	{/if}
-</svelte:head>
-
 <div class="pt-32 pb-20 md:pt-40">
 	<div class="mx-auto max-w-3xl px-6">
 		<h1 class="font-display text-3xl font-extrabold tracking-tight text-stone-900 md:text-5xl">

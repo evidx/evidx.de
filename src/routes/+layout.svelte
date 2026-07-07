@@ -1,38 +1,71 @@
 <script lang="ts">
 	import '../app.css';
 	import Favicon from '$lib/assets/favicon.svg';
+	import { page } from '$app/state';
+	import { PUBLIC_PRODUCT_NAME } from '$env/static/public';
 	import { useTranslations } from '$lib/i18n';
+	import {
+		SITE_URL,
+		absoluteUrl,
+		articleJsonLd,
+		organizationJsonLd,
+		jsonLdScriptTag,
+		type Seo
+	} from '$lib/seo';
 	import Header from '$lib/components/Header.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 
 	let { children } = $props();
 
 	const t = useTranslations();
+
+	const seo = $derived(page.data.seo ?? ({} as Seo));
+	const title = $derived(seo.title ? `${seo.title} — ${PUBLIC_PRODUCT_NAME}` : t.meta.title);
+	const description = $derived(seo.description ?? t.meta.description);
+	const ogType = $derived(seo.type ?? 'website');
+	const canonical = $derived(SITE_URL + page.url.pathname);
+	const ogImage = $derived(seo.image ? absoluteUrl(seo.image) : `${SITE_URL}/og.png`);
+
+	const jsonLdBlocks = $derived([
+		organizationJsonLd(),
+		...(ogType === 'article' ? [articleJsonLd(seo, canonical, ogImage)] : [])
+	]);
 </script>
 
 <svelte:head>
 	<link rel="icon" type="image/png" href="/favicon.png" />
 	<link rel="icon" type="image/svg+xml" href={Favicon} />
-	<title>{t.meta.title}</title>
-	<meta name="description" content={t.meta.description} />
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<link rel="canonical" href={canonical} />
 
 	<!-- Open Graph -->
-	<meta property="og:type" content="website" />
-	<meta property="og:title" content={t.meta.title} />
-	<meta property="og:description" content={t.meta.description} />
-	<meta
-		property="og:image"
-		content="https://digitalevidencetoolkit.org/og.png"
-	/>
+	<meta property="og:type" content={ogType} />
+	<meta property="og:site_name" content={PUBLIC_PRODUCT_NAME} />
+	<meta property="og:url" content={canonical} />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	<meta property="og:image" content={ogImage} />
+	{#if ogType === 'article' && seo.publishedTime}
+		<meta property="article:published_time" content={seo.publishedTime} />
+	{/if}
+	{#if ogType === 'article' && seo.author}
+		<meta property="article:author" content={seo.author} />
+	{/if}
 
 	<!-- Twitter -->
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content={t.meta.title} />
-	<meta name="twitter:description" content={t.meta.description} />
-	<meta
-		name="twitter:image"
-		content="https://digitalevidencetoolkit.org/og.png"
-	/>
+	<meta name="twitter:title" content={title} />
+	<meta name="twitter:description" content={description} />
+	<meta name="twitter:image" content={ogImage} />
+
+	{#if seo.noindex}
+		<meta name="robots" content="noindex" />
+	{/if}
+
+	{#each jsonLdBlocks as block}
+		{@html jsonLdScriptTag(block)}
+	{/each}
 </svelte:head>
 
 <div class="flex min-h-screen flex-col">

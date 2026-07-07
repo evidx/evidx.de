@@ -191,31 +191,6 @@ export const en: TranslationSchema = {
     ],
   },
 
-  caseStudies: {
-    label: "Case studies",
-    headline: `How newsrooms use ${PUBLIC_PRODUCT_NAME}`,
-    readCaseStudy: "Read case study",
-    studies: [
-      {
-        slug: "investigative-newsroom",
-        title: "National investigative newsroom",
-        subtitle:
-          "How a leading newsroom preserved critical evidence for a political accountability story",
-        tags: ["Investigative", "Political reporting", "On-premises"],
-        quote:
-          "\u201CWe needed evidence that would hold up — not just for our editors, but for the courts.\u201D",
-      },
-      {
-        slug: "regional-broadcaster",
-        title: "Regional public broadcaster",
-        subtitle:
-          "Integrating evidence preservation into daily editorial workflows across multiple desks",
-        tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
-        quote: `\u201C${PUBLIC_PRODUCT_NAME} changed how our teams think about sourcing online content.\u201D`,
-      },
-    ],
-  },
-
   team: {
     label: "Team",
     headline: "Built by investigators, for investigators",
@@ -354,51 +329,4 @@ export const en: TranslationSchema = {
     lastUpdated: "Last updated: February 2026",
   },
 
-  caseStudyPage: {
-    backToHomepage: "Back to homepage",
-    theChallenge: "The challenge",
-    theSolution: "The solution",
-    keyResults: "Key results",
-    whatsNext: "What’s next",
-    readyHeadline: "Ready to preserve your newsroom’s evidence?",
-    getInTouch: "Get in touch",
-  },
-
-  caseStudyNewsroom: {
-    title: "National investigative newsroom",
-    metaTitle: `Case Study: National Investigative Newsroom — ${PUBLIC_PRODUCT_NAME}`,
-    subtitle:
-      "How a leading newsroom preserved critical evidence for a political accountability story.",
-    tags: ["Investigative", "Political reporting", "On-premises"],
-    challenge:
-      "A national newsroom was working on a long-running investigation into public officials&apo; social media conduct. Key evidence — tweets, public statements, and policy documents — was being deleted or modified faster than the team could document it. Standard screenshots were considered insufficient as evidence, and manual archiving was eating into investigative time.",
-    solution: `The newsroom deployed ${PUBLIC_PRODUCT_NAME} on their own infrastructure, giving their investigative team a one-click tool to capture and cryptographically sign web content directly from authenticated sessions. Each archive was timestamped, signed via C2PA, and stored on-premises — fully under the newsroom&apo;s control.`,
-    results: [
-      { value: "200+", label: "Pages archived" },
-      { value: "100%", label: "On-premises" },
-      { value: "0", label: "Data shared externally" },
-    ],
-    quote: `\u201CWe needed evidence that would hold up — not just for our editors, but for the courts. ${PUBLIC_PRODUCT_NAME} gave us exactly that, without compromising our source protection.\u201D`,
-    next: "The newsroom is expanding the deployment to additional investigative desks and exploring integration with their editorial CMS for direct embedding of verified archives in published stories.",
-    readyDescription: "Let&apo;s talk about your investigative workflows.",
-  },
-
-  caseStudyBroadcaster: {
-    title: "Regional public broadcaster",
-    metaTitle: `Case Study: Regional Public Broadcaster — ${PUBLIC_PRODUCT_NAME}`,
-    subtitle:
-      "Integrating evidence preservation into daily editorial workflows across multiple desks.",
-    tags: ["Broadcasting", "Team workflows", "GDPR-compliant"],
-    challenge:
-      "A regional public broadcaster with multiple editorial desks — politics, economy, and culture — needed a unified way to document online sources. Journalists across teams were using inconsistent methods: some took screenshots, others saved PDFs, and some relied on memory. When stories were challenged legally, the documentation was often insufficient.",
-    solution: `${PUBLIC_PRODUCT_NAME} was deployed as a shared workspace across all editorial desks. Each journalist captures and signs web content through their own browser. Archives flow into a shared, searchable workspace where editors can review, annotate, and publish verified content. GDPR compliance was ensured by keeping all data on the broadcaster&apo;s infrastructure.`,
-    results: [
-      { value: "4", label: "Editorial desks" },
-      { value: "30+", label: "Active journalists" },
-      { value: "3 weeks", label: "To full deployment" },
-    ],
-    quote: `\u201C${PUBLIC_PRODUCT_NAME} changed how our teams think about sourcing online content. It\u2019s become part of the daily workflow — as natural as opening the browser.\u201D`,
-    next: "The broadcaster is piloting an integration with their broadcast production system, enabling verified web archives to be referenced directly in on-air segments and factcheck segments.",
-    readyDescription: "Let&apo;s talk about your editorial workflows.",
-  },
 };

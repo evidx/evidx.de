@@ -23,19 +23,6 @@ export type ProcessStep = {
   description: string;
 };
 
-export type CaseStudyCard = {
-  slug: string;
-  title: string;
-  subtitle: string;
-  tags: string[];
-  quote: string;
-};
-
-export type CaseStudyResult = {
-  value: string;
-  label: string;
-};
-
 export type TeamMember = {
   name: string;
   role: string;
@@ -128,13 +115,6 @@ export type TranslationSchema = {
     steps: ProcessStep[];
   };
 
-  caseStudies: {
-    label: string;
-    headline: string;
-    readCaseStudy: string;
-    studies: CaseStudyCard[];
-  };
-
   team: {
     label: string;
     headline: string;
@@ -213,41 +193,5 @@ export type TranslationSchema = {
     rightsNote: string;
     thirdPartyTitle: string;
     lastUpdated: string;
-  };
-
-  caseStudyPage: {
-    backToHomepage: string;
-    theChallenge: string;
-    theSolution: string;
-    keyResults: string;
-    whatsNext: string;
-    readyHeadline: string;
-    getInTouch: string;
-  };
-
-  caseStudyNewsroom: {
-    title: string;
-    metaTitle: string;
-    subtitle: string;
-    tags: string[];
-    challenge: string;
-    solution: string;
-    results: CaseStudyResult[];
-    quote: string;
-    next: string;
-    readyDescription: string;
-  };
-
-  caseStudyBroadcaster: {
-    title: string;
-    metaTitle: string;
-    subtitle: string;
-    tags: string[];
-    challenge: string;
-    solution: string;
-    results: CaseStudyResult[];
-    quote: string;
-    next: string;
-    readyDescription: string;
   };
 };

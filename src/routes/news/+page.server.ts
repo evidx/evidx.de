@@ -2,8 +2,13 @@ import { listPages, getSectionMeta } from '$lib/content';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = () => {
+	const meta = getSectionMeta('news');
 	return {
-		meta: getSectionMeta('news'),
-		posts: listPages('news')
+		meta,
+		posts: listPages('news'),
+		seo: {
+			title: meta.title,
+			description: meta.description
+		}
 	};
 };
