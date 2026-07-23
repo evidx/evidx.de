@@ -55,6 +55,23 @@ export function organizationJsonLd() {
 	};
 }
 
+/**
+ * Build schema.org BreadcrumbList JSON-LD from an ordered list of crumbs
+ * (root first). Powers breadcrumb rich results in search.
+ */
+export function breadcrumbJsonLd(items: { name: string; url: string }[]) {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: items.map((item, i) => ({
+			'@type': 'ListItem',
+			position: i + 1,
+			name: item.name,
+			item: item.url
+		}))
+	};
+}
+
 /** Serialize a JSON-LD object into a <script> tag string for use with {@html}. */
 export function jsonLdScriptTag(data: unknown): string {
 	return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}<\/script>`;

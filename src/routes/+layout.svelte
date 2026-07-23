@@ -9,6 +9,7 @@
 		absoluteUrl,
 		articleJsonLd,
 		organizationJsonLd,
+		breadcrumbJsonLd,
 		jsonLdScriptTag,
 		type Seo
 	} from '$lib/seo';
@@ -26,9 +27,21 @@
 	const canonical = $derived(SITE_URL + page.url.pathname);
 	const ogImage = $derived(seo.image ? absoluteUrl(seo.image) : `${SITE_URL}/og.png`);
 
+	// Breadcrumb trail for news posts: Home › News › {post title}.
+	const breadcrumbs = $derived(
+		ogType === 'article' && page.url.pathname.startsWith('/news/')
+			? [
+					{ name: 'Home', url: `${SITE_URL}/` },
+					{ name: 'News', url: `${SITE_URL}/news` },
+					{ name: seo.title ?? '', url: canonical }
+				]
+			: []
+	);
+
 	const jsonLdBlocks = $derived([
 		organizationJsonLd(),
-		...(ogType === 'article' ? [articleJsonLd(seo, canonical, ogImage)] : [])
+		...(ogType === 'article' ? [articleJsonLd(seo, canonical, ogImage)] : []),
+		...(breadcrumbs.length ? [breadcrumbJsonLd(breadcrumbs)] : [])
 	]);
 </script>
 
