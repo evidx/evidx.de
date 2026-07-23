@@ -48,6 +48,11 @@
         >{t.header.news}</a
       >
       <a
+        href="/about"
+        class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
+        >{t.header.about}</a
+      >
+      <a
         href="/#partners"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.partners}</a
@@ -110,6 +115,11 @@
           href="/news"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.news}</a
+        >
+        <a
+          href="/about"
+          class="text-sm font-medium text-stone-600"
+          onclick={() => (mobileMenuOpen = false)}>{t.header.about}</a
         >
         <a
           href="#partners"

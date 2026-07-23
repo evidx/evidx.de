@@ -12,6 +12,7 @@ export const en: TranslationSchema = {
     howItWorks: "How it works",
     // features: "Features",
     news: "News",
+    about: "About",
     partners: "Partners",
     talkToUs: "Talk to us",
   },
@@ -250,6 +251,7 @@ export const en: TranslationSchema = {
 
   footer: {
     tagline: "Preserve web evidence, cryptographically signed.",
+    about: "About",
     imprint: "Imprint",
     privacy: "Privacy",
     contact: "Contact",

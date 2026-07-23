@@ -50,7 +50,8 @@ export function organizationJsonLd() {
 		url: SITE_URL,
 		logo: `${SITE_URL}/images/logo.png`,
 		description:
-			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.'
+			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.',
+		sameAs: ['https://www.linkedin.com/company/evidx']
 	};
 }
 
