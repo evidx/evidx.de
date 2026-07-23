@@ -27,7 +27,7 @@ When the subject of your story says the screenshot is fabricated, you have no te
 
 **What a real record looks like**
 
-I've spent years on this question — at [Airwars](https://airwars.org), through the [Digital Evidence Toolkit](https://www.digitalevidencetoolkit.org), now at the [Starling Lab](https://www.starlinglab.org). The problem keeps appearing in the same shape: reporters and investigators who collected material diligently, in good faith, using whatever was at hand, and then found that material challenged precisely when it mattered most.
+I've spent years on this question — at [Airwars](https://airwars.org), through the [Digital Evidence Toolkit](https://digitalevidencetoolkit.org), now at the [Starling Lab](https://www.starlinglab.org). The problem keeps appearing in the same shape: reporters and investigators who collected material diligently, in good faith, using whatever was at hand, and then found that material challenged precisely when it mattered most.
 
 What makes the difference, in my experience, is whether the capture is _witnessed_. Not by a person, necessarily, but by a process that is independent of you and cannot be altered after the fact.
 

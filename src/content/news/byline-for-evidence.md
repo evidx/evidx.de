@@ -9,7 +9,7 @@ The byline is the oldest accountability mechanism in journalism. I mean, it's a 
 
 I've worked as an editor and a journalist, and let me let you in on a secret:  **the byline is both a credit, and a signature on a promise – an accountability mechanism.**
 
-I keep thinking about what that promise becomes when the story rests on online sources that can disappear. For thirteen years now, at [Airwars](https://airwars.org), through the [Digital Evidence Toolkit](https://www.digitalevidencetoolkit.org), and now at the [Starling Lab](https://www.starlinglab.org), the same question keeps returning in different clothes: not only _what_ did you find, but _who_ found it, _when_, and can anyone but you confirm it?
+I keep thinking about what that promise becomes when the story rests on online sources that can disappear. For thirteen years now, at [Airwars](https://airwars.org), through the [Digital Evidence Toolkit](https://digitalevidencetoolkit.org), and now at the [Starling Lab](https://www.starlinglab.org), the same question keeps returning in different clothes: not only _what_ did you find, but _who_ found it, _when_, and can anyone but you confirm it?
 
 **Chain of custody is how the byline extends to the evidence.** It carries the promise further down the chain: who captured this page, who handled it, who moved it into the investigation, and in what order. We've made that record a first-class part of [evidx](https://evidx.de) — not buried in a settings panel, but at the front of the work, where a byline belongs.
 
@@ -33,7 +33,7 @@ The first is the journalistic exemption. European data-protection law does carve
 
 The second is to hide behind the technology: the archive is tamper-proof, so we cannot delete anything. Regulators have answered this directly — [2025 guidance on immutable systems](https://www.edpb.europa.eu/news/edpb-adopts-guidelines-on-processing-personal-data-through-blockchains-and-is-ready-to_en) is blunt that technical impossibility is no excuse. If you build something that cannot forget, the duty to forget does not vanish. Which means it has to be solved in the architecture: by keeping the proof of a record separate from its readable content, so the one can be honoured without the other being destroyed.
 
-Which brings me back to the byline, and a principle I keep returning to: you cannot outsource your conscience any more than your archive. [Owning your record](https://www.evidx.de/news/archive-dot-today-removed-from-wikipedia) means owning the duty that comes with it. Not only to your readers, but to the people inside the capture who never asked to become evidence.
+Which brings me back to the byline, and a principle I keep returning to: you cannot outsource your conscience any more than your archive. [Owning your record](/news/archive-dot-today-removed-from-wikipedia) means owning the duty that comes with it. Not only to your readers, but to the people inside the capture who never asked to become evidence.
 
 So the design follows from the duty, not the other way around. Captures stay on your machine by default, because owning your record means holding it close enough to answer for it. **Sharing with your team, sending for legal review, publishing an embed: each is a deliberate, gated step,** because each is a moment where the capsule leaves your hands and the duty travels with it. And the proof stays separate from the content, so that honouring a request to be forgotten never means destroying evidence someone, somewhere, may still need to verify.
 
