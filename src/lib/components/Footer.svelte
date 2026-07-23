@@ -22,6 +22,11 @@
       <div class="flex flex-col items-start md:items-end">
         <nav class="flex flex-wrap gap-6 text-sm">
           <a
+            href="/about"
+            class="text-stone-500 transition-colors hover:text-stone-900"
+            >{t.footer.about}</a
+          >
+          <a
             href="/imprint"
             class="text-stone-500 transition-colors hover:text-stone-900"
             >{t.footer.imprint}</a

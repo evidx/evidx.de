@@ -45,6 +45,7 @@ export type TranslationSchema = {
     howItWorks: string;
     //features: string;
     news: string;
+    about: string;
     partners: string;
     talkToUs: string;
   };
@@ -143,6 +144,7 @@ export type TranslationSchema = {
 
   footer: {
     tagline: string;
+    about: string;
     imprint: string;
     privacy: string;
     contact: string;

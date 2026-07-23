@@ -25,7 +25,7 @@ There's a second ritual I ask people to do, which sounds even more old-fashioned
 
 It doesn't need to be long: a few lines in a notebook, a Google Doc doc, or whatever you use. Jot down the intent of the session, what you're trying to find out, what you expect to see and what you'd consider a finding. Oh, and a sense of date and time.
 
-This comes from the [Berkeley Protocol on Digital Open Source Investigations](https://www.ohchr.org/sites/default/files/2022-04/OHCHR_BerkeleyProtocol.pdf), which formalises a lot of practices that investigators already do informally. The Protocol calls for _"pre-investigative planning"_: clear research questions, documented scope, an honest attempt to anticipate where bias might creep in. Lawyers do a version of this all the time: it's part of their covering their own back and talk to their objectivity and bias in discovery of evidence.
+This comes from the [Berkeley Protocol on Digital Open Source Investigations](https://www.ohchr.org/sites/default/files/documents/publications/OHCHR_BerkeleyProtocol.pdf), which formalises a lot of practices that investigators already do informally. The Protocol calls for _"pre-investigative planning"_: clear research questions, documented scope, an honest attempt to anticipate where bias might creep in. Lawyers do a version of this all the time: it's part of their covering their own back and talk to their objectivity and bias in discovery of evidence.
 
 The captain's log serves to create a record of _why_ you went looking and _what_ you were looking for, which matters when someone later asks whether you were fishing or following a lead.
 

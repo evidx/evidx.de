@@ -50,7 +50,25 @@ export function organizationJsonLd() {
 		url: SITE_URL,
 		logo: `${SITE_URL}/images/logo.png`,
 		description:
-			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.'
+			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.',
+		sameAs: ['https://www.linkedin.com/company/evidx']
+	};
+}
+
+/**
+ * Build schema.org BreadcrumbList JSON-LD from an ordered list of crumbs
+ * (root first). Powers breadcrumb rich results in search.
+ */
+export function breadcrumbJsonLd(items: { name: string; url: string }[]) {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: items.map((item, i) => ({
+			'@type': 'ListItem',
+			position: i + 1,
+			name: item.name,
+			item: item.url
+		}))
 	};
 }
 
