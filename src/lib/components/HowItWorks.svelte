@@ -260,5 +260,27 @@
         </div>
       {/each}
     </div>
+
+    <div class="mt-8 text-center">
+      <a
+        href="/news/how-to-use-evidx"
+        class="group inline-flex items-center gap-2 text-sm font-semibold text-stone-700 transition-colors hover:text-sage-700"
+      >
+        {t.howItWorks.guideLink}
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="transition-transform group-hover:translate-x-0.5"
+        >
+          <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+        </svg>
+      </a>
+    </div>
   </div>
 </section>

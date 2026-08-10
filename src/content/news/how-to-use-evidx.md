@@ -1,7 +1,7 @@
 ---
 title: "How to use evidx: capture, organize, and annotate"
 description: A step-by-step walkthrough of capturing web pages, organizing them into collections, and annotating captures in evidx.
-date: 2026-08-10
+date: 2026-04-01
 ---
 
 ## 1. How to capture
