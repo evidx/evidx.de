@@ -69,6 +69,7 @@ export const en: TranslationSchema = {
     timestampVerified: "Timestamp verified",
     chainIntact: "Chain of custody intact",
     verifiableByAnyone: "Verifiable by anyone",
+    guideLink: "Read the step-by-step guide",
   },
 
   // features: {

@@ -33,9 +33,9 @@ What makes the difference, in my experience, is whether the capture is _witnesse
 
 This means: a full archive of the page — its content, its assets, its structure — stored in a format that preserves everything. A cryptographic fingerprint of that archive, generated at the moment of capture, so that anyone can verify nothing has changed. A timestamp from a certified service, so the _when_ is established by something other than your say-so.
 
-The format that does all of this is a [WARC](https://iipc.github.io/warc-specifications/) — a web archive, the same format used by national libraries and the Internet Archive. Not a JPEG. Not a PDF. A WARC captures what was there: the page's full text, images, the DOM structure, HTTP headers.
+The format that does all of this is a [WACZ](https://specs.webrecorder.net/wacz/latest/) — a web archive built on WARC, the same underlying technology used by national libraries and the Internet Archive. Not a JPEG. Not a PDF. A WACZ captures what was there: the page's full text, images, the DOM structure, HTTP headers.
 
-Where a screenshot is but a memory, a signed WARC is a witness statement.
+Where a screenshot is but a memory, a signed WACZ is a witness statement.
 
 ---
 
@@ -53,6 +53,6 @@ The provenance of your sources is part of the story. Not in an academic, footnot
 
 None of this requires exotic tooling anymore. The pieces exist.
 
-A browser extension that captures a full WARC of the page you're looking at, including content behind logins and paywalls. Cryptographic signing via [C2PA](https://c2pa.org) — the same standard now being built into cameras by Sony and Nikon, and adopted by AFP, the BBC, and others. A certified timestamp tied to the capture. All of it stored somewhere your newsroom controls, searchable, replayable.
+A browser extension that captures a full WACZ of the page you're looking at, including content behind logins and paywalls. Cryptographic signing via [C2PA](https://c2pa.org) — the same standard now being built into cameras by Sony and Nikon, and adopted by AFP, the BBC, and others. A certified timestamp tied to the capture. All of it stored somewhere your newsroom controls, searchable, replayable.
 
 This is what [evidx](https://evidx.de) is built to do — and why we've been building it for newsrooms rather than as a general consumer product. The threat model is specific: you're preserving sources for stories that may be challenged, by subjects who are motivated and resourced. The tool needs to match that reality.y.
