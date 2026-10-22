@@ -39,7 +39,7 @@
         </p>
         <div class="mt-8 flex flex-col gap-4 md:flex-row md:flex-wrap">
           <a
-            href="https://app.cal.com/basilesimon/30min"
+            href="https://cal.com/basilesimon/lets-talk"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-sage-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-sage-600 md:w-auto"
