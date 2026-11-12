@@ -91,4 +91,4 @@ Anyone with that link can open the capture and inspect it, rather than take your
 
 This is the capture from the screenshots above, published as a capsule. Open it, replay the post, and check the record.
 
-**[Inspect the capsule →](https://public.evidx.de/bzkqravxq2gpgadj8s5asmexx3)**
+**[Inspect the capsule →](https://public.evidx.de/41rry9q7p6js7934wbjnga6ymb)**
