@@ -1,7 +1,7 @@
 <script lang="ts">
-	import mizLogo from '$lib/assets/miz-logo_v0_schrift_unten_GRAU-ROT.png';
-	import prototypeFundLogo from '$lib/assets/Prototype_Fund_Logo_2025.svg';
-	import { useTranslations } from '$lib/i18n';
+	import mizLogo from '#lib/assets/miz-logo_v0_schrift_unten_GRAU-ROT.png';
+	import prototypeFundLogo from '#lib/assets/Prototype_Fund_Logo_2025.svg';
+	import { useTranslations } from '#lib/i18n/index.ts';
 
 	const t = useTranslations();
 

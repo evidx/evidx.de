@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { PUBLIC_MAIL_ADDRESS, PUBLIC_PRODUCT_NAME } from "$env/static/public";
-  import { useTranslations } from "$lib/i18n";
-  import Logo from "$lib/components/Logo.svelte";
+  import { PUBLIC_MAIL_ADDRESS, PUBLIC_PRODUCT_NAME } from "$app/env/public";
+  import { useTranslations } from "#lib/i18n/index.ts";
+  import Logo from "#lib/components/Logo.svelte";
 
   const t = useTranslations();
 </script>

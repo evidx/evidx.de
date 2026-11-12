@@ -1,4 +1,4 @@
-import { getTopLevelPage } from '$lib/content';
+import { getTopLevelPage } from '#lib/content.ts';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = () => {

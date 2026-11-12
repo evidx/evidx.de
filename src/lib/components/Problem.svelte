@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { useTranslations } from "$lib/i18n";
+  import { useTranslations } from "#lib/i18n/index.ts";
 
   const t = useTranslations();
 </script>

@@ -1,4 +1,4 @@
-import { listPages } from "$lib/content";
+import { listPages } from "#lib/content.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = () => {

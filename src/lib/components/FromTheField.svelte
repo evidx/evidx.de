@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { ContentMeta } from "$lib/content";
-  import { useTranslations } from "$lib/i18n";
+  import type { ContentMeta } from "#lib/content.ts";
+  import { useTranslations } from "#lib/i18n/index.ts";
 
   const t = useTranslations();
 

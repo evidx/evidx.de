@@ -1,4 +1,4 @@
-import { PUBLIC_PRODUCT_NAME } from '$env/static/public';
+import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
 
 /**
  * Canonical production origin — used to build absolute canonical and

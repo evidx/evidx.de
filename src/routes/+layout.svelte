@@ -1,9 +1,9 @@
 <script lang="ts">
 	import '../app.css';
-	import Favicon from '$lib/assets/favicon.svg';
+	import Favicon from '#lib/assets/favicon.svg';
 	import { page } from '$app/state';
-	import { PUBLIC_PRODUCT_NAME } from '$env/static/public';
-	import { useTranslations } from '$lib/i18n';
+	import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
+	import { useTranslations } from '#lib/i18n/index.ts';
 	import {
 		SITE_URL,
 		absoluteUrl,
@@ -12,9 +12,9 @@
 		breadcrumbJsonLd,
 		jsonLdScriptTag,
 		type Seo
-	} from '$lib/seo';
-	import Header from '$lib/components/Header.svelte';
-	import Footer from '$lib/components/Footer.svelte';
+	} from '#lib/seo.ts';
+	import Header from '#lib/components/Header.svelte';
+	import Footer from '#lib/components/Footer.svelte';
 
 	let { children } = $props();
 

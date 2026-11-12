@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { useTranslations } from "$lib/i18n";
-  import IconCamera from "$lib/icons/IconCamera.svelte";
-  import IconShield from "$lib/icons/IconShield.svelte";
-  import IconSliders from "$lib/icons/IconSliders.svelte";
+  import { useTranslations } from "#lib/i18n/index.ts";
+  import IconCamera from "#lib/icons/IconCamera.svelte";
+  import IconShield from "#lib/icons/IconShield.svelte";
+  import IconSliders from "#lib/icons/IconSliders.svelte";
 
   const groupIcons = [IconCamera, IconShield, IconSliders];
 

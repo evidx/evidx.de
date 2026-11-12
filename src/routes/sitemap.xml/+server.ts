@@ -1,4 +1,4 @@
-import { listPages } from '$lib/content';
+import { listPages } from '#lib/content.ts';
 import type { RequestHandler } from './$types';
 
 // Static, indexable routes. News posts are appended dynamically below.

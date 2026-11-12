@@ -1,4 +1,4 @@
-import { listPages, getSectionMeta } from '$lib/content';
+import { listPages, getSectionMeta } from '#lib/content.ts';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = () => {

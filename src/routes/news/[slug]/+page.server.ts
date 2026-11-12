@@ -1,6 +1,6 @@
 import { redirect } from '@sveltejs/kit';
-import { getPage } from '$lib/content';
-import { SITE_URL } from '$lib/seo';
+import { getPage } from '#lib/content.ts';
+import { SITE_URL } from '#lib/seo.ts';
 import type { PageServerLoad } from './$types';
 
 // Old slugs that moved — permanent redirects to preserve inbound links.
@@ -31,11 +31,10 @@ export const load: PageServerLoad = ({ params }) => {
 			description: post.description,
 			type: 'article' as const,
 			publishedTime: post.date,
+			modifiedTime: post.updated,
 			author: post.author,
 			lang: post.lang,
 			alternates
-			modifiedTime: post.updated,
-			author: post.author
 		}
 	};
 };

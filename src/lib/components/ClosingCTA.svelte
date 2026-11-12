@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { PUBLIC_MAIL_ADDRESS } from "$env/static/public";
-  import { useTranslations } from "$lib/i18n";
+  import { PUBLIC_MAIL_ADDRESS } from "$app/env/public";
+  import { useTranslations } from "#lib/i18n/index.ts";
 
   const t = useTranslations();
 </script>
