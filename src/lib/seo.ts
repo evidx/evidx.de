@@ -13,6 +13,7 @@ export type Seo = {
 	type?: 'website' | 'article';
 	image?: string;
 	publishedTime?: string;
+	modifiedTime?: string;
 	author?: string;
 	noindex?: boolean;
 };
@@ -29,7 +30,7 @@ export function articleJsonLd(seo: Seo, canonicalUrl: string, imageUrl: string) 
 		headline: seo.title,
 		description: seo.description,
 		datePublished: seo.publishedTime,
-		dateModified: seo.publishedTime,
+		dateModified: seo.modifiedTime ?? seo.publishedTime,
 		author: seo.author ? { '@type': 'Person', name: seo.author } : undefined,
 		image: imageUrl,
 		mainEntityOfPage: canonicalUrl,

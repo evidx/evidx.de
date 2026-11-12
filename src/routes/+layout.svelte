@@ -62,6 +62,9 @@
 	{#if ogType === 'article' && seo.publishedTime}
 		<meta property="article:published_time" content={seo.publishedTime} />
 	{/if}
+	{#if ogType === 'article' && seo.modifiedTime}
+		<meta property="article:modified_time" content={seo.modifiedTime} />
+	{/if}
 	{#if ogType === 'article' && seo.author}
 		<meta property="article:author" content={seo.author} />
 	{/if}

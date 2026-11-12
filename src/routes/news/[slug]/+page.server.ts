@@ -10,6 +10,7 @@ export const load: PageServerLoad = ({ params }) => {
 			description: post.description,
 			type: 'article' as const,
 			publishedTime: post.date,
+			modifiedTime: post.updated,
 			author: post.author
 		}
 	};

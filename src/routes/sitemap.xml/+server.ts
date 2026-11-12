@@ -19,7 +19,7 @@ export const GET: RequestHandler = ({ url }) => {
 		...staticPaths.map((path) => ({ loc: `${origin}${path}` })),
 		...listPages('news').map((post) => ({
 			loc: `${origin}/news/${post.slug}`,
-			lastmod: post.date
+			lastmod: post.updated ?? post.date
 		}))
 	];
 
