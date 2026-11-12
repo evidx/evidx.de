@@ -15,6 +15,8 @@ export type ContentMeta = {
 	updated?: string;
 	author?: string;
 	tags?: string[];
+	/** Root-relative path to an Open Graph image for this page. */
+	image?: string;
 	slug: string;
 };
 
@@ -40,6 +42,7 @@ function parse(raw: string, slug: string): ContentPage {
 		updated: data.updated ? new Date(data.updated).toISOString().split('T')[0] : undefined,
 		author: data.author,
 		tags: data.tags,
+		image: data.image,
 		slug,
 		html: marked.parse(content, { async: false }) as string
 	};
