@@ -51,9 +51,13 @@
 	<title>{title}</title>
 	<meta name="description" content={description} />
 	<link rel="canonical" href={canonical} />
+	{#each seo.alternates ?? [] as alt}
+		<link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+	{/each}
 
 	<!-- Open Graph -->
 	<meta property="og:type" content={ogType} />
+	<meta property="og:locale" content={seo.lang === 'de' ? 'de_DE' : 'en_US'} />
 	<meta property="og:site_name" content={PUBLIC_PRODUCT_NAME} />
 	<meta property="og:url" content={canonical} />
 	<meta property="og:title" content={title} />

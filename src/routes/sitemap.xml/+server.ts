@@ -10,26 +10,45 @@ const staticPaths = [
 	'/privacy'
 ];
 
-type Entry = { loc: string; lastmod?: string };
+type Alternate = { hreflang: string; href: string };
+type Entry = { loc: string; lastmod?: string; alternates?: Alternate[] };
 
 export const GET: RequestHandler = ({ url }) => {
 	const origin = url.origin;
 
+	const posts = listPages('news');
+	const bySlug = new Map(posts.map((p) => [p.slug, p]));
+
 	const entries: Entry[] = [
 		...staticPaths.map((path) => ({ loc: `${origin}${path}` })),
-		...listPages('news').map((post) => ({
-			loc: `${origin}/news/${post.slug}`,
-			lastmod: post.updated ?? post.date
-		}))
+		...posts.map((post) => {
+			const entry: Entry = {
+				loc: `${origin}/news/${post.slug}`,
+				lastmod: post.date
+			};
+			// hreflang alternates for translated posts; x-default points at English.
+			const other = post.translation ? bySlug.get(post.translation) : undefined;
+			if (other) {
+				const self = { hreflang: post.lang ?? 'en', href: entry.loc };
+				const pair = { hreflang: other.lang ?? 'en', href: `${origin}/news/${other.slug}` };
+				const en = [self, pair].find((a) => a.hreflang === 'en') ?? self;
+				entry.alternates = [self, pair, { hreflang: 'x-default', href: en.href }];
+			}
+			return entry;
+		})
 	];
 
 	const body = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entries
-	.map(
-		({ loc, lastmod }) =>
-			`	<url>\n		<loc>${loc}</loc>${lastmod ? `\n		<lastmod>${lastmod}</lastmod>` : ''}\n	</url>`
-	)
+	.map(({ loc, lastmod, alternates }) => {
+		const lines = [`		<loc>${loc}</loc>`];
+		if (lastmod) lines.push(`		<lastmod>${lastmod}</lastmod>`);
+		for (const alt of alternates ?? []) {
+			lines.push(`		<xhtml:link rel="alternate" hreflang="${alt.hreflang}" href="${alt.href}"/>`);
+		}
+		return `	<url>\n${lines.join('\n')}\n	</url>`;
+	})
 	.join('\n')}
 </urlset>`;
 
