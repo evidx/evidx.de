@@ -94,6 +94,7 @@ export type TranslationSchema = {
     timestampVerified: string;
     chainIntact: string;
     verifiableByAnyone: string;
+    guideLink: string;
   };
 
   features: {

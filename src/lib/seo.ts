@@ -13,6 +13,7 @@ export type Seo = {
 	type?: 'website' | 'article';
 	image?: string;
 	publishedTime?: string;
+	modifiedTime?: string;
 	author?: string;
 	noindex?: boolean;
 	/** BCP 47 language of the page content; defaults to the site language (en). */
@@ -34,7 +35,7 @@ export function articleJsonLd(seo: Seo, canonicalUrl: string, imageUrl: string) 
 		description: seo.description,
 		inLanguage: seo.lang ?? 'en',
 		datePublished: seo.publishedTime,
-		dateModified: seo.publishedTime,
+		dateModified: seo.modifiedTime ?? seo.publishedTime,
 		author: seo.author ? { '@type': 'Person', name: seo.author } : undefined,
 		image: imageUrl,
 		mainEntityOfPage: canonicalUrl,

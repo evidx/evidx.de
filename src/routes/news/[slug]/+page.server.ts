@@ -34,6 +34,8 @@ export const load: PageServerLoad = ({ params }) => {
 			author: post.author,
 			lang: post.lang,
 			alternates
+			modifiedTime: post.updated,
+			author: post.author
 		}
 	};
 };

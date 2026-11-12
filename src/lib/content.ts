@@ -19,6 +19,7 @@ export type ContentMeta = {
 	title: string;
 	description?: string;
 	date?: string;
+	updated?: string;
 	author?: string;
 	tags?: string[];
 	/** BCP 47 language of the content; defaults to the site language (en). */
@@ -48,6 +49,7 @@ function parse(raw: string, slug: string): ContentPage {
 		title: data.title ?? '',
 		description: data.description,
 		date: data.date ? new Date(data.date).toISOString().split('T')[0] : undefined,
+		updated: data.updated ? new Date(data.updated).toISOString().split('T')[0] : undefined,
 		author: data.author,
 		tags: data.tags,
 		lang: data.lang,
@@ -80,6 +82,7 @@ export function listPages(section: string): ContentMeta[] {
 				title: data.title ?? slug,
 				description: data.description,
 				date: data.date ? new Date(data.date).toISOString().split('T')[0] : undefined,
+				updated: data.updated ? new Date(data.updated).toISOString().split('T')[0] : undefined,
 				author: data.author,
 				tags: data.tags,
 				lang: data.lang,
