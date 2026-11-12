@@ -1,5 +1,12 @@
 import matter from 'gray-matter';
-import { marked } from 'marked';
+import { Marked } from 'marked';
+import markedFootnote from 'marked-footnote';
+
+// One renderer per content language so the footnotes heading is localised.
+const renderers: Record<string, Marked> = {
+	en: new Marked().use(markedFootnote({ description: 'Footnotes' })),
+	de: new Marked().use(markedFootnote({ description: 'Fußnoten' }))
+};
 
 // Bundle all markdown files at build time via Vite — no fs needed at runtime.
 const modules = import.meta.glob('/src/content/**/*.md', {
@@ -17,6 +24,10 @@ export type ContentMeta = {
 	tags?: string[];
 	/** Root-relative path to an Open Graph image for this page. */
 	image?: string;
+	/** BCP 47 language of the content; defaults to the site language (en). */
+	lang?: string;
+	/** Slug of this page's translation in the same section, if one exists. */
+	translation?: string;
 	slug: string;
 };
 
@@ -35,6 +46,7 @@ function getRaw(contentPath: string): string {
 /** Parse raw markdown string into frontmatter + rendered HTML. */
 function parse(raw: string, slug: string): ContentPage {
 	const { data, content } = matter(raw);
+	const marked = renderers[data.lang] ?? renderers.en;
 	return {
 		title: data.title ?? '',
 		description: data.description,
@@ -43,6 +55,8 @@ function parse(raw: string, slug: string): ContentPage {
 		author: data.author,
 		tags: data.tags,
 		image: data.image,
+		lang: data.lang,
+		translation: data.translation,
 		slug,
 		html: marked.parse(content, { async: false }) as string
 	};
@@ -74,6 +88,8 @@ export function listPages(section: string): ContentMeta[] {
 				updated: data.updated ? new Date(data.updated).toISOString().split('T')[0] : undefined,
 				author: data.author,
 				tags: data.tags,
+				lang: data.lang,
+				translation: data.translation,
 				slug
 			};
 		})

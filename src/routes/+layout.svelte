@@ -1,9 +1,9 @@
 <script lang="ts">
 	import '../app.css';
-	import Favicon from '$lib/assets/favicon.svg';
+	import Favicon from '#lib/assets/favicon.svg';
 	import { page } from '$app/state';
-	import { PUBLIC_PRODUCT_NAME } from '$env/static/public';
-	import { useTranslations } from '$lib/i18n';
+	import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
+	import { useTranslations } from '#lib/i18n/index.ts';
 	import {
 		SITE_URL,
 		absoluteUrl,
@@ -12,9 +12,9 @@
 		breadcrumbJsonLd,
 		jsonLdScriptTag,
 		type Seo
-	} from '$lib/seo';
-	import Header from '$lib/components/Header.svelte';
-	import Footer from '$lib/components/Footer.svelte';
+	} from '#lib/seo.ts';
+	import Header from '#lib/components/Header.svelte';
+	import Footer from '#lib/components/Footer.svelte';
 
 	let { children } = $props();
 
@@ -51,9 +51,13 @@
 	<title>{title}</title>
 	<meta name="description" content={description} />
 	<link rel="canonical" href={canonical} />
+	{#each seo.alternates ?? [] as alt}
+		<link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+	{/each}
 
 	<!-- Open Graph -->
 	<meta property="og:type" content={ogType} />
+	<meta property="og:locale" content={seo.lang === 'de' ? 'de_DE' : 'en_US'} />
 	<meta property="og:site_name" content={PUBLIC_PRODUCT_NAME} />
 	<meta property="og:url" content={canonical} />
 	<meta property="og:title" content={title} />

@@ -1,4 +1,4 @@
-import { PUBLIC_PRODUCT_NAME } from "$env/static/public";
+import { PUBLIC_PRODUCT_NAME } from "$app/env/public";
 
 import type { TranslationSchema } from "./types";
 export const en: TranslationSchema = {

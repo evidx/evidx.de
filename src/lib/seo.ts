@@ -1,4 +1,4 @@
-import { PUBLIC_PRODUCT_NAME } from '$env/static/public';
+import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
 
 /**
  * Canonical production origin — used to build absolute canonical and
@@ -16,6 +16,10 @@ export type Seo = {
 	modifiedTime?: string;
 	author?: string;
 	noindex?: boolean;
+	/** BCP 47 language of the page content; defaults to the site language (en). */
+	lang?: string;
+	/** hreflang alternates for translated pages, including self and x-default. */
+	alternates?: { hreflang: string; href: string }[];
 };
 
 /** Turn a root-relative path into an absolute URL; pass through absolute URLs. */
@@ -29,6 +33,7 @@ export function articleJsonLd(seo: Seo, canonicalUrl: string, imageUrl: string) 
 		'@type': 'BlogPosting',
 		headline: seo.title,
 		description: seo.description,
+		inLanguage: seo.lang ?? 'en',
 		datePublished: seo.publishedTime,
 		dateModified: seo.modifiedTime ?? seo.publishedTime,
 		author: seo.author ? { '@type': 'Person', name: seo.author } : undefined,

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Team from '$lib/components/Team.svelte';
+	import Team from '#lib/components/Team.svelte';
 	let { data } = $props();
 </script>
 

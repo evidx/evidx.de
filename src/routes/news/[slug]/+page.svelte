@@ -2,7 +2,7 @@
 	let { data } = $props();
 </script>
 
-<article class="pt-32 pb-20 md:pt-40">
+<article lang={data.lang ?? 'en'} class="pt-32 pb-20 md:pt-40">
 	<div class="mx-auto max-w-3xl px-6">
 		<a
 			href="/news"

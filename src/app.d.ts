@@ -1,6 +1,6 @@
 // See https://svelte.dev/docs/kit/types#app.d.ts
 // for information about these interfaces
-import type { Seo } from '$lib/seo';
+import type { Seo } from '#lib/seo.ts';
 
 declare global {
 	namespace App {
