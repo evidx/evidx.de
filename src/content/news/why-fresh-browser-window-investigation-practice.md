@@ -3,6 +3,7 @@ title: Every investigation should start with an empty browser
 description: A small ritual borrowed from the Berkeley Protocol — and what it really protects. A note on hygiene before evidence.
 author: Basile Simon
 date: 2026-05-07
+updated: 2026-11-12
 ---
 
 ![](/images/open-browser.png)
@@ -36,3 +37,7 @@ Provenance starts earlier than most people think – as early at the moment you 
 Both these practices — the empty browser, the captain's log — are pre-capture habits which happen before any of the cryptographic, chain-of-custody machinery I usually write about kicks in.
 
 Signed archives and certified timestamps are part of what makes a capture defensible after the fact. But they can only preserve the conditions you bring to the page: In other words, if you arrive at the page already contaminated — by your session, your assumptions, or even a vague sense of what you're hoping to find — no amount of downstream cryptography fixes that.
+
+---
+
+**Update Nov 2026:** We're working on alternative ways to trigger captures, outside of our main fresh browser workflow. We'll need to show these captures coming from outside our platform have a slightly different provenance... stay tuned!
