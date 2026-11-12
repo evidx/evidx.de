@@ -25,7 +25,7 @@ It is the same point as the byline: _**work you can stand behind is work that is
 
 But here is where honesty is required, and where most tools in this space go quiet. A byline is attribution you _choose_: you decide to put your name to a finished piece.
 
-A web capture is different. It preserves a great deal that nobody chose – for example the commenters under a post, their photos, and as a whole every bystander who happened to be on the page when you pressed the button. Preserve evidence faithfully and you also preserve personal data. A reporter archiving hate speech is, by definition, collecting data about people's politics, religion, identity. While it is the fidelity and this contextualisation that gives a capture its evidentiary weight is the very thing that sweeps in people who were never the subject of the story and certainly never agreed to be kept.
+A web capture is different. It preserves a great deal that nobody chose – for example the commenters under a post, their photos, and as a whole every bystander who happened to be on the page when you pressed the button. A capture here is a [WACZ file](/news/what-is-a-wacz-file), which records the page whole rather than as a picture. Preserve evidence faithfully and you also preserve personal data. A reporter archiving hate speech is, by definition, collecting data about people's politics, religion, identity. While it is the fidelity and this contextualisation that gives a capture its evidentiary weight is the very thing that sweeps in people who were never the subject of the story and certainly never agreed to be kept.
 
 There are two comfortable answers to this. Both only take us so far.
 

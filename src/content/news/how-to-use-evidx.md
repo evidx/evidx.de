@@ -5,7 +5,7 @@ author: The Evidx Team
 date: 2026-04-01
 ---
 
-evidx captures web pages as signed, tamper-evident [WACZ](https://specs.webrecorder.net/wacz/latest/) archives — not screenshots — so the chain of custody starts the moment you hit capture, not after an editor or a court asks you to prove it. This guide walks through the full workflow: capturing a page, organizing it into Collections your team can access, and annotating it to build the record around what you found. For why that distinction matters, see [Your screenshot won't survive a legal challenge](/news/beyond-screenshots).
+evidx captures web pages as signed, tamper-evident [WACZ](/news/what-is-a-wacz-file) archives — not screenshots — so the chain of custody starts the moment you hit capture, not after an editor or a court asks you to prove it. This guide walks through the full workflow: capturing a page, organizing it into Collections your team can access, and annotating it to build the record around what you found. For why that distinction matters, see [Your screenshot won't survive a legal challenge](/news/beyond-screenshots).
 
 ## 1. How to capture
 
