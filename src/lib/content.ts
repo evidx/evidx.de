@@ -22,6 +22,8 @@ export type ContentMeta = {
 	updated?: string;
 	author?: string;
 	tags?: string[];
+	/** Root-relative path to an Open Graph image for this page. */
+	image?: string;
 	/** BCP 47 language of the content; defaults to the site language (en). */
 	lang?: string;
 	/** Slug of this page's translation in the same section, if one exists. */
@@ -52,6 +54,7 @@ function parse(raw: string, slug: string): ContentPage {
 		updated: data.updated ? new Date(data.updated).toISOString().split('T')[0] : undefined,
 		author: data.author,
 		tags: data.tags,
+		image: data.image,
 		lang: data.lang,
 		translation: data.translation,
 		slug,

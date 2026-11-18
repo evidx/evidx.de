@@ -36,7 +36,7 @@ Provenance starts earlier than most people think – as early at the moment you 
 
 Both these practices — the empty browser, the captain's log — are pre-capture habits which happen before any of the cryptographic, chain-of-custody machinery I usually write about kicks in.
 
-Signed archives and certified timestamps are part of what makes a capture defensible after the fact. But they can only preserve the conditions you bring to the page: In other words, if you arrive at the page already contaminated — by your session, your assumptions, or even a vague sense of what you're hoping to find — no amount of downstream cryptography fixes that.
+Signed archives (in practice, [WACZ files](/news/what-is-a-wacz-file)) and certified timestamps are part of what makes a capture defensible after the fact. But they can only preserve the conditions you bring to the page: In other words, if you arrive at the page already contaminated — by your session, your assumptions, or even a vague sense of what you're hoping to find — no amount of downstream cryptography fixes that.
 
 ---
 

@@ -33,7 +33,7 @@ What makes the difference, in my experience, is whether the capture is _witnesse
 
 This means: a full archive of the page — its content, its assets, its structure — stored in a format that preserves everything. A cryptographic fingerprint of that archive, generated at the moment of capture, so that anyone can verify nothing has changed. A timestamp from a certified service, so the _when_ is established by something other than your say-so.
 
-The format that does all of this is a [WACZ](https://specs.webrecorder.net/wacz/latest/) — a web archive built on WARC, the same underlying technology used by national libraries and the Internet Archive. Not a JPEG. Not a PDF. A WACZ captures what was there: the page's full text, images, the DOM structure, HTTP headers.
+The format that does all of this is a [WACZ](/news/what-is-a-wacz-file) — a web archive built on WARC, the same underlying technology used by national libraries and the Internet Archive. Not a JPEG. Not a PDF. A WACZ captures what was there: the page's full text, images, the DOM structure, HTTP headers.
 
 Where a screenshot is but a memory, a signed WACZ is a witness statement.
 
