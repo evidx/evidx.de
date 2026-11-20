@@ -1,5 +1,5 @@
-import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
-import type { Byline, TeamMember } from '#lib/team.ts';
+import { PUBLIC_MAIL_ADDRESS, PUBLIC_PRODUCT_NAME } from '$app/env/public';
+import { listMembers, type Byline, type TeamMember } from '#lib/team.ts';
 
 /**
  * Canonical production origin — used to build absolute canonical and
@@ -66,11 +66,45 @@ export function organizationJsonLd() {
 		'@type': 'Organization',
 		'@id': ORGANIZATION_ID,
 		name: PUBLIC_PRODUCT_NAME,
-		url: SITE_URL,
+		url: `${SITE_URL}/`,
 		logo: `${SITE_URL}/images/logo.png`,
 		description:
 			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.',
+		email: PUBLIC_MAIL_ADDRESS,
+		founder: listMembers().map((member) => ({
+			'@type': 'Person',
+			'@id': `${SITE_URL}/team/${member.slug}#person`,
+			name: member.name,
+			url: `${SITE_URL}/team/${member.slug}`
+		})),
+		// The legal entity behind evidx, as named in the imprint.
+		parentOrganization: {
+			'@type': 'Organization',
+			name: 'DOT STUDIO GmbH',
+			url: 'https://www.dot.studio/',
+			vatID: 'DE366365261',
+			address: {
+				'@type': 'PostalAddress',
+				streetAddress: 'Prinzenstraße 85F',
+				postalCode: '10696',
+				addressLocality: 'Berlin',
+				addressCountry: 'DE'
+			}
+		},
 		sameAs: ['https://www.linkedin.com/company/evidx']
+	};
+}
+
+/** Build schema.org WebSite JSON-LD; Google reads the site name from this on the homepage. */
+export function websiteJsonLd() {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'WebSite',
+		'@id': `${SITE_URL}/#website`,
+		name: PUBLIC_PRODUCT_NAME,
+		url: `${SITE_URL}/`,
+		inLanguage: 'en',
+		publisher: { '@id': ORGANIZATION_ID }
 	};
 }
 
