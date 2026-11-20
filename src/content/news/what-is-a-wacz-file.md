@@ -16,7 +16,7 @@ It's pronounced "wac" (like "mac") – "zee". We've used that word a lot recentl
 
 Saving a page as a PDF or a screenshot gives you a snapshot of it. Grabbing the code for it (the HTML) gives you a skeleton with the images and styles left behind, still pointing at a server that may no longer answer.
 
-A "proper" web archive does even better : it records the conversation between your browser and the website and grabs very request / response, the headers, the HTML, the images, the scripts – everything. Later, a viewer can replay that conversation and rebuild the page, links and all, without going back to the live site.
+A "proper" web archive does even better: it records the conversation between your browser and the website and grabs every request and response, the headers, the HTML, the images, the scripts – everything. Later, a viewer can replay that conversation and rebuild the page, links and all, without going back to the live site.
 
 That fidelity is what makes it evidence-grade. I wrote about [why screenshots fall short](/news/beyond-screenshots); a web archive is the answer to that problem.
 

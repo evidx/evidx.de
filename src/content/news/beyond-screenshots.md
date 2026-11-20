@@ -55,4 +55,4 @@ None of this requires exotic tooling anymore. The pieces exist.
 
 A browser extension that captures a full WACZ of the page you're looking at, including content behind logins and paywalls. Cryptographic signing via [C2PA](https://c2pa.org) — the same standard now being built into cameras by Sony and Nikon, and adopted by AFP, the BBC, and others. A certified timestamp tied to the capture. All of it stored somewhere your newsroom controls, searchable, replayable.
 
-This is what [evidx](/) is built to do — and why we've been building it for newsrooms rather than as a general consumer product. The threat model is specific: you're preserving sources for stories that may be challenged, by subjects who are motivated and resourced. The tool needs to match that reality.y.
+This is what [evidx](/) is built to do — and why we've been building it for newsrooms rather than as a general consumer product. The threat model is specific: you're preserving sources for stories that may be challenged, by subjects who are motivated and resourced. The tool needs to match that reality.
