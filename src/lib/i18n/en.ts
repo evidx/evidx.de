@@ -270,6 +270,12 @@ export const en: TranslationSchema = {
     backToNews: "Back to News",
   },
 
+  partnersPage: {
+    title: "Partners",
+    metaDescription: `${PUBLIC_PRODUCT_NAME} is supported by MIZ Babelsberg and the Prototype Fund, with funding from the German Federal Ministry of Education and Research.`,
+    intro: "The organisations that have funded and supported our work.",
+  },
+
   contactPage: {
     title: "Contact",
     metaDescription: `Talk to the ${PUBLIC_PRODUCT_NAME} team about preserving web evidence in your newsroom. Book a 30-minute call and demo, or write to us.`,

@@ -1,22 +1,8 @@
 <script lang="ts">
-	import mizLogo from '#lib/assets/miz-logo_v0_schrift_unten_GRAU-ROT.png';
-	import prototypeFundLogo from '#lib/assets/Prototype_Fund_Logo_2025.svg';
+	import { partners } from '#lib/partners.ts';
 	import { useTranslations } from '#lib/i18n/index.ts';
 
 	const t = useTranslations();
-
-	const partners = [
-		{
-			name: 'MIZ Babelsberg',
-			url: 'https://www.miz-babelsberg.de',
-			logo: mizLogo,
-		},
-		{
-			name: 'Prototype Fund',
-			url: 'https://prototypefund.de',
-			logo: prototypeFundLogo,
-		},
-	];
 </script>
 
 <section id="partners" class="border-t border-sand-200 bg-sand-50 py-16">

@@ -54,7 +54,7 @@
         >{t.header.about}</a
       >
       <a
-        href="/#partners"
+        href="/partners"
         class="text-sm font-medium text-stone-600 transition-colors hover:text-stone-900"
         >{t.header.partners}</a
       >
@@ -123,7 +123,7 @@
           onclick={() => (mobileMenuOpen = false)}>{t.header.about}</a
         >
         <a
-          href="/#partners"
+          href="/partners"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.partners}</a
         >

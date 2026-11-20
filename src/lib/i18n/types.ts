@@ -157,6 +157,12 @@ export type TranslationSchema = {
     backToNews: string;
   };
 
+  partnersPage: {
+    title: string;
+    metaDescription: string;
+    intro: string;
+  };
+
   contactPage: {
     title: string;
     metaDescription: string;

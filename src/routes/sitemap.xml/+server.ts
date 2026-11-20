@@ -8,6 +8,7 @@ const staticPaths = [
 	'/',
 	'/about',
 	'/news',
+	'/partners',
 	'/contact',
 	'/imprint',
 	'/privacy'
