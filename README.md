@@ -40,3 +40,8 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Adding a news post
+
+1. Add `src/content/news/<slug>.md` with at least `title`, `description` (160 characters max), `author` and `date` in its frontmatter. A file without a `title` is treated as a draft and stays unpublished.
+2. Run `pnpm og <slug>` to render its share image into `src/lib/assets/og/`, and commit the PNG. It needs a local Chrome; set `CHROME_PATH` if it is not in the default macOS location. Posts without a generated image fall back to `/og.png`, and an `image` in the frontmatter overrides both.
