@@ -1,9 +1,10 @@
 <script lang="ts">
   import { PUBLIC_MAIL_ADDRESS, PUBLIC_PRODUCT_NAME } from "$app/env/public";
-  import { useTranslations } from "#lib/i18n/index.ts";
+  import { page } from "$app/state";
+  import { useShellTranslations } from "#lib/i18n/index.ts";
   import Logo from "#lib/components/Logo.svelte";
 
-  const t = useTranslations();
+  const t = $derived(useShellTranslations(page.data.seo?.lang));
 </script>
 
 <footer class="border-t border-sand-200 bg-sand-100">

@@ -266,6 +266,10 @@ export const en: TranslationSchema = {
     madeInGermany: "Made in Germany",
   },
 
+  article: {
+    backToNews: "Back to News",
+  },
+
   imprintPage: {
     title: "Imprint",
     subtitle:

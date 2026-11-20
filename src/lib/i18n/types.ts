@@ -153,6 +153,10 @@ export type TranslationSchema = {
     madeInGermany: string;
   };
 
+  article: {
+    backToNews: string;
+  };
+
   imprintPage: {
     title: string;
     subtitle: string;
@@ -200,3 +204,10 @@ export type TranslationSchema = {
     lastUpdated: string;
   };
 };
+
+/**
+ * The site chrome around a page: header, footer and article navigation.
+ * Translated separately so non-English articles get a matching shell
+ * without translating the whole site.
+ */
+export type ShellTranslation = Pick<TranslationSchema, "header" | "footer" | "article">;
