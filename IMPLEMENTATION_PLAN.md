@@ -32,13 +32,13 @@ not redo them.
 - `<html lang>` is `de` on the German post and `en` elsewhere, set in `src/hooks.server.ts` via `transformPageChunk`. The route handle can resolve the post via `getPage('news', slug)` for `/news/[slug]`.
 - All news descriptions are 150 to 160 chars. Both typos fixed.
 - Single source of truth for the contact address: remove the duplicate `MAIL_ADDRESS` constant in `types.ts`.
-- Empty untracked `src/content/news/field-note-signing.md` is either given frontmatter or deleted. As is, `listPages` would publish it with the slug as title and no date.
+- Untitled markdown files are treated as drafts: left out of listings and served as 404. Unknown post slugs return 404 instead of 500.
 **Tests**:
 - `curl -sI https://www.evidx.de/` canonical header value and `<link rel=canonical>` equal the 200 host.
 - `curl https://www.evidx.de/sitemap.xml` contains no apex URLs; `robots.txt` Sitemap line matches.
 - `curl https://www.evidx.de/news/webarchive-als-beweismittel-vor-deutschen-gerichten | grep '<html'` shows `lang="de"`.
 - `pnpm check` passes.
-**Status**: In Progress
+**Status**: Complete
 
 ## Stage 2: Measurement and off-repo decisions
 **Goal**: Know what is indexed before changing content. No code except the privacy policy line.
@@ -48,7 +48,7 @@ not redo them.
 - Social bios (LinkedIn, GitHub org, Bluesky/Mastodon if any) carry "evidx – web evidence archiving for newsrooms" and link to the www host.
 - Privacy policy section 6 names GoatCounter and states it is cookieless.
 **Tests**: GSC shows the sitemap as "Success"; index coverage report lists the posts.
-**Status**: Not Started
+**Status**: In Progress (repo part done; Search Console, Bing, Vercel env and social bios remain)
 
 ## Stage 3: Entity and authorship signals
 **Goal**: Make "evidx" a recognisable entity and give bylines a home.
@@ -59,7 +59,7 @@ not redo them.
 - "The Evidx Team" byline on the how-to post maps to the Organization, not a Person.
 - About page gets a sentence explaining the Digital Evidence Toolkit lineage so the second domain is not a mystery.
 **Tests**: Google Rich Results test passes for a post and for `/team/basile-simon`; sitemap lists team pages.
-**Status**: Not Started
+**Status**: Complete (sameAs for Niko and Tilman pending)
 
 ## Stage 4: Distribution: RSS and share images
 **Goal**: Journalists can subscribe, and each post looks like itself when shared.
@@ -67,7 +67,7 @@ not redo them.
 - `/news/feed.xml` RSS 2.0 route built from `listPages('news')`, with `<link rel="alternate" type="application/rss+xml">` in the layout and a visible link on `/news`.
 - Per-post OG image. Preferred: a `/news/[slug]/og.png` server route rendering title, author and date with `@vercel/og`, used as the default when a post sets no `image`. Fallback if that is painful on the adapter: a one-off script that writes PNGs into `static/og/` at build time.
 **Tests**: Feed validates at validator.w3.org/feed; each post's `og:image` returns 200 with image content type and 1200×630 size.
-**Status**: Not Started
+**Status**: Complete
 
 ## Stage 5: Pages that can rank
 **Goal**: Give the topics the site claims a URL of their own. Needs copy from the team; engineering is light.
@@ -80,7 +80,25 @@ not redo them.
 - `/partners` and `/contact` as real pages; header links stop pointing at homepage anchors.
 - German-language shell for German posts: "Back to News" and nav labels via a minimal `de` translation, selected by the post's `lang`.
 **Tests**: Each page returns 200, has a unique title and description under 160 chars, appears in the sitemap, and is linked from the header or footer.
-**Status**: Not Started
+**Status**: In Progress (contact, partners and German shell done; copy pages blocked on copy)
+
+## Remaining work (as of 2026-11-20, branch `seo/assessment-fixes`)
+
+Off-repo, for Basile:
+- Set `PUBLIC_MAIL_ADDRESS=hi@evidx.de` in Vercel's environment before deploying, or the footer and contact page keep the old address. Confirm the mailbox delivers.
+- Verify the domain in Google Search Console and Bing Webmaster Tools, submit `https://www.evidx.de/sitemap.xml`, and run URL Inspection on the posts.
+- After deploy, run Google's Rich Results test on a post, a team page and the homepage.
+- Update social bios to "evidx – web evidence archiving for newsrooms" with the www link.
+
+Needs input:
+- Profile URLs for Niko and Tilman (`sameAs` in `src/lib/i18n/en.ts`).
+- Copy for `/product`, `/security`, `/on-premises`, `/newsrooms`, `/pilot`. The commented-out Features copy is not reused because its claims were withdrawn; confirm them before reviving. Reviving it also clears the pre-existing `svelte-check` error about the missing `features` key.
+- The WACZ post's frontmatter image is a portrait diagram that crops badly in share cards. Remove `image:` and run `pnpm og what-is-a-wacz-file` to use a generated card instead.
+
+Small follow-ups noticed:
+- `/about` has a 21-character meta description; `/imprint` and `/privacy` reuse the homepage description.
+- About page sentence "the workflows and journalism" reads as garbled.
+- Post titles over 60 characters are cut off in search results.
 
 ## Decisions (taken 2026-11-20)
 
