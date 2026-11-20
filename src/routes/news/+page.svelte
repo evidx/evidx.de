@@ -10,6 +10,16 @@
 		{#if data.meta.description}
 			<p class="mt-4 text-lg text-stone-500">{data.meta.description}</p>
 		{/if}
+		<a
+			href="/news/feed.xml"
+			data-sveltekit-reload
+			class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-sage-700 transition-colors hover:text-sage-900"
+		>
+			<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+				<path d="M4 11a9 9 0 0 1 9 9" /><path d="M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1" />
+			</svg>
+			Subscribe via RSS
+		</a>
 
 		<div class="mt-12 divide-y divide-stone-100">
 			{#each data.posts as post}

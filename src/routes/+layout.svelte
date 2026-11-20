@@ -57,6 +57,7 @@
 	<title>{title}</title>
 	<meta name="description" content={description} />
 	<link rel="canonical" href={canonical} />
+	<link rel="alternate" type="application/rss+xml" title="{PUBLIC_PRODUCT_NAME} — News and Research" href="{SITE_URL}/news/feed.xml" />
 	{#each seo.alternates ?? [] as alt}
 		<link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
 	{/each}
