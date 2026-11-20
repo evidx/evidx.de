@@ -191,6 +191,8 @@ export type TranslationSchema = {
     rightsList: string[];
     rightsNote: string;
     thirdPartyTitle: string;
+    analyticsTitle: string;
+    analyticsContent: string;
     lastUpdated: string;
   };
 };

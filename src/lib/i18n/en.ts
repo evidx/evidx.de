@@ -329,7 +329,10 @@ export const en: TranslationSchema = {
     rightsNote:
       "If you believe that the processing of your data violates data protection law, you have the right to lodge a complaint with a supervisory authority.",
     thirdPartyTitle: "6. Third-party services",
-    lastUpdated: "Last updated: February 2026",
+    analyticsTitle: "Web analytics (GoatCounter)",
+    analyticsContent:
+      "We use GoatCounter, operated by Martin Tournoij in Ireland, to count visits in aggregate. Its data is stored on servers of Hetzner Online GmbH in Germany and Finland. GoatCounter sets no cookies and does not store IP addresses, full User-Agent headers or any tracking identifier. To avoid counting one visit twice, it holds a random session identifier in memory for up to 8 hours. It records the page visited, the referring site, browser, operating system, screen size, language and approximate country derived from the IP address. The legal basis is Art. 6 (1) (f) GDPR: our legitimate interest in understanding which content is read, without identifying visitors.",
+    lastUpdated: "Last updated: November 2026",
   },
 
 };

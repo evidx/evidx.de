@@ -101,6 +101,18 @@
       </section>
 
       <section>
+        <h2
+          class="mb-3 text-xs font-bold tracking-widest text-stone-400 uppercase"
+        >
+          {t.privacyPage.thirdPartyTitle}
+        </h2>
+        <h3 class="mt-6 mb-2 font-semibold text-stone-800">
+          {t.privacyPage.analyticsTitle}
+        </h3>
+        <p>{t.privacyPage.analyticsContent}</p>
+      </section>
+
+      <section>
         <p class="text-xs text-stone-400">{t.privacyPage.lastUpdated}</p>
       </section>
     </div>
