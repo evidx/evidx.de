@@ -27,7 +27,7 @@ export const GET: RequestHandler = () => {
 		...posts.map((post) => {
 			const entry: Entry = {
 				loc: `${origin}/news/${post.slug}`,
-				lastmod: post.date
+				lastmod: post.updated ?? post.date
 			};
 			// hreflang alternates for translated posts; x-default points at English.
 			const other = post.translation ? bySlug.get(post.translation) : undefined;
