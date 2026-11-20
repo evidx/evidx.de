@@ -10,7 +10,7 @@ menu: "main"
 
 In 2021, [Basile Simon](https://basilesimon.fr) received an open-source software research grant — from the Prototype Fund, the German Federal Ministry for Education and Research (BMBF, grant number 01IS21S26) and the Open Knowledge Foundation — to build a solution to the legal and technical challenges he had encountered documenting civilian harm at Airwars. 
 
-While that prototype is today dormant, it inspired Basile's research for several years.
+That prototype, the [Digital Evidence Toolkit](https://digitalevidencetoolkit.org), is today dormant, but it inspired Basile's research for several years. evidx is the product that grew out of it.
 
 In 2024, Niko Para and Tilman Miraß joined to form the current team, with development led through [DOT • STUDIO](https://www.dot.studio/). Together they focus on lessons learned from participating in and supporting digital investigations, and the workflows and journalism.
 
