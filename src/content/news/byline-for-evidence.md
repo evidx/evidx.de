@@ -11,7 +11,7 @@ I've worked as an editor and a journalist, and let me let you in on a secret:  *
 
 I keep thinking about what that promise becomes when the story rests on online sources that can disappear. For thirteen years now, at [Airwars](https://airwars.org), through the [Digital Evidence Toolkit](https://digitalevidencetoolkit.org), and now at the [Starling Lab](https://www.starlinglab.org), the same question keeps returning in different clothes: not only _what_ did you find, but _who_ found it, _when_, and can anyone but you confirm it?
 
-**Chain of custody is how the byline extends to the evidence.** It carries the promise further down the chain: who captured this page, who handled it, who moved it into the investigation, and in what order. We've made that record a first-class part of [evidx](https://evidx.de) — not buried in a settings panel, but at the front of the work, where a byline belongs.
+**Chain of custody is how the byline extends to the evidence.** It carries the promise further down the chain: who captured this page, who handled it, who moved it into the investigation, and in what order. We've made that record a first-class part of [evidx](/) — not buried in a settings panel, but at the front of the work, where a byline belongs.
 
 Inside a team, it looks like this: a ledger of every action, each one named, timestamped, and cryptographically signed. 
 

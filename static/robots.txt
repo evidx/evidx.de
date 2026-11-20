@@ -2,4 +2,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://evidx.de/sitemap.xml
+Sitemap: https://www.evidx.de/sitemap.xml

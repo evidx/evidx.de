@@ -8,7 +8,7 @@ updated: 2026-11-12
 
 ![](/images/open-browser.png)
 
-Something I've been asked a few times recently by colleagues trying out [evidx](https://evidx.de) is _why does our workflow always begins by opening a fresh, empty browser window_? Without our morning tabs, our browsing history, and not logged in anywhere?
+Something I've been asked a few times recently by colleagues trying out [evidx](/) is _why does our workflow always begins by opening a fresh, empty browser window_? Without our morning tabs, our browsing history, and not logged in anywhere?
 
 It's one of those things that feels finicky – but it's about protecting the people doing the work.
 

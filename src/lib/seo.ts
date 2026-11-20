@@ -4,7 +4,7 @@ import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
  * Canonical production origin — used to build absolute canonical and
  * Open Graph URLs. Keep in sync with the `Sitemap:` host in static/robots.txt.
  */
-export const SITE_URL = 'https://evidx.de';
+export const SITE_URL = 'https://www.evidx.de';
 
 /** Per-page SEO, supplied by a route's `load` via `page.data.seo`. */
 export type Seo = {

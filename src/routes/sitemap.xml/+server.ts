@@ -1,4 +1,5 @@
 import { listPages } from '#lib/content.ts';
+import { SITE_URL } from '#lib/seo.ts';
 import type { RequestHandler } from './$types';
 
 // Static, indexable routes. News posts are appended dynamically below.
@@ -13,8 +14,10 @@ const staticPaths = [
 type Alternate = { hreflang: string; href: string };
 type Entry = { loc: string; lastmod?: string; alternates?: Alternate[] };
 
-export const GET: RequestHandler = ({ url }) => {
-	const origin = url.origin;
+// Always the canonical origin, never the request's: preview deployments and the
+// redirecting apex host must not leak into the sitemap.
+export const GET: RequestHandler = () => {
+	const origin = SITE_URL;
 
 	const posts = listPages('news');
 	const bySlug = new Map(posts.map((p) => [p.slug, p]));

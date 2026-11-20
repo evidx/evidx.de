@@ -11,7 +11,7 @@ Telegram is a widely-popular social messaging service, which focuses on supporti
 
 Content in channels is however subject to editing and deletion from admins and moderators. So here is how to preserve a single Telegram message, step by step, so that you can stand behind it later.
 
-I'll use a real post from [The Kyiv Independent](https://t.me/KyivIndependent_official)'s public channel, captured with [evidx](https://evidx.de).
+I'll use a real post from [The Kyiv Independent](https://t.me/KyivIndependent_official)'s public channel, captured with [evidx](/).
 
 ---
 

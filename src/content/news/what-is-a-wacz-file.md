@@ -96,14 +96,14 @@ You don't need an account or special software to look at one.
 - **Replay it in your browser.** Go to [ReplayWeb.page](https://replayweb.page), choose your `.wacz` file, and the page comes back as it was captured. The file is read in your browser, nothing is uploaded.
 - **Look inside it.** Rename `file.wacz` to `file.zip` and unzip it: you'll find the folders and JSON files described above.
 - **Validate it.** The command-line tool [py-wacz](https://github.com/webrecorder/py-wacz) can create and validate WACZ files.
-- **Open it in evidx.** Captures made with [evidx](https://evidx.de) replay in the app, alongside their audit log.
+- **Open it in evidx.** Captures made with [evidx](/) replay in the app, alongside their audit log.
 
 ---
 
 ## Where you'll meet WACZ files
 
 - **[Browsertrix](https://browsertrix.com)** and **[ArchiveWeb.page](https://archiveweb.page)**, from Webrecorder, are the tools that created the format and still define it. One crawls sites in the cloud, the other captures from your own browser.
-- **[evidx](https://evidx.de)** captures every page as a signed WACZ, adds a timestamp, and keeps a signed [chain-of-custody log](/news/byline-for-evidence) of everything that happens to it afterwards. Our [step-by-step guide](/news/how-to-use-evidx) shows the workflow.
+- **[evidx](/)** captures every page as a signed WACZ, adds a timestamp, and keeps a signed [chain-of-custody log](/news/byline-for-evidence) of everything that happens to it afterwards. Our [step-by-step guide](/news/how-to-use-evidx) shows the workflow.
 - **Libraries, archives and research groups** increasingly store web collections as WACZ because it's so easy to host and replay.
 
 ### More resources: 
