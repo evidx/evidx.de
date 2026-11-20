@@ -17,7 +17,15 @@
 		{#if data.date || data.author}
 			<div class="mb-4 flex flex-wrap items-center gap-3 text-sm text-stone-400">
 				{#if data.date}<time>{data.date}</time>{/if}
-				{#if data.author}<span>&middot; {data.author}</span>{/if}
+				{#if data.byline}
+					<span>&middot;
+						{#if data.byline.path}
+							<a href={data.byline.path} rel="author" class="underline decoration-stone-300 underline-offset-2 transition-colors hover:text-stone-600">{data.byline.name}</a>
+						{:else}
+							{data.byline.name}
+						{/if}
+					</span>
+				{/if}
 			</div>
 		{/if}
 

@@ -76,7 +76,7 @@
 		<meta property="article:modified_time" content={seo.modifiedTime} />
 	{/if}
 	{#if ogType === 'article' && seo.author}
-		<meta property="article:author" content={seo.author} />
+		<meta property="article:author" content={seo.author.path ? absoluteUrl(seo.author.path) : seo.author.name} />
 	{/if}
 
 	<!-- Twitter -->

@@ -1,5 +1,5 @@
 import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
-import type { TeamMember } from '#lib/team.ts';
+import type { Byline, TeamMember } from '#lib/team.ts';
 
 /**
  * Canonical production origin — used to build absolute canonical and
@@ -18,7 +18,7 @@ export type Seo = {
 	image?: string;
 	publishedTime?: string;
 	modifiedTime?: string;
-	author?: string;
+	author?: Byline;
 	noindex?: boolean;
 	/** BCP 47 language of the page content; defaults to the site language (en). */
 	lang?: string;
@@ -33,6 +33,12 @@ export function absoluteUrl(pathOrUrl: string): string {
 	return pathOrUrl.startsWith('http') ? pathOrUrl : `${SITE_URL}${pathOrUrl}`;
 }
 
+/** schema.org author for a byline: the organisation by @id, or a Person with a page if known. */
+function authorJsonLd(author: Byline) {
+	if (author.type === 'Organization') return { '@type': 'Organization', '@id': ORGANIZATION_ID, name: PUBLIC_PRODUCT_NAME };
+	return { '@type': 'Person', name: author.name, url: author.path ? absoluteUrl(author.path) : undefined };
+}
+
 export function articleJsonLd(seo: Seo, canonicalUrl: string, imageUrl: string) {
 	return {
 		'@context': 'https://schema.org',
@@ -42,7 +48,7 @@ export function articleJsonLd(seo: Seo, canonicalUrl: string, imageUrl: string) 
 		inLanguage: seo.lang ?? 'en',
 		datePublished: seo.publishedTime,
 		dateModified: seo.modifiedTime ?? seo.publishedTime,
-		author: seo.author ? { '@type': 'Person', name: seo.author } : undefined,
+		author: seo.author ? authorJsonLd(seo.author) : undefined,
 		image: imageUrl,
 		mainEntityOfPage: canonicalUrl,
 		publisher: {

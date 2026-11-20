@@ -1,6 +1,7 @@
 import { error, redirect } from '@sveltejs/kit';
 import { ContentNotFoundError, getPage, type ContentPage } from '#lib/content.ts';
 import { SITE_URL } from '#lib/seo.ts';
+import { resolveByline } from '#lib/team.ts';
 import type { PageServerLoad } from './$types';
 
 // Old slugs that moved — permanent redirects to preserve inbound links.
@@ -31,8 +32,11 @@ export const load: PageServerLoad = ({ params, locals }) => {
 		alternates = [self, pair, { hreflang: 'x-default', href: en.href }];
 	}
 
+	const byline = resolveByline(post.author);
+
 	return {
 		...post,
+		byline,
 		seo: {
 			title: post.title,
 			description: post.description,
@@ -40,7 +44,7 @@ export const load: PageServerLoad = ({ params, locals }) => {
 			image: post.image,
 			publishedTime: post.date,
 			modifiedTime: post.updated,
-			author: post.author,
+			author: byline,
 			lang: post.lang,
 			alternates
 		}

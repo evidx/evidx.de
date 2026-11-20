@@ -1,7 +1,7 @@
 ---
 title: "How to use evidx: capture, organize, and annotate"
 description: A step-by-step guide to capturing tamper-evident web archives, organizing them into Collections, and annotating captures as evidence in evidx.
-author: The Evidx Team
+author: The evidx team
 date: 2026-04-01
 ---
 
