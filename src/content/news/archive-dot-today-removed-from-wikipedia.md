@@ -1,6 +1,6 @@
 ---
 title: "An archive that rewrites history: what the Archive.today ban means for your sources"
-description: Nearly 700,000 citations removed after an archiving service was caught tampering with its own captures. Here's what it means for reporters who rely on third-party archives as evidence.
+description: Nearly 700,000 citations removed after an archiving service was caught tampering with its captures. What it means for reporters relying on third-party archives.
 author: Basile Simon
 date: 2026-03-18
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Web Archives in German Courts: A Legal Framework"
-description: "How German courts weigh web archives as evidence: § 371a ZPO, qualified electronic signatures, the Wayback Machine in case law, and the five-tier hierarchy from notarised captures to screenshots."
+description: "How German courts weigh web archives: § 371a ZPO, qualified electronic signatures, Wayback Machine case law, and the evidence hierarchy down to screenshots."
 author: Basile Simon
 date: 2026-07-24
 lang: en

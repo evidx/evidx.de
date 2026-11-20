@@ -1,6 +1,6 @@
 ---
 title: Your screenshot won't survive a legal challenge. Here's what will
-description: Chain of custody isn't just for courts. When a reader asks "how do I know you saw this?" — here's what journalists and newsrooms need to know about web archiving and chain of custody.
+description: Chain of custody isn't just for courts. When a reader asks "how do I know you saw this?" — here's what newsrooms need to know about web archiving.
 author: Basile Simon
 date: 2026-04-13
 ---

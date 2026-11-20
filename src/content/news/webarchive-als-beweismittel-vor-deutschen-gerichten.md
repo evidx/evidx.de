@@ -1,6 +1,6 @@
 ---
 title: "Webarchive als Beweismittel vor deutschen Gerichten: Der rechtliche Rahmen"
-description: "Wie deutsche Gerichte Webarchive als Beweismittel bewerten: § 371a ZPO, qualifizierte elektronische Signaturen, die Wayback Machine in der Rechtsprechung und die fünfstufige Hierarchie von der notariellen Beglaubigung bis zum Screenshot."
+description: "Wie deutsche Gerichte Webarchive bewerten: § 371a ZPO, qualifizierte elektronische Signaturen, die Wayback Machine und die Beweishierarchie bis zum Screenshot."
 author: Basile Simon
 date: 2026-07-24
 lang: de

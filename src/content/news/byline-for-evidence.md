@@ -1,6 +1,6 @@
 ---
 title: A byline for the evidence
-description: Journalism has always run on attribution — who saw it, who stands behind it. Chain of custody is the byline extended to your sources. And it forces an honest reckoning with what a faithful record actually contains.
+description: Journalism has always run on attribution — who saw it, who stands behind it. Chain of custody is the byline extended to your sources.
 author: Basile Simon
 date: 2026-06-29
 ---
