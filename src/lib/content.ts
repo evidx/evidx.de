@@ -35,11 +35,21 @@ export type ContentPage = ContentMeta & {
 	html: string;
 };
 
+/** Thrown when a content file does not exist or is an unfinished draft. */
+export class ContentNotFoundError extends Error {}
+
+/**
+ * A file is published once its frontmatter has a title. Empty or untitled
+ * files are drafts: left out of listings and served as 404.
+ */
+function isPublished(raw: string | undefined): raw is string {
+	return !!raw && !!matter(raw).data.title;
+}
+
 /** Resolve a content path key from the glob map. */
 function getRaw(contentPath: string): string {
-	const key = `/src/content/${contentPath}`;
-	const raw = modules[key];
-	if (!raw) throw new Error(`Content not found: ${contentPath}`);
+	const raw = modules[`/src/content/${contentPath}`];
+	if (!isPublished(raw)) throw new ContentNotFoundError(`Content not found: ${contentPath}`);
 	return raw;
 }
 
@@ -77,12 +87,12 @@ export function listPages(section: string): ContentMeta[] {
 	const prefix = `/src/content/${section}/`;
 
 	return Object.entries(modules)
-		.filter(([key]) => key.startsWith(prefix) && !key.endsWith('/_index.md'))
+		.filter(([key, raw]) => key.startsWith(prefix) && !key.endsWith('/_index.md') && isPublished(raw))
 		.map(([key, raw]) => {
 			const slug = key.replace(prefix, '').replace(/\.md$/, '');
 			const { data } = matter(raw);
 			return {
-				title: data.title ?? slug,
+				title: data.title,
 				description: data.description,
 				date: data.date ? new Date(data.date).toISOString().split('T')[0] : undefined,
 				updated: data.updated ? new Date(data.updated).toISOString().split('T')[0] : undefined,

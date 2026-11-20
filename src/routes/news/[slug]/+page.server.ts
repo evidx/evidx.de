@@ -1,5 +1,5 @@
-import { redirect } from '@sveltejs/kit';
-import { getPage } from '#lib/content.ts';
+import { error, redirect } from '@sveltejs/kit';
+import { ContentNotFoundError, getPage, type ContentPage } from '#lib/content.ts';
 import { SITE_URL } from '#lib/seo.ts';
 import type { PageServerLoad } from './$types';
 
@@ -12,7 +12,13 @@ export const load: PageServerLoad = ({ params, locals }) => {
 	const target = redirects[params.slug];
 	if (target) redirect(301, `/news/${target}`);
 
-	const post = getPage('news', params.slug);
+	let post: ContentPage;
+	try {
+		post = getPage('news', params.slug);
+	} catch (e) {
+		if (e instanceof ContentNotFoundError) error(404, 'Not found');
+		throw e;
+	}
 	locals.lang = post.lang;
 
 	// hreflang alternates when a translation exists; x-default points at English.
