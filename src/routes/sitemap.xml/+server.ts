@@ -1,5 +1,6 @@
 import { listPages } from '#lib/content.ts';
 import { SITE_URL } from '#lib/seo.ts';
+import { listMembers } from '#lib/team.ts';
 import type { RequestHandler } from './$types';
 
 // Static, indexable routes. News posts are appended dynamically below.
@@ -24,6 +25,7 @@ export const GET: RequestHandler = () => {
 
 	const entries: Entry[] = [
 		...staticPaths.map((path) => ({ loc: `${origin}${path}` })),
+		...listMembers().map((member) => ({ loc: `${origin}/team/${member.slug}` })),
 		...posts.map((post) => {
 			const entry: Entry = {
 				loc: `${origin}/news/${post.slug}`,

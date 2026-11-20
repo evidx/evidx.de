@@ -46,7 +46,8 @@
 	const jsonLdBlocks = $derived([
 		organizationJsonLd(),
 		...(ogType === 'article' ? [articleJsonLd(seo, canonical, ogImage)] : []),
-		...(breadcrumbs.length ? [breadcrumbJsonLd(breadcrumbs)] : [])
+		...(breadcrumbs.length ? [breadcrumbJsonLd(breadcrumbs)] : []),
+		...(seo.jsonLd ?? [])
 	]);
 </script>
 

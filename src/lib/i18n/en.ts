@@ -199,22 +199,28 @@ export const en: TranslationSchema = {
     foundersHeadline: "Founders",
     members: [
       {
+        slug: "basile-simon",
         name: "Basile Simon",
         role: "",
         bio: "Basile is a researcher working at the intersection of engineering, law, and journalism. He co-founded Airwars in 2014 and has designed archiving and verification workflows ever since.",
         photo: "/team/basile.png",
+        sameAs: ["https://basilesimon.fr"],
       },
       {
+        slug: "niko-para",
         name: "Niko Para",
         role: "",
         bio: "Niko co-founded Syrian Archive in 2014 and has since worked with NGOs and media organisations, including Security Force Monitor. He co-founded DOT • STUDIO with Tilman.",
         photo: "/team/niko.png",
+        sameAs: [],
       },
       {
+        slug: "tilman-mirass",
         name: "Tilman Miraß",
         role: "",
         bio: "Tilman works at the intersection of technology, politics, and journalism. As a developer at Deutsche Welle, he built AI-powered tools for investigative journalism. He co-founded DOT • STUDIO in 2024.",
         photo: "/team/tilman.png",
+        sameAs: [],
       },
     ],
     supportHeadline: "Support staff",

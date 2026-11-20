@@ -1,4 +1,5 @@
 import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
+import type { TeamMember } from '#lib/team.ts';
 
 /**
  * Canonical production origin — used to build absolute canonical and
@@ -6,11 +7,14 @@ import { PUBLIC_PRODUCT_NAME } from '$app/env/public';
  */
 export const SITE_URL = 'https://www.evidx.de';
 
+/** Stable schema.org @id for the organisation, so other JSON-LD blocks can reference it. */
+export const ORGANIZATION_ID = 'https://www.evidx.de/#organization';
+
 /** Per-page SEO, supplied by a route's `load` via `page.data.seo`. */
 export type Seo = {
 	title?: string;
 	description?: string;
-	type?: 'website' | 'article';
+	type?: 'website' | 'article' | 'profile';
 	image?: string;
 	publishedTime?: string;
 	modifiedTime?: string;
@@ -20,6 +24,8 @@ export type Seo = {
 	lang?: string;
 	/** hreflang alternates for translated pages, including self and x-default. */
 	alternates?: { hreflang: string; href: string }[];
+	/** Extra JSON-LD blocks for this page, rendered after the site-wide ones. */
+	jsonLd?: object[];
 };
 
 /** Turn a root-relative path into an absolute URL; pass through absolute URLs. */
@@ -52,12 +58,29 @@ export function organizationJsonLd() {
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'Organization',
+		'@id': ORGANIZATION_ID,
 		name: PUBLIC_PRODUCT_NAME,
 		url: SITE_URL,
 		logo: `${SITE_URL}/images/logo.png`,
 		description:
 			'Capture, sign, and preserve web content as tamper-evident archives. Built for investigative journalists and newsrooms.',
 		sameAs: ['https://www.linkedin.com/company/evidx']
+	};
+}
+
+/** Build schema.org Person JSON-LD for a founder's page at /team/{slug}. */
+export function personJsonLd(member: TeamMember) {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'Person',
+		'@id': `${SITE_URL}/team/${member.slug}#person`,
+		name: member.name,
+		url: `${SITE_URL}/team/${member.slug}`,
+		image: absoluteUrl(member.photo),
+		description: member.bio,
+		jobTitle: 'Co-founder',
+		worksFor: { '@id': ORGANIZATION_ID },
+		sameAs: member.sameAs.length ? member.sameAs : undefined
 	};
 }
 

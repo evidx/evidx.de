@@ -27,7 +27,9 @@
                 class="h-full w-full object-cover"
               />
             </div>
-            <h3 class="mb-1 text-lg font-bold text-stone-900">{member.name}</h3>
+            <h3 class="mb-1 text-lg font-bold text-stone-900">
+              <a href="/team/{member.slug}" class="hover:text-sage-700">{member.name}</a>
+            </h3>
             {#if member.role}
               <p class="mb-4 text-sm font-medium text-moss-500">{member.role}</p>
             {/if}
@@ -73,7 +75,7 @@
               {#each t.team.members as member}
                 <div>
                   <h4 class="text-lg font-bold text-stone-900">
-                    {member.name}
+                    <a href="/team/{member.slug}" class="hover:text-sage-700">{member.name}</a>
                   </h4>
                   {#if member.role}
                     <p class="text-sm font-medium text-moss-500">

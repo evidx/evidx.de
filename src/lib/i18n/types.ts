@@ -20,10 +20,14 @@ export type ProcessStep = {
 };
 
 export type TeamMember = {
+  /** URL segment for the member's page at /team/{slug}. */
+  slug: string;
   name: string;
   role: string;
   bio: string;
   photo: string;
+  /** Profiles elsewhere (personal site, LinkedIn…), emitted as schema.org sameAs. */
+  sameAs: string[];
 };
 
 export type SupportMember = {
