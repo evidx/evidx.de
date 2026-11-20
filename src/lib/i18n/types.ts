@@ -157,6 +157,15 @@ export type TranslationSchema = {
     backToNews: string;
   };
 
+  contactPage: {
+    title: string;
+    metaDescription: string;
+    emailLabel: string;
+    addressLabel: string;
+    address: string;
+    elsewhereLabel: string;
+  };
+
   imprintPage: {
     title: string;
     subtitle: string;

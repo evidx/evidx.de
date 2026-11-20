@@ -59,7 +59,7 @@
         >{t.header.partners}</a
       >
       <a
-        href="/#contact"
+        href="/contact"
         class="rounded-full bg-sage-500 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-sage-600"
       >
         {t.header.talkToUs}
@@ -103,12 +103,12 @@
     <div class="border-t border-stone-100 bg-white px-6 py-4 md:hidden">
       <nav class="flex flex-col gap-4">
         <a
-          href="#how-it-works"
+          href="/#how-it-works"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.howItWorks}</a
         >
         <!-- <a
-          href="#features"
+          href="/#features"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.features}</a
         > -->
@@ -123,12 +123,12 @@
           onclick={() => (mobileMenuOpen = false)}>{t.header.about}</a
         >
         <a
-          href="#partners"
+          href="/#partners"
           class="text-sm font-medium text-stone-600"
           onclick={() => (mobileMenuOpen = false)}>{t.header.partners}</a
         >
         <a
-          href="#contact"
+          href="/contact"
           class="inline-block rounded-full bg-sage-500 px-5 py-2 text-center text-sm font-medium text-white"
           onclick={() => (mobileMenuOpen = false)}
         >

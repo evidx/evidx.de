@@ -270,6 +270,15 @@ export const en: TranslationSchema = {
     backToNews: "Back to News",
   },
 
+  contactPage: {
+    title: "Contact",
+    metaDescription: `Talk to the ${PUBLIC_PRODUCT_NAME} team about preserving web evidence in your newsroom. Book a 30-minute call and demo, or write to us.`,
+    emailLabel: "Email",
+    addressLabel: "Postal address",
+    address: "DOT STUDIO GmbH\nPrinzenstraße 85F\n10696 Berlin\nGermany",
+    elsewhereLabel: "Elsewhere",
+  },
+
   imprintPage: {
     title: "Imprint",
     subtitle:
