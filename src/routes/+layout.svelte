@@ -38,6 +38,11 @@
 			: []
 	);
 
+	// SSR sets <html lang> in hooks.server.ts; this keeps it right after client-side navigation.
+	$effect(() => {
+		document.documentElement.lang = seo.lang ?? 'en';
+	});
+
 	const jsonLdBlocks = $derived([
 		organizationJsonLd(),
 		...(ogType === 'article' ? [articleJsonLd(seo, canonical, ogImage)] : []),

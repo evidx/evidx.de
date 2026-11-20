@@ -8,11 +8,12 @@ const redirects: Record<string, string> = {
 	'private-release-german-legal-framework-web-archives': 'web-archives-german-courts-legal-framework'
 };
 
-export const load: PageServerLoad = ({ params }) => {
+export const load: PageServerLoad = ({ params, locals }) => {
 	const target = redirects[params.slug];
 	if (target) redirect(301, `/news/${target}`);
 
 	const post = getPage('news', params.slug);
+	locals.lang = post.lang;
 
 	// hreflang alternates when a translation exists; x-default points at English.
 	let alternates: { hreflang: string; href: string }[] | undefined;

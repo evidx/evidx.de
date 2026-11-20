@@ -5,7 +5,10 @@ import type { Seo } from '#lib/seo.ts';
 declare global {
 	namespace App {
 		// interface Error {}
-		// interface Locals {}
+		interface Locals {
+			/** BCP 47 language of the page, set by a route's load; written into <html lang>. */
+			lang?: string;
+		}
 		interface PageData {
 			seo?: Seo;
 		}
