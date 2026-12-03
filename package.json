@@ -17,10 +17,11 @@
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"check:build": "node scripts/check-build.mjs",
 		"og": "node scripts/og-images.mjs"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^8.0.1",
+		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@tailwindcss/typography": "0.5.20",

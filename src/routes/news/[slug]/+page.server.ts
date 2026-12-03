@@ -1,14 +1,21 @@
 import { error, redirect } from '@sveltejs/kit';
-import { ContentNotFoundError, getPage, type ContentPage } from '#lib/content.ts';
+import { ContentNotFoundError, getPage, listPages, type ContentPage } from '#lib/content.ts';
 import { generatedOgImage } from '#lib/og.ts';
 import { SITE_URL } from '#lib/seo.ts';
 import { resolveByline } from '#lib/team.ts';
-import type { PageServerLoad } from './$types';
+import type { EntryGenerator, PageServerLoad } from './$types';
 
-// Old slugs that moved — permanent redirects to preserve inbound links.
+// Old slugs that moved, kept so inbound links still land. The static build
+// turns each into an instant meta refresh, which search engines treat as permanent.
 const redirects: Record<string, string> = {
 	'private-release-german-legal-framework-web-archives': 'web-archives-german-courts-legal-framework'
 };
+
+// Prerender every published post and old slug, whether or not a page links to it.
+export const entries: EntryGenerator = () => [
+	...listPages('news').map((post) => ({ slug: post.slug })),
+	...Object.keys(redirects).map((slug) => ({ slug }))
+];
 
 export const load: PageServerLoad = ({ params, locals }) => {
 	const target = redirects[params.slug];

@@ -29,6 +29,9 @@ function rfc822(isoDate: string): string {
 	return new Date(isoDate).toUTCString();
 }
 
+// Server routes don't inherit prerender from the root layout.
+export const prerender = true;
+
 export const GET: RequestHandler = () => {
 	const section = getSectionMeta('news');
 	const posts = listPages('news').filter((post) => post.date);
@@ -62,9 +65,6 @@ ${latest ? `\t\t<lastBuildDate>${rfc822(latest)}</lastBuildDate>\n` : ''}${items
 </rss>`;
 
 	return new Response(body, {
-		headers: {
-			'Content-Type': 'application/rss+xml; charset=utf-8',
-			'Cache-Control': 'max-age=0, s-maxage=3600'
-		}
+		headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' }
 	});
 };
