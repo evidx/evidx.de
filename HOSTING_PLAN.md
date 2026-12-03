@@ -37,7 +37,7 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
 - `build/news/webarchive-als-beweismittel-vor-deutschen-gerichten.html` contains `<html lang="de"`.
 - `build/news/` has no file for an untitled draft.
 - `pnpm check` reports no more errors than on `main`.
-**Status**: Not Started
+**Status**: Complete (2026-12-03). All 19 sitemap URLs build. `pnpm check` has the same single error as `main` (missing `features` key). `pnpm preview` serves `/news`, posts, team pages, the feed and the sitemap with 200, and an unknown post with 404.
 
 ## Stage 2: Public repo `evidx/evidx-web`
 **Goal**: A public repo in the `evidx` org whose history never contained the licensed fonts, with the co-founders on it.

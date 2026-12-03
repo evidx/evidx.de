@@ -17,8 +17,11 @@ const staticPaths = [
 type Alternate = { hreflang: string; href: string };
 type Entry = { loc: string; lastmod?: string; alternates?: Alternate[] };
 
-// Always the canonical origin, never the request's: preview deployments and the
-// redirecting apex host must not leak into the sitemap.
+// Server routes don't inherit prerender from the root layout.
+export const prerender = true;
+
+// Always the canonical origin, never the request's: the build-time prerender
+// origin and the redirecting apex host must not leak into the sitemap.
 export const GET: RequestHandler = () => {
 	const origin = SITE_URL;
 
@@ -60,9 +63,6 @@ ${entries
 </urlset>`;
 
 	return new Response(body, {
-		headers: {
-			'Content-Type': 'application/xml',
-			'Cache-Control': 'max-age=0, s-maxage=3600'
-		}
+		headers: { 'Content-Type': 'application/xml' }
 	});
 };
