@@ -55,37 +55,36 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
 - `git log --all --name-only --format= | grep -iE 'equity|clash'` in the new repo prints nothing.
 - gitleaks reports no leaks.
 - `diff -r` between checkouts of the old and new `main` (excluding `.git`) shows only the removed font folders.
-**Status**: In Progress. Done 2026-12-03: history filtered (161 commits kept), no font paths left, gitleaks found no leaks in 134 scanned commits, `main` differs from the old one only by `static/ClashGrotesk/` and `static/EquityA/`, `hosting/github-pages` is identical. Both pushed. Remaining: org invites and 2FA, the issues, the content freeze.
+**Status**: In Progress. Done 2026-12-03: history filtered (161 commits kept), no font paths left, gitleaks found no leaks in 134 scanned commits, `main` differs from the old one only by `static/ClashGrotesk/` and `static/EquityA/`, `hosting/github-pages` is identical. Both pushed. Issues #16, #17, #19, #21 and #22 copied verbatim as #1 to #5 (the comment on #22 pointed at old #30 and was not copied). Vercel's Git connection is removed, so the old repo no longer deploys and no content freeze is needed; Vercel keeps serving its last deployment until the DNS change. Remaining: org invites and 2FA.
 
-## Stage 3: Deploy workflow and staging at next.evidx.de
-**Goal**: GitHub Actions builds every PR and deploys `main` to GitHub Pages on a staging subdomain, while Vercel keeps serving production.
+## Stage 3: Deploy workflow and Pages setup
+**Goal**: GitHub Actions builds every PR and deploys `main` to GitHub Pages under `www.evidx.de`, checked before any DNS change. There is no staging subdomain (decided 2026-12-03).
 **Success Criteria**:
 - `.github/workflows/deploy-ghpages.yml`, modelled on DET's:
   - Runs on push to `main`, `pull_request` and `workflow_dispatch`, with `permissions: contents: write`.
-  - Steps: `actions/checkout@v4`; `pnpm/action-setup`, which reads `packageManager`; `actions/setup-node` with Node 22 and the pnpm cache; `pnpm install --frozen-lockfile`; `pnpm build`; `pnpm check:build`.
-  - `peaceiris/actions-gh-pages@v3` on `main` only, with `publish_dir: ./build` and `cname: next.evidx.de`.
-- `PUBLIC_PRODUCT_NAME=evidx` and `PUBLIC_MAIL_ADDRESS=hi@evidx.de` set in the workflow's `env:`. Both are public and baked in at build time; `.env` stays gitignored.
+  - Steps: `actions/checkout@v4`; `pnpm/action-setup@v4`, which reads `packageManager`; `actions/setup-node@v4` with Node 22 and the pnpm cache; `pnpm install --frozen-lockfile`; `pnpm build`; `pnpm check:build`.
+  - `peaceiris/actions-gh-pages@v4` on `main` only, with `publish_dir: ./build` and `cname: www.evidx.de`. Not v3 as in DET: actionlint flags v3's runtime as too old for GitHub Actions.
+- `PUBLIC_PRODUCT_NAME=evidx` and `PUBLIC_MAIL_ADDRESS=hi@evidx.de` set in the workflow's `env:`. Both are public and baked in at build time; `.env` stays gitignored. Without them the build fails with `env_invalid`.
 - The `gh-pages` branch has a `.nojekyll` (peaceiris adds it by default), otherwise Pages hides `_app/`.
-- Pages source is the `gh-pages` branch.
+- Pages source is the `gh-pages` branch, custom domain `www.evidx.de`.
 - `evidx.de` verified for the org under Settings → Pages, via a TXT record `_github-pages-challenge-evidx.evidx.de` at Gandi.
-- Gandi: `next` CNAME to `evidx.github.io`. HTTPS enforced once the certificate is issued.
-- The Stage 1 branch merged by PR in the new repo.
-**Tests**, on https://next.evidx.de:
-- `/news` returns 200, not a redirect to `/news/`. SvelteKit writes both `news.html` and a `news/` folder, and Pages' handling of that pair is unverified. If it fails, the fallback is `trailingSlash: 'always'`, which changes every canonical URL: stop and re-plan against `IMPLEMENTATION_PLAN.md`.
-- `/news/does-not-exist` returns 404 and renders the site's error page.
-- `/news/private-release-german-legal-framework-web-archives` lands on `/news/web-archives-german-courts-legal-framework`.
-- `/news/feed.xml` and `/sitemap.xml` return 200, and every sitemap path returns 200 on the staging host.
-- Homepage videos play, `_app/` assets load, and the browser console shows no errors.
-- A PR with a broken build fails CI.
-**Status**: Not Started
+- The `hosting/github-pages` branch merged by PR.
+**Tests**:
+- `actionlint` reports no issues. A clean clone without `.env` builds and passes `pnpm check:build` with the workflow's env.
+- The PR's CI run builds and skips the deploy step. After merge, `gh-pages` holds `index.html`, `.nojekyll` and `CNAME`.
+- Before DNS changes, GitHub Pages answers plain HTTP for the custom domain by `Host` header. With `curl -H 'Host: www.evidx.de' http://185.199.108.153<path>`:
+  - `/news` returns 200, not a redirect to `/news/`. SvelteKit writes both `news.html` and a `news/` folder, and Pages' handling of that pair is unverified. If it fails, the fallback is `trailingSlash: 'always'`, which changes every canonical URL: stop and re-plan against `IMPLEMENTATION_PLAN.md`.
+  - `/news/does-not-exist` returns 404 with the site's `404.html`.
+  - `/news/private-release-german-legal-framework-web-archives` returns the meta-refresh page.
+  - `/news/feed.xml`, `/sitemap.xml`, every sitemap path and an `_app/immutable/` asset return 200.
+**Status**: In Progress. Workflow written; actionlint clean; CI build simulated in a clean clone (2026-12-03).
 
 ## Stage 4: Cutover and Vercel teardown
 **Goal**: www.evidx.de is served by GitHub Pages, the apex redirects to it, and Vercel and the old repo are retired.
 **Success Criteria**:
 - TTLs on the apex and `www` lowered a day ahead.
 - Gandi: apex A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; AAAA records `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`; `www` CNAME to `evidx.github.io`. MX, SPF and `google-site-verification` untouched.
-- Workflow `cname` set to `www.evidx.de`, Pages custom domain updated, HTTPS enforced.
-- `next` record removed.
+- HTTPS enforced in the Pages settings once GitHub has issued the certificate. GitHub only requests it after DNS points at Pages, so expect a short window where HTTPS fails.
 - Domain removed from the Vercel project and its Git integration disconnected. Project deleted after a stable week.
 - `dot-studio-code/evidx-web` archived.
 - Docs updated:
@@ -105,9 +104,11 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
 
 1. **Repo home** (2026-12-03): `evidx/evidx.de`, public, in the new evidx org.
 2. **PR #31** (2026-12-03): left behind in the old repo.
+3. **Issues** (2026-12-03): copied verbatim to the public repo.
+4. **No staging subdomain** (2026-12-03): deploy straight to the production domain, checked by `Host` header before the DNS change.
+5. **Pages domain** (2026-12-03): `www.evidx.de`, matching `SITE_URL` and the SEO plan's decision 1. GitHub redirects `evidx.de` to it.
 
 ## Open
 
 1. Are the co-founders agreed on publishing the source?
 2. Is losing PR previews acceptable?
-3. Issues #16, #17, #19, #21 and #22: recreate them in the public repo, where they become public, or keep the backlog elsewhere?
