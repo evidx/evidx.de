@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>News and Research — evidx</title>
+		<link>https://www.evidx.de/news</link>
+		<description>Dispatches about our work, product, and collaborations</description>
+		<language>en</language>
+		<atom:link href="https://www.evidx.de/news/feed.xml" rel="self" type="application/rss+xml"/>
+		<lastBuildDate>Thu, 12 Nov 2026 00:00:00 GMT</lastBuildDate>
+		<item>
+			<title>How to preserve a Telegram channel message in an offline capsule</title>
+			<link>https://www.evidx.de/news/how-to-preserve-a-telegram-channel-message</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/how-to-preserve-a-telegram-channel-message</guid>
+			<pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>A step-by-step guide to capturing a public Telegram channel post as a signed, tamper-evident web archive, and sharing a capsule anyone can verify.</description>
+			<content:encoded><![CDATA[<p><strong>To preserve a Telegram message with proof, copy its link in the app, open it in a fresh browser and capture the page with evidx.</strong> You get a signed web archive that records what the post said, as well as when you captured it, and proofs that nobody has changed it since.</p>
+<p>Telegram is a widely-popular social messaging service, which focuses on supporting topical channels which thousands of users follow and get their news from. War reporting, local media, extremist networks, official statements – you name it.  </p>
+<p>Content in channels is however subject to editing and deletion from admins and moderators. So here is how to preserve a single Telegram message, step by step, so that you can stand behind it later.</p>
+<p>I&#39;ll use a real post from <a href="https://t.me/KyivIndependent_official">The Kyiv Independent</a>&#39;s public channel, captured with <a href="https://www.evidx.de/">evidx</a>.</p>
+<hr>
+<h2>Step 1: Find the message and copy its link</h2>
+<p>Open the channel in the Telegram app, right-click the message (or long-press / force-press on mobile) and choose <strong>Copy Message Link</strong>.</p>
+<p><img src="https://www.evidx.de/images/telegram/copy-message-link.png" alt="Telegram&#39;s context menu on a channel post, with &quot;Copy Message Link&quot; highlighted."></p>
+<p>You get a permanent URL for that one post, in the form <code>t.me/channelname/56797</code>: the channel, then the message number. Yay for the web!</p>
+<p>While you&#39;re here, take note of some data that shows in-app but not on web: the reactions, the view count, the subscriber count. If those numbers matter to your story, write them down in your notes now, with the time.</p>
+<p><img src="https://www.evidx.de/images/telegram/telegram-app-message.png" alt="The same post in the Telegram desktop app, showing reactions, a view count and the channel&#39;s 44,294 subscribers."></p>
+<hr>
+<h2>Step 2: Open the link in a fresh browser and capture it</h2>
+<p>Open a <a href="https://www.evidx.de/news/why-fresh-browser-window-investigation-practice">fresh, empty browser window</a> through evidx: no logins, no tabs from this morning. It keeps your own session out of the capture and your own identity out of the target&#39;s logs.</p>
+<p>Paste the link – you&#39;ll notice that Telegram serves public posts as a plain web page at that address, with the text, the media and a button to view the post in the channel.</p>
+<p>Then click <strong>Capture Page</strong> in the evidx extension.</p>
+<p><img src="https://www.evidx.de/images/telegram/tme-page-capture.png" alt="The public Telegram page for the post, open in a browser, with the evidx &quot;Capture Page&quot; button at the bottom right."></p>
+<p><img src="https://www.evidx.de/images/telegram/capture-button.png" alt="The evidx Capture Page button, close up."></p>
+<p>That&#39;s the whole of the capturing done!</p>
+<hr>
+<h2>Step 3: What you get back</h2>
+<p>The result of capturing a web page with evidx is a signed web archive – a representation of the page much richer than a screenshot. The code, the text, its images, the structure <em>and</em> the exchange with Telegram&#39;s server(s). The format is called WACZ, and I wrote about <a href="https://www.evidx.de/news/beyond-screenshots">why it holds up where a screenshot doesn&#39;t</a>.</p>
+<p>The capture lands in <em>your</em> collection, with the capture time, the file size and <strong>Signed by</strong> your name attached.</p>
+<p><img src="https://www.evidx.de/images/telegram/capture-replay.png" alt="The capture in evidx&#39;s replay view: the Kyiv Independent post rebuilt from the archive, with tabs for Screenshot, DOM Snapshot, WACZ Metadata, Capture Meta and Audit Log."></p>
+<p>What you&#39;re looking at is a rich replay, interactive and offline. The archive is being played back. The tabs along the top open the other layers of the record: a screenshot, the DOM snapshot, the archive&#39;s metadata, the capture&#39;s own metadata, and the audit log, the signed ledger of everything that has happened to this capture since (<a href="https://www.evidx.de/news/byline-for-evidence">why that matters</a>).</p>
+<hr>
+<h2>Step 4: Organise your captures in a collection</h2>
+<p>Captures go into collections: one per investigation, per client, per channel... whatever floats your boat. </p>
+<p>The collection view shows the post you&#39;ve just archived alongside everything else you&#39;ve gathered. All capture you have access to, across collections, are searchable by title, keyword and tag.</p>
+<p><img src="https://www.evidx.de/images/telegram/collection-gallery.png" alt="evidx&#39;s Default Collection in gallery view, showing the Telegram capture next to other captures, with recent activity on the right."></p>
+<p>Note: If you&#39;re capturing a channel rather than a single post, repeat the steps for each message. Capture the posts around it too: a deletion later is far easier to prove when you have what came before and after. Our <a href="https://www.evidx.de/news/how-to-use-evidx">step-by-step guide</a> shows how to tag, comment and annotate as you go.</p>
+<hr>
+<h2>Step 5: Share a capsule, if you need to</h2>
+<p>As a matter of hygiene and protecting your sources, in evidx captures stay on your machine by default. </p>
+<p>If you need a colleague to access a capsule (for review, fact-checking, etc), you can publish that capsule, and evidx gives you a public link. </p>
+<p><img src="https://www.evidx.de/images/telegram/capture-published.png" alt="The &quot;Capture Published&quot; dialog in evidx, showing the public address of the capture."></p>
+<p>Anyone with that link can open the capture and inspect it – it goes without saying that you should treat with caution when dealing with sensitive material.</p>
+<hr>
+<h2>Known limits</h2>
+<ul>
+<li>Private channels don&#39;t expose individual message URLs, and require you to be a member. We can&#39;t archive them this way.</li>
+<li>You can only capture what&#39;s still available. This method can&#39;t recover a post that was already deleted.</li>
+<li>A capture records what Telegram shows publicly, and presently that means that the app&#39;s own numbers, such as reactions and views, are not a part of it.</li>
+</ul>
+<hr>
+<h2>See it for yourself</h2>
+<p>This is the capture from the screenshots above, published as a capsule. Go ahead, open it, replay the post, and check the record:</p>
+<p><strong><a href="https://public.evidx.de/41rry9q7p6js7934wbjnga6ymb">Inspect the capsule →</a></strong></p>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>What is a WACZ file? How verifiable web archives work</title>
+			<link>https://www.evidx.de/news/what-is-a-wacz-file</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/what-is-a-wacz-file</guid>
+			<pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>WACZ is the file format behind verifiable web archives. What&apos;s inside one, how it builds on WARC, and how signing proves a capture hasn&apos;t changed.</description>
+			<content:encoded><![CDATA[<p><strong>A WACZ (<em>Web Archive Collection Zipped</em>) file is a web page saved in its entirety, in a single file that includes a table of contents and its own proof.</strong> You can open it from your filesystem, replay the page as it looked, and, if it was signed, check that nobody has touched it since.</p>
+<p>It&#39;s pronounced &quot;wac&quot; (like &quot;mac&quot;) – &quot;zee&quot;. We&#39;ve used that word a lot recently, but we&#39;ve never stopped to explain it. So here it goes, and we thank our friends at <a href="https://webrecorder.net/">Webrecorder</a> for the format.</p>
+<hr>
+<h2>Why not just save the page?</h2>
+<p>Saving a page as a PDF or a screenshot gives you a snapshot of it. Grabbing the code for it (the HTML) gives you a skeleton with the images and styles left behind, still pointing at a server that may no longer answer.</p>
+<p>A &quot;proper&quot; web archive does even better: it records the conversation between your browser and the website and grabs every request and response, the headers, the HTML, the images, the scripts – everything. Later, a viewer can replay that conversation and rebuild the page, links and all, without going back to the live site.</p>
+<p>That fidelity is what makes it evidence-grade. I wrote about <a href="https://www.evidx.de/news/beyond-screenshots">why screenshots fall short</a>; a web archive is the answer to that problem.</p>
+<hr>
+<h2>A short primer on WARC</h2>
+<p>WACZ is in fact a wrapper (an improvement?) over an older file format: the WARC. Rhymes with &quot;orc.&quot;</p>
+<p><strong>WARC</strong> (Web ARChive) is the standard container for recorded web traffic. It&#39;s been around since the early 2000s, it became an international standard (<a href="https://www.iso.org/standard/68004.html">ISO 28500</a>), and it&#39;s what the Internet Archive and national libraries use to preserve the web at scale.</p>
+<p>Roughly speaking, a WARC file is a long list of records stacked one after another: <em>here is the request we made, here is the response we got, here is when, and here is where it came from</em>. </p>
+<p>It&#39;s excellent at preservation. It was designed for archivists crawling billions of pages, and it does that job very well. What it was not designed for is <em>using</em> a single capture afterwards:</p>
+<ul>
+<li>A WARC has no index. To find one URL, a viewer has to read through the file.</li>
+<li>A WARC has no overall description of what&#39;s in it, or who made it.</li>
+<li>A WARC has no built-in way to prove that it&#39;s unchanged.</li>
+</ul>
+<p>These are precisely the gaps identified and filled by the WACZ format.</p>
+<hr>
+<h2>WACZ vs WARC: what&#39;s the difference?</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>WARC</th>
+<th>WACZ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>What it is</td>
+<td>A raw recording of web traffic</td>
+<td>A ZIP package that wraps one or more WARC files</td>
+</tr>
+<tr>
+<td>Index</td>
+<td>None: a viewer reads through the file</td>
+<td>Yes, in <code>indexes/</code></td>
+</tr>
+<tr>
+<td>Describes its contents</td>
+<td>No</td>
+<td>Yes: a list of pages and a manifest</td>
+</tr>
+<tr>
+<td>Tamper evidence</td>
+<td>Not built in</td>
+<td>Hashes of every file, plus an optional signature</td>
+</tr>
+<tr>
+<td>Opening a capture</td>
+<td>Reads the whole file</td>
+<td>Reads only the pieces needed</td>
+</tr>
+<tr>
+<td>Typical use</td>
+<td>Crawling the web at scale</td>
+<td>Sharing, replaying and keeping evidence</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>What&#39;s inside a WACZ file</h2>
+<p>A WACZ is a ZIP file with a fixed layout. You can swap the file extension to <code>.zip</code> and unarchive it to look around. This is the structure, which Starling Lab&#39;s diagram below shows nicely:</p>
+<p><img src="https://www.evidx.de/images/wacz-container-diagram.png" alt="A WACZ container holds an archive folder, an indexes folder and a pages folder. Each is hashed into datapackage.json, whose own hash is signed by an authentication service and returned as datapackage-digest.json. Diagram courtesy of Starling Lab."></p>
+<p><em>Diagram courtesy of <a href="https://www.starlinglab.org">Starling Lab</a>.</em></p>
+<ul>
+<li><strong><code>archive/</code></strong> holds the WARC file or files: the recorded traffic, the actual content of the capture.</li>
+<li><strong><code>indexes/</code></strong> holds an index of every URL in the archive and where to find it, so a viewer can jump straight to what it needs.</li>
+<li><strong><code>pages/</code></strong> lists the pages that were captured on purpose, as opposed to the images and scripts loaded along the way, with their titles and timestamps.</li>
+<li><strong><code>datapackage.json</code></strong> is the manifest. It lists every file in the container along with its cryptographic hash, a fingerprint that changes if even one byte does.</li>
+<li><strong><code>datapackage-digest.json</code></strong> is where the proof lives. It stores a hash of the manifest and, when the archive is signed, the signature.</li>
+</ul>
+<p>Two things follow from that design</p>
+<ul>
+<li><strong>It&#39;s portable.</strong> One file, no server to run. You can email it, store it on a drive, put it on a USB stick for a lawyer.</li>
+<li><strong>It&#39;s fast.</strong> Because of the indexes, a viewer such as <a href="https://replayweb.page">ReplayWeb.page</a> doesn&#39;t need to unpack the whole archive; it reads only the pieces required to show the requested page. A capture of a heavy page with video can open in seconds.</li>
+</ul>
+<hr>
+<h2>What about the proofs?</h2>
+<ol>
+<li>Every folder&#39;s contents are hashed, and those hashes are written into <code>datapackage.json</code>.</li>
+<li>That manifest is then hashed as well. Conversely: change any file in the archive and its hash no longer matches the manifest; change the manifest to hide it, and the manifest&#39;s own hash no longer matches.</li>
+<li>The manifest&#39;s hash can be sent to a signing service, which signs it with a private key and sends back the signature. That signature goes into <code>datapackage-digest.json</code>.</li>
+</ol>
+<p>Yes, it&#39;s a chain: the content is pinned by hashes, the hashes are pinned by the manifest, and the manifest is pinned by a signature. If you&#39;ve got the file, you can run the check.</p>
+<p>The usual caveat: signing doesn&#39;t, on its own, prove that the page was telling the truth, or that it was captured in a clean environment. That&#39;s why the habits around the capture matter too: see <a href="https://www.evidx.de/news/why-fresh-browser-window-investigation-practice">why every investigation should start with an empty browser</a>.<br>Signatures prove that the file hasn&#39;t changed since it was signed, and that a particular party signed it at a particular time.</p>
+<p>Here&#39;s a second take from my former Starling Lab colleague Lindsay&#39;s write up <a href="https://dispatch.starlinglab.org/p/authenticated-web-archives-wacz-files">Authenticated Web Archives: WACZ Files</a>, which covers the format and how archives move through the Lab&#39;s authentication pipeline, where captures are signed once by the capture tool and again by Starling Lab. It&#39;s where the diagram above comes from.</p>
+<hr>
+<h2>How to open a WACZ file</h2>
+<p>You don&#39;t need an account or special software to look at one.</p>
+<ul>
+<li><strong>Replay it in your browser.</strong> Go to <a href="https://replayweb.page">ReplayWeb.page</a>, choose your <code>.wacz</code> file, and the page comes back as it was captured. The file is read in your browser, nothing is uploaded.</li>
+<li><strong>Look inside it.</strong> Rename <code>file.wacz</code> to <code>file.zip</code> and unzip it: you&#39;ll find the folders and JSON files described above.</li>
+<li><strong>Validate it.</strong> The command-line tool <a href="https://github.com/webrecorder/py-wacz">py-wacz</a> can create and validate WACZ files.</li>
+<li><strong>Open it in evidx.</strong> Captures made with <a href="https://www.evidx.de/">evidx</a> replay in the app, alongside their audit log.</li>
+</ul>
+<hr>
+<h2>Where you&#39;ll meet WACZ files</h2>
+<ul>
+<li><strong><a href="https://browsertrix.com">Browsertrix</a></strong> and <strong><a href="https://archiveweb.page">ArchiveWeb.page</a></strong>, from Webrecorder, are the tools that created the format and still define it. One crawls sites in the cloud, the other captures from your own browser.</li>
+<li><strong><a href="https://www.evidx.de/">evidx</a></strong> captures every page as a signed WACZ, adds a timestamp, and keeps a signed <a href="https://www.evidx.de/news/byline-for-evidence">chain-of-custody log</a> of everything that happens to it afterwards. Our <a href="https://www.evidx.de/news/how-to-use-evidx">step-by-step guide</a> shows the workflow.</li>
+<li><strong>Libraries, archives and research groups</strong> increasingly store web collections as WACZ because it&#39;s so easy to host and replay.</li>
+</ul>
+<h3>More resources:</h3>
+<ul>
+<li><a href="https://specs.webrecorder.net/wacz/latest/">WACZ specification</a>, by Webrecorder. The definitive reference for the structure described above.</li>
+<li><a href="https://dispatch.starlinglab.org/p/authenticated-web-archives-wacz-files?utm_source=publication-search">Authenticated Web Archives: WACZ Files</a>, by Lindsay Walker and Starling Lab. A readable introduction to signing and verification.</li>
+<li><a href="https://replayweb.page">ReplayWeb.page</a>. Drop a WACZ file into your browser and watch the page come back. Nothing is uploaded.</li>
+<li><a href="https://iipc.github.io/warc-specifications/">WARC format specification</a>, maintained by the International Internet Preservation Consortium. The layer underneath.</li>
+<li><a href="https://webrecorder.net">Webrecorder</a>, the project behind WACZ, Browsertrix and ArchiveWeb.page.</li>
+<li><a href="https://github.com/webrecorder/py-wacz">py-wacz</a>, a command-line tool to create and validate WACZ files.</li>
+<li><a href="https://github.com/starlinglab">Starling Lab on GitHub</a>, with examples of embedding and authenticating archives.</li>
+<li>And for why any of this matters in a newsroom or a courtroom, start with <a href="https://www.evidx.de/news/beyond-screenshots">Your screenshot won&#39;t survive a legal challenge</a>.</li>
+</ul>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>Web Archives in German Courts: A Legal Framework</title>
+			<link>https://www.evidx.de/news/web-archives-german-courts-legal-framework</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/web-archives-german-courts-legal-framework</guid>
+			<pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>How German courts weigh web archives: § 371a ZPO, qualified electronic signatures, Wayback Machine case law, and the evidence hierarchy down to screenshots.</description>
+			<content:encoded><![CDATA[<p><em>Diese Analyse ist auch <a href="https://www.evidx.de/news/webarchive-als-beweismittel-vor-deutschen-gerichten">auf Deutsch verfügbar</a>.</em></p>
+<p>Last November we announced a legal analysis of how German courts treat web archives, available on request only. It has since been fact-checked by a student from the critical law training programme at the European Center for Constitutional and Human Rights, and we are now publishing its substance openly. The full memorandum, with its complete apparatus of some 75 footnotes, remains available by email at <a href="mailto:hi@evidx.de">hi@evidx.de</a>.</p>
+<h2>The short version</h2>
+<p>German law provides no special evidentiary status for web archives. They are treated as ordinary &quot;objects for visual inspection&quot; (<em>Augenscheinsobjekte</em>) subject to free judicial evaluation<sup><a id="footnote-ref-1" href="#footnote-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup> — unless enhanced through qualified electronic signatures (QES) or timestamps meeting eIDAS standards. Perhaps paradoxically, civil proceedings impose stricter authentication requirements than criminal proceedings: § 371a ZPO creates a statutory presumption of authenticity for QES-signed documents, rebuttable only by &quot;serious doubts&quot; and shifting the burden of proof to the challenging party, while criminal procedure relies entirely on judicial discretion under § 261 StPO.</p>
+<p>Authentication through qualified signatures, certified timestamps, and meticulous chain of custody documentation is thus not optional but essential for web evidence to carry meaningful weight — especially since mandatory electronic filing via beA<sup><a id="footnote-ref-2" href="#footnote-2" data-footnote-ref aria-describedby="footnote-label">2</a></sup> means digital evidence competence now determines malpractice exposure.</p>
+<h2>What the courts have said</h2>
+<p>The Wayback Machine occupies a complex position. The <em>Bundespatentgericht</em> endorsed it for proving patent prior art, citing the EUIPN&#39;s explicit recommendation of web archiving services over search engine screenshots<sup><a id="footnote-ref-7" href="#footnote-7" data-footnote-ref aria-describedby="footnote-label">3</a></sup>. But both LG Karlsruhe and OLG Nürnberg rejected it for proving commercial activity and contract violations, noting that archived content lies outside defendants&#39; control and &quot;is generally excluded as a location for advertising measures&quot;<sup><a id="footnote-ref-8" href="#footnote-8" data-footnote-ref aria-describedby="footnote-label">4</a></sup>. The emerging doctrine is that independent third-party archives beat self-created screenshots for historical and technical facts, but source must match purpose.</p>
+<h2>The five-tier hierarchy</h2>
+<p>Let&#39;s simplify: </p>
+<table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Methodology</th>
+<th>Statutory status</th>
+<th>Probative weight</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1 — Apex</strong></td>
+<td>Notarised captures (e.g. online.notar.de)</td>
+<td>Public document, § 371a para. 3 ZPO</td>
+<td><strong>Highest</strong>: presumption of authenticity; reverses burden of proof</td>
+</tr>
+<tr>
+<td><strong>2 — High</strong></td>
+<td>Qualified electronic signatures (QES)</td>
+<td>Private electronic document, § 371a para. 1 ZPO</td>
+<td><strong>Strong</strong>: prima facie proof, rebutted only by &quot;serious doubts&quot;</td>
+</tr>
+<tr>
+<td><strong>3 — Middle</strong></td>
+<td>Archiving services (e.g. NetzBeweis, Renick.io)</td>
+<td>Object for visual inspection</td>
+<td><strong>Moderate–high</strong>: AES and qualified timestamps</td>
+</tr>
+<tr>
+<td><strong>4 — Specialist</strong></td>
+<td>Forensic IT captures</td>
+<td>Object for visual inspection</td>
+<td><strong>Technical</strong>: high credibility with expert testimony</td>
+</tr>
+<tr>
+<td><strong>5 — Lowest</strong></td>
+<td>Simple screenshots</td>
+<td>Object for visual inspection</td>
+<td><strong>Weak</strong>: free judicial evaluation; highly vulnerable</td>
+</tr>
+</tbody></table>
+<p>Notarised captures carry the highest weight but remain rare due to cost. QES-signed documents are the most practical high-value option: legal effect equal to handwritten signatures, issued under eIDAS by trust service providers supervised by the Bundesnetzagentur. Forensic captures earn credibility through BSI IT-forensics standards — hash verification, WARC preservation, four-eyes principle, full chain of custody<sup><a id="footnote-ref-9" href="#footnote-9" data-footnote-ref aria-describedby="footnote-label">5</a></sup>. Simple screenshots sit at the bottom: as the scholarship puts it, &quot;even a smartphone with image editing functions can be used for manipulation&quot;<sup><a id="footnote-ref-10" href="#footnote-10" data-footnote-ref aria-describedby="footnote-label">6</a></sup>.</p>
+<p>Since January 2022, § 130d ZPO requires lawyers to file exclusively electronically via beA — paper submissions are invalid. Web evidence must be submitted as electronic attachments, with qualified timestamps under Article 41 eIDAS proving <em>when</em> content existed and QES proving <em>who</em> captured it.</p>
+<h2>About this analysis</h2>
+<p>This analysis covers German law and EU regulations as of February 2026; the EU e-Evidence Package (anticipated August 2026) may alter these requirements. It is undergoing peer review, and should not be relied upon as legal advice. The full memorandum with complete citations is available on request: <a href="mailto:hi@evidx.de">hi@evidx.de</a>.</p>
+<section class="footnotes" data-footnotes>
+<h2 id="footnote-label" class="sr-only">Footnotes</h2>
+<ol>
+<li id="footnote-1">
+<p>§ 286 ZPO (<em>freie Beweiswürdigung</em>). <a href="#footnote-ref-1" data-footnote-backref aria-label="Back to reference 1">↩</a></p>
+</li>
+<li id="footnote-2">
+<p>The &quot;special electronic attorney mailbox&quot; (<em>besonderes elektronisches Anwaltspostfach</em>), mandatory since January 2022 under § 130d ZPO. <a href="#footnote-ref-2" data-footnote-backref aria-label="Back to reference 2">↩</a></p>
+</li>
+<li id="footnote-7">
+<p>BPatG, February 18, 2021 (file no. 30 W (pat) 807/18), GRUR-RS 2021, 19296. <a href="#footnote-ref-7" data-footnote-backref aria-label="Back to reference 7">↩</a></p>
+</li>
+<li id="footnote-8">
+<p>LG Karlsruhe, February 16, 2023 (file no. 13 O 2/23 KfH), GRUR-RS 2023, 2296; OLG Nürnberg, February 19, 2024 (file no. 3 U 2291/23), GRUR-RS 2024, 3515. <a href="#footnote-ref-8" data-footnote-backref aria-label="Back to reference 8">↩</a></p>
+</li>
+<li id="footnote-9">
+<p>Federal Office for Information Security (BSI), &quot;Guideline IT-Forensics&quot;, 2011. <a href="#footnote-ref-9" data-footnote-backref aria-label="Back to reference 9">↩</a></p>
+</li>
+<li id="footnote-10">
+<p>Möllers, Salemi &amp; Schliwinski, &quot;Digitale Beweise im Straf- und Zivilprozess&quot;, IRIS 2022 proceedings, pp. 169–178 (174). <a href="#footnote-ref-10" data-footnote-backref aria-label="Back to reference 10">↩</a></p>
+</li>
+</ol>
+</section>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>Webarchive als Beweismittel vor deutschen Gerichten: Der rechtliche Rahmen</title>
+			<link>https://www.evidx.de/news/webarchive-als-beweismittel-vor-deutschen-gerichten</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/webarchive-als-beweismittel-vor-deutschen-gerichten</guid>
+			<pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>Wie deutsche Gerichte Webarchive bewerten: § 371a ZPO, qualifizierte elektronische Signaturen, die Wayback Machine und die Beweishierarchie bis zum Screenshot.</description>
+			<content:encoded><![CDATA[<p><em>This analysis is also available <a href="https://www.evidx.de/news/web-archives-german-courts-legal-framework">in English</a>.</em></p>
+<p>Im vergangenen November haben wir eine rechtliche Analyse zur Behandlung von Webarchiven durch deutsche Gerichte angekündigt — damals nur auf Anfrage erhältlich. Sie wurde inzwischen von einer Studentin des Programms für kritische Rechtsausbildung des European Center for Constitutional and Human Rights überprüft, und wir veröffentlichen ihren Inhalt nun offen. Das vollständige Memorandum mit rund 75 Fußnoten bleibt per E-Mail erhältlich: <a href="mailto:hi@evidx.de">hi@evidx.de</a>.</p>
+<h2>Das Wichtigste in Kürze</h2>
+<p>Das deutsche Recht kennt keinen besonderen Beweisstatus für Webarchive. Sie werden als gewöhnliche Augenscheinsobjekte behandelt und unterliegen der freien richterlichen Beweiswürdigung<sup><a id="footnote-ref-1" href="#footnote-1" data-footnote-ref aria-describedby="footnote-label">1</a></sup> — es sei denn, sie werden durch qualifizierte elektronische Signaturen (QES) oder Zeitstempel nach eIDAS-Standard aufgewertet. Paradoxerweise stellt der Zivilprozess strengere Authentifizierungsanforderungen als der Strafprozess: § 371a ZPO schafft für QES-signierte Dokumente eine gesetzliche Echtheitsvermutung, die nur durch „ernstliche Zweifel&quot; erschüttert werden kann und die Beweislast auf die bestreitende Partei verlagert — während das Strafverfahren vollständig auf richterliches Ermessen nach § 261 StPO setzt.</p>
+<p>Die Botschaft für die Praxis ist eindeutig: Authentifizierung durch qualifizierte Signaturen, zertifizierte Zeitstempel und eine sorgfältig dokumentierte Beweismittelkette ist nicht optional, sondern unverzichtbar — zumal die verpflichtende elektronische Einreichung über das beA<sup><a id="footnote-ref-2" href="#footnote-2" data-footnote-ref aria-describedby="footnote-label">2</a></sup> digitale Beweiskompetenz zur Haftungsfrage macht.</p>
+<h2>Was die Gerichte entschieden haben</h2>
+<p>Die Wayback Machine nimmt eine komplexe Stellung ein. Das Bundespatentgericht billigte sie für den Nachweis des Standes der Technik und verwies auf die ausdrückliche Empfehlung des EUIPN, Archivierungsdienste statt Suchmaschinen-Screenshots zu verwenden<sup><a id="footnote-ref-7" href="#footnote-7" data-footnote-ref aria-describedby="footnote-label">3</a></sup>. LG Karlsruhe und OLG Nürnberg lehnten sie dagegen für den Nachweis geschäftlicher Handlungen und Vertragsverstöße ab — archivierte Inhalte liegen außerhalb der Kontrolle der Beklagten, und die Plattform „scheide als Ort werblicher Maßnahmen in aller Regel aus&quot;<sup><a id="footnote-ref-8" href="#footnote-8" data-footnote-ref aria-describedby="footnote-label">4</a></sup>. Die entstehende Doktrin: Unabhängige Drittarchive schlagen selbst erstellte Screenshots bei historischen und technischen Tatsachen — aber die Quelle muss zum Beweiszweck passen.</p>
+<h2>Die fünfstufige Hierarchie</h2>
+<table>
+<thead>
+<tr>
+<th>Stufe</th>
+<th>Methode</th>
+<th>Rechtlicher Status</th>
+<th>Beweiswert</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1 — Spitze</strong></td>
+<td>Notarielle Aufnahmen (z. B. online.notar.de)</td>
+<td>Öffentliche Urkunde, § 371a Abs. 3 ZPO</td>
+<td><strong>Höchster</strong>: Echtheitsvermutung; Beweislastumkehr</td>
+</tr>
+<tr>
+<td><strong>2 — Hoch</strong></td>
+<td>Qualifizierte elektronische Signaturen (QES)</td>
+<td>Privates elektronisches Dokument, § 371a Abs. 1 ZPO</td>
+<td><strong>Stark</strong>: Anscheinsbeweis, nur durch „ernstliche Zweifel&quot; erschütterbar</td>
+</tr>
+<tr>
+<td><strong>3 — Mittel</strong></td>
+<td>Archivierungsdienste (z. B. NetzBeweis, Renick.io)</td>
+<td>Augenscheinsobjekt</td>
+<td><strong>Mittel bis hoch</strong>: AES und qualifizierte Zeitstempel</td>
+</tr>
+<tr>
+<td><strong>4 — Spezialisiert</strong></td>
+<td>Forensische IT-Sicherungen</td>
+<td>Augenscheinsobjekt</td>
+<td><strong>Technisch</strong>: hohe Glaubwürdigkeit mit Sachverständigenaussage</td>
+</tr>
+<tr>
+<td><strong>5 — Unterste</strong></td>
+<td>Einfache Screenshots</td>
+<td>Augenscheinsobjekt</td>
+<td><strong>Schwach</strong>: freie Beweiswürdigung; leicht angreifbar</td>
+</tr>
+</tbody></table>
+<p>Notarielle Aufnahmen haben das höchste Gewicht, bleiben aber wegen der Kosten selten. QES-signierte Dokumente sind die praktikabelste hochwertige Option: Rechtswirkung wie handschriftliche Unterschriften, ausgestellt nach eIDAS von Vertrauensdiensteanbietern unter Aufsicht der Bundesnetzagentur. Forensische Sicherungen gewinnen Glaubwürdigkeit durch die Standards des BSI-Leitfadens IT-Forensik — Hash-Verifizierung, WARC-Archivierung, 4-Augen-Prinzip, vollständige Beweismittelkette<sup><a id="footnote-ref-9" href="#footnote-9" data-footnote-ref aria-describedby="footnote-label">5</a></sup>. Einfache Screenshots stehen ganz unten: „Bereits ein Smartphone mit Bildbearbeitungsfunktion kann zur Manipulation eingesetzt werden&quot;, heißt es in der Literatur<sup><a id="footnote-ref-10" href="#footnote-10" data-footnote-ref aria-describedby="footnote-label">6</a></sup>.</p>
+<p>Seit Januar 2022 verlangt § 130d ZPO von Anwältinnen und Anwälten die ausschließlich elektronische Einreichung über das beA — Papiereinreichungen sind unwirksam. Web-Beweise müssen als elektronische Anlagen übermittelt werden; qualifizierte Zeitstempel nach Artikel 41 eIDAS belegen, <em>wann</em> Inhalte existierten, QES belegen, <em>wer</em> sie gesichert hat.</p>
+<h2>Zu dieser Analyse</h2>
+<p>Diese Analyse betrifft deutsches Recht und EU-Verordnungen mit Stand Februar 2026; das EU-e-Evidence-Paket (erwartet August 2026) kann diese Anforderungen verändern. Sie befindet sich in der Begutachtung, stellt keine Rechtsberatung dar und begründet kein Mandatsverhältnis. Das vollständige Memorandum mit sämtlichen Fundstellen ist auf Anfrage erhältlich: <a href="mailto:hi@evidx.de">hi@evidx.de</a>.</p>
+<section class="footnotes" data-footnotes>
+<h2 id="footnote-label" class="sr-only">Fußnoten</h2>
+<ol>
+<li id="footnote-1">
+<p>§ 286 ZPO (freie Beweiswürdigung). <a href="#footnote-ref-1" data-footnote-backref aria-label="Back to reference 1">↩</a></p>
+</li>
+<li id="footnote-2">
+<p>Das besondere elektronische Anwaltspostfach, verpflichtend seit Januar 2022 nach § 130d ZPO. <a href="#footnote-ref-2" data-footnote-backref aria-label="Back to reference 2">↩</a></p>
+</li>
+<li id="footnote-7">
+<p>BPatG, 18. Februar 2021 (Az. 30 W (pat) 807/18), GRUR-RS 2021, 19296. <a href="#footnote-ref-7" data-footnote-backref aria-label="Back to reference 7">↩</a></p>
+</li>
+<li id="footnote-8">
+<p>LG Karlsruhe, 16. Februar 2023 (Az. 13 O 2/23 KfH), GRUR-RS 2023, 2296; OLG Nürnberg, 19. Februar 2024 (Az. 3 U 2291/23), GRUR-RS 2024, 3515. <a href="#footnote-ref-8" data-footnote-backref aria-label="Back to reference 8">↩</a></p>
+</li>
+<li id="footnote-9">
+<p>Bundesamt für Sicherheit in der Informationstechnik (BSI), „Leitfaden IT-Forensik&quot;, 2011. <a href="#footnote-ref-9" data-footnote-backref aria-label="Back to reference 9">↩</a></p>
+</li>
+<li id="footnote-10">
+<p>Möllers, Salemi &amp; Schliwinski, „Digitale Beweise im Straf- und Zivilprozess&quot;, IRIS 2022 Proceedings, S. 169–178 (174). <a href="#footnote-ref-10" data-footnote-backref aria-label="Back to reference 10">↩</a></p>
+</li>
+</ol>
+</section>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>A byline for the evidence</title>
+			<link>https://www.evidx.de/news/byline-for-evidence</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/byline-for-evidence</guid>
+			<pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>Journalism has always run on attribution — who saw it, who stands behind it. Chain of custody is the byline extended to your sources.</description>
+			<content:encoded><![CDATA[<p>The byline is the oldest accountability mechanism in journalism. I mean, it&#39;s a statement worth fact-checking but let&#39;s say that long before corrections and fact-checking desks, there was a name at the top of the page: someone saying, in effect, <em>I looked into this, and I will stand behind it.</em></p>
+<p>I&#39;ve worked as an editor and a journalist, and let me let you in on a secret:  <strong>the byline is both a credit, and a signature on a promise – an accountability mechanism.</strong></p>
+<p>I keep thinking about what that promise becomes when the story rests on online sources that can disappear. For thirteen years now, at <a href="https://airwars.org">Airwars</a>, through the <a href="https://digitalevidencetoolkit.org">Digital Evidence Toolkit</a>, and now at the <a href="https://www.starlinglab.org">Starling Lab</a>, the same question keeps returning in different clothes: not only <em>what</em> did you find, but <em>who</em> found it, <em>when</em>, and can anyone but you confirm it?</p>
+<p><strong>Chain of custody is how the byline extends to the evidence.</strong> It carries the promise further down the chain: who captured this page, who handled it, who moved it into the investigation, and in what order. We&#39;ve made that record a first-class part of <a href="https://www.evidx.de/">evidx</a> — not buried in a settings panel, but at the front of the work, where a byline belongs.</p>
+<p>Inside a team, it looks like this: a ledger of every action, each one named, timestamped, and cryptographically signed. </p>
+<p>It is the same point as the byline: <em><strong>work you can stand behind is work that is signed.</strong></em></p>
+<p><img src="https://www.evidx.de/images/internal-audit-log.webp" alt="The internal view: every step signed — the capture, evidx&#39;s automated extraction and indexing, and then the analyst&#39;s own work of filing, renaming, commenting, and tagging the source. The byline runs all the way down."></p>
+<hr>
+<h3>Bystanders in the captures</h3>
+<p>But here is where honesty is required, and where most tools in this space go quiet. A byline is attribution you <em>choose</em>: you decide to put your name to a finished piece.</p>
+<p>A web capture is different. It preserves a great deal that nobody chose – for example the commenters under a post, their photos, and as a whole every bystander who happened to be on the page when you pressed the button. A capture here is a <a href="https://www.evidx.de/news/what-is-a-wacz-file">WACZ file</a>, which records the page whole rather than as a picture. Preserve evidence faithfully and you also preserve personal data. A reporter archiving hate speech is, by definition, collecting data about people&#39;s politics, religion, identity. While it is the fidelity and this contextualisation that gives a capture its evidentiary weight is the very thing that sweeps in people who were never the subject of the story and certainly never agreed to be kept.</p>
+<p>There are two comfortable answers to this. Both only take us so far.</p>
+<p>The first is the journalistic exemption. European data-protection law does carve out room for journalism, and Germany&#39;s <em>Medienprivileg</em> is a strong protection. But it protects data processed for <em>your own</em> journalism — but it thins out precisely when a capsule leaves your hands: shared for legal review, handed to a court, published as an embed. It is a shield for what the newsroom holds, not a magic word.</p>
+<p>The second is to hide behind the technology: the archive is tamper-proof, so we cannot delete anything. Regulators have answered this directly — <a href="https://www.edpb.europa.eu/news/edpb-adopts-guidelines-on-processing-personal-data-through-blockchains-and-is-ready-to_en">2025 guidance on immutable systems</a> is blunt that technical impossibility is no excuse. If you build something that cannot forget, the duty to forget does not vanish. Which means it has to be solved in the architecture: by keeping the proof of a record separate from its readable content, so the one can be honoured without the other being destroyed.</p>
+<p>Which brings me back to the byline, and a principle I keep returning to: you cannot outsource your conscience any more than your archive. <a href="https://www.evidx.de/news/archive-dot-today-removed-from-wikipedia">Owning your record</a> means owning the duty that comes with it. Not only to your readers, but to the people inside the capture who never asked to become evidence.</p>
+<p>So the design follows from the duty, not the other way around. Captures stay on your machine by default, because owning your record means holding it close enough to answer for it. <strong>Sharing with your team, sending for legal review, publishing an embed: each is a deliberate, gated step,</strong> because each is a moment where the capsule leaves your hands and the duty travels with it. And the proof stays separate from the content, so that honouring a request to be forgotten never means destroying evidence someone, somewhere, may still need to verify.</p>
+<p><strong>The same record ends up with two faces. Inside the team, the full ledger: names, working states, every signed step. In public, a byline for the evidence: who captured it, who published it, the verifiable chain that proves it hasn&#39;t changed — and, importantly, not the rest.</strong></p>
+<p>None of this makes the hard questions disappear. A faithful record will always hold more than the story needs, and no architecture decides for you what&#39;s fair to keep. What it can do is keep that choice in your hands and keep it honest — refuse the shortcuts, surface the cost, and make sure that when you put your name to the evidence, you are standing behind all of it.</p>
+<p>That&#39;s the byline we&#39;re after. A name at the top of the page that means what it always meant: <em>I looked into this, and I will stand behind it — and I built something that lets me.</em></p>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>Every investigation should start with an empty browser</title>
+			<link>https://www.evidx.de/news/why-fresh-browser-window-investigation-practice</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/why-fresh-browser-window-investigation-practice</guid>
+			<pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>A small ritual borrowed from the Berkeley Protocol — and what it really protects. A note on hygiene before evidence.</description>
+			<content:encoded><![CDATA[<p><img src="https://www.evidx.de/images/open-browser.png" alt=""></p>
+<p>Something I&#39;ve been asked a few times recently by colleagues trying out <a href="https://www.evidx.de/">evidx</a> is <em>why does our workflow always begins by opening a fresh, empty browser window</em>? Without our morning tabs, our browsing history, and not logged in anywhere?</p>
+<p>It&#39;s one of those things that feels finicky – but it&#39;s about protecting the people doing the work.</p>
+<hr>
+<p>Thus go trackers everywhere online. If you&#39;re researching a far-right network from your normal browser, you are now in their advertising audience. If you&#39;re poking at a company&#39;s site while logged into your work Gmail, you may be telling that company who is looking. If you click a tracking link from a hostile source, you might just have handed them a thread to pull on.</p>
+<p>It might not be dramatic, but it&#39;s a slow leak of who-you-are into places where who-you-are matters. For investigative journalists, that&#39;s not acceptable.</p>
+<p>Starting from an empty browser, ideally one that lives only for the duration of a research session, minimises that leak. In a way, it&#39;s hygiene in the medical sense: not glamorous, mostly invisible when it works, but very obvious when it doesn&#39;t.</p>
+<hr>
+<p>There&#39;s a second ritual I ask people to do, which sounds even more old-fashioned: before you open the browser, write down what you&#39;re about to do, in a captain&#39;s log of sorts.</p>
+<p>It doesn&#39;t need to be long: a few lines in a notebook, a Google Doc doc, or whatever you use. Jot down the intent of the session, what you&#39;re trying to find out, what you expect to see and what you&#39;d consider a finding. Oh, and a sense of date and time.</p>
+<p>This comes from the <a href="https://www.ohchr.org/sites/default/files/documents/publications/OHCHR_BerkeleyProtocol.pdf">Berkeley Protocol on Digital Open Source Investigations</a>, which formalises a lot of practices that investigators already do informally. The Protocol calls for <em>&quot;pre-investigative planning&quot;</em>: clear research questions, documented scope, an honest attempt to anticipate where bias might creep in. Lawyers do a version of this all the time: it&#39;s part of their covering their own back and talk to their objectivity and bias in discovery of evidence.</p>
+<p>The captain&#39;s log serves to create a record of <em>why</em> you went looking and <em>what</em> you were looking for, which matters when someone later asks whether you were fishing or following a lead.</p>
+<hr>
+<p>Provenance starts earlier than most people think – as early at the moment you decide to look.</p>
+<p>Both these practices — the empty browser, the captain&#39;s log — are pre-capture habits which happen before any of the cryptographic, chain-of-custody machinery I usually write about kicks in.</p>
+<p>Signed archives (in practice, <a href="https://www.evidx.de/news/what-is-a-wacz-file">WACZ files</a>) and certified timestamps are part of what makes a capture defensible after the fact. But they can only preserve the conditions you bring to the page: In other words, if you arrive at the page already contaminated — by your session, your assumptions, or even a vague sense of what you&#39;re hoping to find — no amount of downstream cryptography fixes that.</p>
+<hr>
+<p><strong>Update Nov 2026:</strong> We&#39;re working on alternative ways to trigger captures, outside of our main fresh browser workflow. We&#39;ll need to show these captures coming from outside our platform have a slightly different provenance... stay tuned!</p>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>Your screenshot won&apos;t survive a legal challenge. Here&apos;s what will</title>
+			<link>https://www.evidx.de/news/beyond-screenshots</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/beyond-screenshots</guid>
+			<pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>Chain of custody isn&apos;t just for courts. When a reader asks &quot;how do I know you saw this?&quot; — here&apos;s what newsrooms need to know about web archiving.</description>
+			<content:encoded><![CDATA[<p><strong>Why screenshots won&#39;t hold up — and what journalists should use instead</strong></p>
+<p>A colleague sent me a screenshot last month. A public figure had posted something ugly, she grabbed it in time, and the post was gone within the hour. She had her record – or so she thought.</p>
+<p>The question of what that record is actually worth — to her editor, to a subject who threatens legal action, to a reader who asks &quot;how do I know?&quot; — is one I&#39;ve been working on for a long time. Not primarily as a legal question, though it is that too. As a journalism question. A question about the conditions under which you can stand behind what you publish.</p>
+<p><img src="https://www.evidx.de/images/web-evidence-hierarchy.png" alt="Web evidence hierarchy"></p>
+<hr>
+<p><strong>The problem with screenshots</strong></p>
+<p>Screenshots are everywhere in modern reporting. They&#39;re fast, they&#39;re familiar, and they feel sufficient: you saw it, you grabbed it, you have it – right? The problem is that feeling is not a record.</p>
+<p>A screenshot is a photograph of your screen at a moment in time. It contains little metadata that can be independently verified. It cannot prove when it was taken, whether the page it shows was real, or whether the image has been altered since. Anyone with a phone and a photo editing app can produce one that looks identical to yours. <a href="https://www.dr-bahr.com/news/beweiswert-von-screenshots-in-gerichtsverfahren.html">German courts have said this explicitly</a>, but the vulnerability isn&#39;t really a legal technicality.</p>
+<p>When the subject of your story says the screenshot is fabricated, you have no technical answer. When your editor asks what you can actually prove, &quot;I took this screenshot&quot; is not the foundation you want to be standing on.</p>
+<hr>
+<p><strong>What a real record looks like</strong></p>
+<p>I&#39;ve spent years on this question — at <a href="https://airwars.org">Airwars</a>, through the <a href="https://digitalevidencetoolkit.org">Digital Evidence Toolkit</a>, now at the <a href="https://www.starlinglab.org">Starling Lab</a>. The problem keeps appearing in the same shape: reporters and investigators who collected material diligently, in good faith, using whatever was at hand, and then found that material challenged precisely when it mattered most.</p>
+<p>What makes the difference, in my experience, is whether the capture is <em>witnessed</em>. Not by a person, necessarily, but by a process that is independent of you and cannot be altered after the fact.</p>
+<p>This means: a full archive of the page — its content, its assets, its structure — stored in a format that preserves everything. A cryptographic fingerprint of that archive, generated at the moment of capture, so that anyone can verify nothing has changed. A timestamp from a certified service, so the <em>when</em> is established by something other than your say-so.</p>
+<p>The format that does all of this is a <a href="https://www.evidx.de/news/what-is-a-wacz-file">WACZ</a> — a web archive built on WARC, the same underlying technology used by national libraries and the Internet Archive. Not a JPEG. Not a PDF. A WACZ captures what was there: the page&#39;s full text, images, the DOM structure, HTTP headers.</p>
+<p>Where a screenshot is but a memory, a signed WACZ is a witness statement.</p>
+<hr>
+<p><strong>For readers, too</strong></p>
+<p>There&#39;s a dimension of this that isn&#39;t about legal protection at all. It&#39;s about transparency with readers — about what we owe people who read what we publish.</p>
+<p>When I embed an archived capture in a story and it comes with a cryptographic timestamp and a chain of custody log, I&#39;m not doing that for a judge. I&#39;m doing it because a reader has the right to ask &quot;how do I know you saw this?&quot; and I want to have an honest answer. In an environment where the question &quot;is this real?&quot; is asked about everything, showing your work is part of the job.</p>
+<p>The provenance of your sources is part of the story. Not in an academic, footnote-heavy way — but as a basic act of accountability journalism. I captured this. Here is when. Here is the fingerprint that proves it hasn&#39;t changed.</p>
+<hr>
+<p><strong>What the infrastructure looks like</strong></p>
+<p>None of this requires exotic tooling anymore. The pieces exist.</p>
+<p>A browser extension that captures a full WACZ of the page you&#39;re looking at, including content behind logins and paywalls. Cryptographic signing via <a href="https://c2pa.org">C2PA</a> — the same standard now being built into cameras by Sony and Nikon, and adopted by AFP, the BBC, and others. A certified timestamp tied to the capture. All of it stored somewhere your newsroom controls, searchable, replayable.</p>
+<p>This is what <a href="https://www.evidx.de/">evidx</a> is built to do — and why we&#39;ve been building it for newsrooms rather than as a general consumer product. The threat model is specific: you&#39;re preserving sources for stories that may be challenged, by subjects who are motivated and resourced. The tool needs to match that reality.</p>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>How to use evidx: capture, organize, and annotate</title>
+			<link>https://www.evidx.de/news/how-to-use-evidx</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/how-to-use-evidx</guid>
+			<pubDate>Wed, 01 Apr 2026 00:00:00 GMT</pubDate>
+			<dc:creator>The evidx team</dc:creator>
+			<description>A step-by-step guide to capturing tamper-evident web archives, organizing them into Collections, and annotating captures as evidence in evidx.</description>
+			<content:encoded><![CDATA[<p>evidx captures web pages as signed, tamper-evident <a href="https://www.evidx.de/news/what-is-a-wacz-file">WACZ</a> archives — not screenshots — so the chain of custody starts the moment you hit capture, not after an editor or a court asks you to prove it. This guide walks through the full workflow: capturing a page, organizing it into Collections your team can access, and annotating it to build the record around what you found. For why that distinction matters, see <a href="https://www.evidx.de/news/beyond-screenshots">Your screenshot won&#39;t survive a legal challenge</a>.</p>
+<h2>1. How to capture</h2>
+<p>Every investigation starts with a Capture: a full, verifiable archive of the page as it existed at that moment, not just an image of it.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/capture-1.png" alt="evidx sidebar with the Capture Page button highlighted"></p>
+<p>In the sidebar, click <strong>Capture Page</strong> to launch the browser.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/capture-2.png" alt="Browsing a webpage as part of normal research, before capturing it"></p>
+<p>Now start your research as you would in any other application.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/capture-3.png" alt="Switching from the browser back to evidx to start the capture"></p>
+<p>Once you find a website you want to capture, switch back to evidx.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/capture-4.png" alt="The Capture Page button and a preview confirming the correct page is selected"></p>
+<p>Click the button <strong>Capture Page</strong> again to capture the page. Below the button, you can check whether this is the correct website.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/capture-5.png" alt="A new Capture appearing automatically in the local Collection on the evidx Dashboard"></p>
+<p>After a few seconds, your Capture appears automatically in your <strong>local Collection</strong>, which is shown directly in your <strong>Dashboard</strong>.</p>
+<p><strong>Important</strong>: Every Capture is first saved to your <strong>local Collection</strong>. Only then do you upload it manually to the server of your choice. This way you decide who can view which Captures.</p>
+<h2>2. How to organize</h2>
+<p>Organizing isn&#39;t just tidying up: Collections, tags, and access controls are what let a newsroom collaborate on sensitive sources without losing track of who captured what, when, and who&#39;s allowed to see it.</p>
+<h3>2.1 Capture view</h3>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-capture-view-1.png" alt="The Capture View, showing metadata and actions for a selected web page capture"></p>
+<p>In the <strong>Capture View</strong>, you will find all information and actions for the selected Capture.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-capture-view-2.png" alt="Editing the auto-generated title of a Capture"></p>
+<p>Hover over the automatically assigned title to edit it. A meaningful title makes this Capture easier to find later.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-capture-view-3.png" alt="The Evidx Replay toolbar, used to change a Capture&#39;s Quick View thumbnail"></p>
+<p>To change a Capture&#39;s <strong>Quick View</strong>, switch to <strong>Evidx Replay</strong> in the toolbar. The <strong>Quick View</strong> lets you identify a Capture at a glance in the Dashboard.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-capture-view-4.png" alt="Selecting a section of the archived page to regenerate as the Quick View"></p>
+<p>In this view, scroll to the part of the website you want to use as the Quick View, then click Regenerate screenshot.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-capture-view-5.png" alt="The updated Quick View thumbnail shown in the Capture Meta section"></p>
+<p>To check the <strong>Quick View</strong>, scroll further down in this view. The <strong>Quick View</strong> is shown again in the <strong>Capture Meta</strong> section. The new <strong>Quick View</strong> is now updated in the Dashboard as well.</p>
+<h3>2.2 Tags</h3>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-tags-1.png" alt="The Tags section in the evidx sidebar"></p>
+<p>In the sidebar, you will find the Tags section, which lets you categorize a Capture further.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-tags-2.png" alt="Adding, selecting, and removing tags on a Capture"></p>
+<p>In this section, you can add new tags via <strong>Add Tag</strong>, select existing tags, and remove tags again.</p>
+<h3>2.3 Vaults and collections</h3>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-1.png" alt="Captures grouped by Collection in Gallery View, showing owner, access, and tags"></p>
+<p>Captures are displayed in three views: <strong>Row, Gallery, and Table View</strong>. In each view, Captures are grouped by <strong>Collections</strong>. The overview row shows which Collection the Captures belong to, who owns it, who has access, and which tags are in use.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-2.png" alt="Filtering Captures by tag"></p>
+<p>Select <strong>tags</strong> to filter the Captures.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-3.png" alt="The Search panel in the evidx sidebar"></p>
+<p>Alternatively, you can search for Captures using Search in the sidebar.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-4.png" alt="Search filters for Collection, title, keywords, and author"></p>
+<p>Here you can filter by Collections, then search by title, keywords, and author.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-5.png" alt="An organization Overview, listing accessible Collections and recent activity"></p>
+<p>This is the Overview of an <strong>organization</strong>. To join it, an admin must invite you via an email link.</p>
+<p>Here you will find an overview of all the <strong>Collections</strong> you have access to, a log of recent activity, and in the right-hand column, all the relevant information for managing the organization.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-6.png" alt="Inviting a new member to an organization from the Overview"></p>
+<p>If you are an <strong>admin</strong> of an <strong>organization</strong> or <strong>Collection</strong>, you invite additional members via the Overview.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-6-2.png" alt="The invite members dialog, step one"></p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-6-3.png" alt="The invite members dialog, step two"></p>
+<p>As an admin, you can also make other members admins.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-vaults-collections-7.png" alt="A member&#39;s profile, showing their access and role"></p>
+<p>Once you click a profile&#39;s icon, an overview of that profile&#39;s user data appears. You will also see what this person has access to and their role.</p>
+<h3>2.4 Upload to server</h3>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-upload-1.png" alt="Uploading a Capture from the local Collection to a server-hosted Collection"></p>
+<p>You can upload Captures from your local Collection to the server from any view: in the Dashboard, in the search, or in an individual Collection. The Capture must be displayed in <strong>Gallery</strong> or <strong>Table View</strong>.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-upload-2.png" alt="Your own local Collection in Gallery View"></p>
+<p>The example here shows your own <strong>local Collection</strong> in <strong>Gallery View</strong>.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-upload-3.png" alt="The three-dot menu that appears when hovering over a Capture"></p>
+<p>When you hover over a Capture, a <strong>three-dot menu</strong> appears. Use it to upload the Capture.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-upload-4.png" alt="Choosing a destination Collection for the upload"></p>
+<p>Select the Collection you want to upload the Capture to. Once you confirm, <strong>evidx</strong> uploads the Capture.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/organize-upload-5.png" alt="The uploaded Capture now appearing in the selected Collection"></p>
+<p>You will now find the uploaded Capture in the Collection you selected.</p>
+<h2>3. How to annotate</h2>
+<p>Annotations turn a raw Capture into usable evidence: the context and analysis that explain why a specific part of the page matters to your story.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/annotate-1.png" alt="The Evidx Replay toolbar with Annotate mode set to Annotating"></p>
+<p>To annotate a Capture, switch to the Evidx Replay view, then set the Annotate mode below to Annotating.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/annotate-2.png" alt="Selecting a section of the Capture to annotate in Evidx Replay"></p>
+<p>In the Replay section, scroll through the Capture and select the parts you want to annotate. The section Comments and Annotations shows which part is currently selected.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/annotate-3.png" alt="Adding a comment in the annotation column to save it"></p>
+<p>To save the annotation, enter a comment in the comment column.</p>
+<p><img src="https://www.evidx.de/images/how-to-evidx/annotate-4.png" alt="A saved annotation shown as a numbered marker in the scroll bar and at its position on the page"></p>
+<p>Your annotation is now stored in the <strong>Comments and Annotations</strong> section. It appears in three places: as its number, as a marker on the scroll bar, and at the marked position itself.</p>
+]]></content:encoded>
+		</item>
+		<item>
+			<title>An archive that rewrites history: what the Archive.today ban means for your sources</title>
+			<link>https://www.evidx.de/news/archive-dot-today-removed-from-wikipedia</link>
+			<guid isPermaLink="true">https://www.evidx.de/news/archive-dot-today-removed-from-wikipedia</guid>
+			<pubDate>Wed, 18 Mar 2026 00:00:00 GMT</pubDate>
+			<dc:creator>Basile Simon</dc:creator>
+			<description>Nearly 700,000 citations removed after an archiving service was caught tampering with its captures. What it means for reporters relying on third-party archives.</description>
+			<content:encoded><![CDATA[<p>In early February 2026, Wikipedia made a most dramatic content-policy decision: it banned a leading archiving and citation engine, Archive.today, across all its projects and began removing nearly 700,000 citation links. The reason wasn&#39;t a licensing dispute or a policy technicality: Wikimedia&#39;s technical teams found forensic evidence that archived captures stored on the platform had been altered after the fact — and that the service had <a href="https://www.webpronews.com/wikipedia-blacklists-archive-today-after-alleged-ddos-attack-and-evidence-of-tampered-web-captures/">launched a coordinated DDoS attack</a> against a blogger who had investigated its operators.</p>
+<p>For journalists and researchers, the implications run much deeper than Wikipedia&#39;s housekeeping.</p>
+<p>Archive.today had become a default tool for reporters and investigators preserving online evidence — particularly useful for capturing paywalled content and pages likely to disappear alike. For years, it was considered an <em>if-you-know-you-know</em> tool for journalists and fact-checkers. The identity of its operators, however, always remained in the dark, <a href="https://www.heise.de/en/news/Hundreds-of-thousands-of-links-Wikipedia-bans-Archive-today-after-cyberattack-11185344.html">according to Heise Online</a>. That opacity turned out to matter enormously: the people with access to the archive&#39;s infrastructure apparently also had the ability (and the willingness!) to rewrite what it contained.</p>
+<p>This is the core problem with outsourcing your archive to the commons: A public service operated by unknown actors, with no transparency and no independent audit trail, is not a neutral witness. For your journalism, it&#39;s a liability.</p>
+<p>Under German law — and across most European jurisdictions — the evidentiary value of a web archive depends on chain of custody and authentication (see <a href="https://www.evidx.de/news/private-release-german-legal-framework-web-archives">our legal framework</a>). A capture whose integrity cannot be independently verified, or whose operator could have modified it, provides little legal protection. Courts distinguish sharply between independently operated, systematically authenticated archives and ad hoc captures from third-party services. Archive.today, post-ban, falls firmly in the latter category.</p>
+<p>Tom&#39;s Hardware report that <a href="https://www.tomshardware.com/software/search-engines/wikipedia-officially-blacklists-all-links-to-archive-today-website-operator-caught-tweaking-their-own-archive">an estimated 15% of Archive.today links on Wikipedia were irreplaceable</a>. These were sources that existed only in that archive, and are now suspect. For journalism, that number represents stories that can no longer be fully sourced. Evidence that may not hold up.</p>
+<p>The lesson isn&#39;t that archiving is broken, but that it only works when <em>you</em> own the record. The provenance has to be yours — cryptographically, legally, and operationally. (Technically, that means a <a href="https://www.evidx.de/news/what-is-a-wacz-file">signed WACZ file</a> you hold yourself, one anyone can check without trusting a third party.) Trusting a third party to hold your evidence is trusting them not to change it. The Archive.today story shows exactly what happens when that trust is misplaced.</p>
+]]></content:encoded>
+		</item>
+	</channel>
+</rss>

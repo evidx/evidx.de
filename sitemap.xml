@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+	<url>
+		<loc>https://www.evidx.de/</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/about</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/partners</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/contact</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/imprint</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/privacy</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/team/basile-simon</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/team/niko-para</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/team/tilman-mirass</loc>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/how-to-preserve-a-telegram-channel-message</loc>
+		<lastmod>2026-11-12</lastmod>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/what-is-a-wacz-file</loc>
+		<lastmod>2026-11-12</lastmod>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/web-archives-german-courts-legal-framework</loc>
+		<lastmod>2026-07-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://www.evidx.de/news/web-archives-german-courts-legal-framework"/>
+		<xhtml:link rel="alternate" hreflang="de" href="https://www.evidx.de/news/webarchive-als-beweismittel-vor-deutschen-gerichten"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://www.evidx.de/news/web-archives-german-courts-legal-framework"/>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/webarchive-als-beweismittel-vor-deutschen-gerichten</loc>
+		<lastmod>2026-07-24</lastmod>
+		<xhtml:link rel="alternate" hreflang="de" href="https://www.evidx.de/news/webarchive-als-beweismittel-vor-deutschen-gerichten"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://www.evidx.de/news/web-archives-german-courts-legal-framework"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://www.evidx.de/news/web-archives-german-courts-legal-framework"/>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/byline-for-evidence</loc>
+		<lastmod>2026-06-29</lastmod>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/why-fresh-browser-window-investigation-practice</loc>
+		<lastmod>2026-11-12</lastmod>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/beyond-screenshots</loc>
+		<lastmod>2026-04-13</lastmod>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/how-to-use-evidx</loc>
+		<lastmod>2026-04-01</lastmod>
+	</url>
+	<url>
+		<loc>https://www.evidx.de/news/archive-dot-today-removed-from-wikipedia</loc>
+		<lastmod>2026-03-18</lastmod>
+	</url>
+</urlset>
