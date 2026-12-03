@@ -77,7 +77,7 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
   - `/news/does-not-exist` returns 404 with the site's `404.html`.
   - `/news/private-release-german-legal-framework-web-archives` returns the meta-refresh page.
   - `/news/feed.xml`, `/sitemap.xml`, every sitemap path and an `_app/immutable/` asset return 200.
-**Status**: In Progress. Workflow written; actionlint clean; CI build simulated in a clean clone (2026-12-03).
+**Status**: In Progress. Workflow written; actionlint clean; CI build simulated in a clean clone. PR #6 open, CI green with the deploy step skipped (2026-12-03). Remaining: domain verification, merge, Pages source, `Host` header checks.
 
 ## Stage 4: Cutover and Vercel teardown
 **Goal**: www.evidx.de is served by GitHub Pages, the apex redirects to it, and Vercel and the old repo are retired.
