@@ -82,6 +82,8 @@ not redo them.
 **Tests**: Each page returns 200, has a unique title and description under 160 chars, appears in the sitemap, and is linked from the header or footer.
 **Status**: In Progress (contact, partners and German shell done; copy pages blocked on copy)
 
+**Search vocabulary (2026-12-02).** Search Console for digitalevidencetoolkit.org shows impressions, no clicks yet, for "website preservation", "website archiving", "dynamic website archiving", "dynamic website preservation", "online evidence capture" and "online evidence collection tool". evidx's copy says "web evidence" and "preserve web content"; searchers say "online evidence" and "website archiving". Use their words in the `/product` title and H1. A draft post for the "dynamic website" searches is in `src/content/news/how-to-archive-a-dynamic-website.md` (untitled, so not published). DET's `/tools/webpage-archiving/` now points readers here, with `?campaign=dept-*` tags per page for GoatCounter.
+
 ## Remaining work (as of 2026-11-20, branch `seo/assessment-fixes`)
 
 Off-repo, for Basile:
