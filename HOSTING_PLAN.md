@@ -1,6 +1,6 @@
 # Hosting plan: Vercel to GitHub Pages
 
-Move www.evidx.de off Vercel and the private repo `dot-studio-code/evidx-web`, to GitHub Pages served from the public repo `evidx/evidx-web` as a fully prerendered SvelteKit site. Deploys work like bsfr and DET: GitHub Actions builds, `peaceiris/actions-gh-pages` pushes the output to `gh-pages`.
+Move www.evidx.de off Vercel and the private repo `dot-studio-code/evidx-web`, to GitHub Pages served from the public repo `evidx/evidx.de` as a fully prerendered SvelteKit site. Deploys work like bsfr and DET: GitHub Actions builds, `peaceiris/actions-gh-pages` pushes the output to `gh-pages`.
 
 Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read that before changing URLs. Delete this file when every stage is complete.
 
@@ -39,14 +39,15 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
 - `pnpm check` reports no more errors than on `main`.
 **Status**: Complete (2026-12-03). All 19 sitemap URLs build. `pnpm check` has the same single error as `main` (missing `features` key). `pnpm preview` serves `/news`, posts, team pages, the feed and the sitemap with 200, and an unknown post with 404.
 
-## Stage 2: Public repo `evidx/evidx-web`
+## Stage 2: Public repo `evidx/evidx.de`
 **Goal**: A public repo in the `evidx` org whose history never contained the licensed fonts, with the co-founders on it.
 **Success Criteria**:
-- PR #31 merged or closed in the old repo before the cut.
-- A mirror clone filtered with `git filter-repo --invert-paths --path 'Equity 230211' --path static/ClashGrotesk_Complete --path static/ClashGrotesk --path static/EquityA`. Everything else in the history is kept.
+- PR #31 left behind in the old repo.
+- A fresh clone holding only `main` and `hosting/github-pages`, filtered with `git filter-repo --invert-paths --path 'Equity 230211' --path 'static/WOFF2 font files (best for web)' --path static/ClashGrotesk_Complete --path static/ClashGrotesk --path static/EquityA`. Everything else in the history is kept. Playfair Display (OFL, licence included) stays.
 - gitleaks run over the filtered history, with any findings resolved.
-- Repo created as `evidx/evidx-web`, public. It keeps the name `evidx-web` rather than `evidx.github.io`: an org site with a custom domain would put every other evidx Pages site under `www.evidx.de/<repo>`.
+- Repo created as `evidx/evidx.de`, public. Not `evidx.github.io`: an org site with a custom domain would put every other evidx Pages site under `www.evidx.de/<repo>`.
 - `main` and `hosting/github-pages` pushed. Other branches stay in the old repo.
+- The working copy in `sites/evidx-web` uses the new repo as `origin` and keeps the old one as `dot-studio`. Its `main` and `hosting/github-pages` sit on the filtered commits. Its other local branches still carry the old history: never push them to `origin`.
 - `nikonikoniko` and `tlmn` invited to the org with write access to the repo. Org requires 2FA, since anyone who can push to `main` can change the live site.
 - Open issues handled as decided below.
 - Content freeze on the old repo from the cut until Stage 4. Anything merged there in between is ported by hand.
@@ -54,7 +55,7 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
 - `git log --all --name-only --format= | grep -iE 'equity|clash'` in the new repo prints nothing.
 - gitleaks reports no leaks.
 - `diff -r` between checkouts of the old and new `main` (excluding `.git`) shows only the removed font folders.
-**Status**: Not Started
+**Status**: In Progress. Done 2026-12-03: history filtered (161 commits kept), no font paths left, gitleaks found no leaks in 134 scanned commits, `main` differs from the old one only by `static/ClashGrotesk/` and `static/EquityA/`, `hosting/github-pages` is identical. Both pushed. Remaining: org invites and 2FA, the issues, the content freeze.
 
 ## Stage 3: Deploy workflow and staging at next.evidx.de
 **Goal**: GitHub Actions builds every PR and deploys `main` to GitHub Pages on a staging subdomain, while Vercel keeps serving production.
@@ -90,7 +91,7 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
 - Docs updated:
   - evidx `README.md`: replace the `sv` boilerplate with dev, build, `pnpm og`, deploy and env var notes.
   - `IMPLEMENTATION_PLAN.md`: items about Vercel's environment and Vercel's redirect now point at the workflow env and GitHub's apex redirect.
-  - sites repo: `.gitmodules` URL set to `git@github.com:evidx/evidx-web.git`, `git -C evidx-web remote set-url origin` to match, and the evidx row in `CLAUDE.md` updated (repo, adapter-static, Actions builds PRs and deploys `main` to Pages).
+  - sites repo: `.gitmodules` URL set to `git@github.com:evidx/evidx.de.git`, the `dot-studio` remote removed from the working copy, and the evidx row in `CLAUDE.md` updated (repo, adapter-static, Actions builds PRs and deploys `main` to Pages).
 **Tests**:
 - `curl -sI https://evidx.de/` returns 301 to `https://www.evidx.de/`.
 - `curl -sI https://www.evidx.de/` returns 200 with `server: GitHub.com`.
@@ -102,11 +103,11 @@ Written 2026-12-03. Kept apart from `IMPLEMENTATION_PLAN.md` (SEO work); read th
 
 ## Decisions
 
-1. **Repo home** (2026-12-03): `evidx/evidx-web`, public, in the new evidx org.
+1. **Repo home** (2026-12-03): `evidx/evidx.de`, public, in the new evidx org.
+2. **PR #31** (2026-12-03): left behind in the old repo.
 
 ## Open
 
 1. Are the co-founders agreed on publishing the source?
 2. Is losing PR previews acceptable?
 3. Issues #16, #17, #19, #21 and #22: recreate them in the public repo, where they become public, or keep the backlog elsewhere?
-4. PR #31: merge before the cut, or carry its branch over and reopen it in the new repo?
