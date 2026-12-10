@@ -1,7 +1,7 @@
 ---
 title: How to archive a dynamic website as evidence
 description: Screenshots and saved HTML miss most of what makes a dynamic website work. It's browser-based capture you need – it preserves scripts, feeds and logged-in pages.
-author: Niko Para
+author: Evidx Team
 date: 2026-12-08
 ---
 
